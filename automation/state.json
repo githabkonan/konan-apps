@@ -1,7 +1,7 @@
 {
  "yt_date": "2026-12-03",
- "yt_count": 1,
- "last_yt_seq": 8070,
+ "yt_count": 2,
+ "last_yt_seq": 8076,
  "yt_posted": [
   "koushu4_news.mp4",
   "news_jieitai.mp4",
@@ -708,7 +708,8 @@
   "ht_scroll_itsumade_20261125.mp4",
   "ht_scroll_nemae_20261125.mp4",
   "ht_scroll_nanbon_20261125.mp4",
-  "mileigo_20261202_2021.mp4"
+  "mileigo_20261202_2021.mp4",
+  "yobi_20261202_2021.mp4"
  ],
  "hist": {
   "threads": {
@@ -1913,10 +1914,11 @@
    "ht_scroll_nanbonme_20261125.mp4": "2026-11-30T18:43:19.592695",
    "ht_scroll_nannen_20261125.mp4": "2026-12-01T18:31:39.688692",
    "ht_scroll_densha_20261125.mp4": "2026-12-02T18:28:19.177650",
-   "mileigo_20261202_2021.mp4": "2026-12-03T06:34:02.399198"
+   "mileigo_20261202_2021.mp4": "2026-12-03T06:34:02.399198",
+   "yobi_20261202_2021.mp4": "2026-12-03T12:34:49.833799"
   }
  },
- "last_yt_ts": "2026-12-03T06:34:02.399198",
+ "last_yt_ts": "2026-12-03T12:34:49.833799",
  "th_var": {
   "iritai_fuan_v3.mp4": 1,
   "kaiso_fune_v3.mp4": 0,
@@ -2132,7 +2134,8 @@
   "ccna_20261007_0541.mp4": 0
  },
  "yt_apps_today": [
-  "6793729335"
+  "6793729335",
+  "6778490302"
  ],
  "ig_var": {
   "game_kakikyuuka_20260816_0400.mp4": 0,
@@ -3284,7 +3287,8 @@
   "ht_scroll_nanbonme_20261125.mp4",
   "ht_scroll_nannen_20261125.mp4",
   "ht_scroll_densha_20261125.mp4",
-  "mileigo_20261202_2021.mp4"
+  "mileigo_20261202_2021.mp4",
+  "yobi_20261202_2021.mp4"
  ],
  "th_rep": {
   "iritai_soukoho_20260730_1205.mp4": 0,
