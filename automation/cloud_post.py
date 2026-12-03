@@ -93,6 +93,15 @@ except Exception:
     EXP = None
 
 
+# 【2026-12-03 konan「なぜビルメンのやつになってる？」】experiment.json が 12/03 に期限切れになった朝、Threads が全アプリの周回に戻り
+# 消防設備士 乙6 を出した。Threads(@unknownfreedom.1)に出すアプリは期間限定の設定と切り離して automation/threads_only.json で固定する。
+# ファイルが無い・app が空なら従来どおり全アプリの周回。
+try:
+    THREADS_ONLY_APP = (json.load(open(os.path.join(HERE, "threads_only.json"))).get("app") or "").strip() or None
+except Exception:
+    THREADS_ONLY_APP = None
+
+
 def _exp_hours(k):
     """experiment.json の hours[k] を時刻のリストで返す(数値1つでもリストでも可)。"""
     v = EXP["hours"][k]
@@ -1071,12 +1080,14 @@ for _h in _slots:
     # 枠の総数(THREADS_DAILY_SLOTS)は増やさない=中身の入替えだけ(konan「何投稿もすると分散する」)。
     # 判定は claude-tools/scripts/text_focus.py(毎日・ASC 実売上)。
     tp = _pinned("threads")
-    if tp is None and EXP:
+    _th_only = EXP["app"] if EXP else THREADS_ONLY_APP
+    if tp is None and _th_only:
         # 【2026-11-25 konan】期間中の Threads は EXP["app"] だけ。出せない時は他アプリで埋めず、その枠を見送る。
-        tp = next((p_ for p_ in POSTS if p_.get("app") == EXP["app"] and p_.get("threads_text") and cooled("threads", p_)), None)
+        # 【2026-12-03】期間が切れた後も threads_only.json のアプリだけに固定する(上の THREADS_ONLY_APP)。
+        tp = next((p_ for p_ in POSTS if p_.get("app") == _th_only and p_.get("threads_text") and cooled("threads", p_)), None)
         if tp is None:
             _th_done.append(_h); save_state()
-            print(f"  threads: {_h}時枠 {EXP['app']} に出せる投稿が無い=見送り(期間中は他アプリで埋めない)"); continue
+            print(f"  threads: {_h}時枠 {_th_only} に出せる投稿が無い=見送り(他アプリで埋めない)"); continue
     if tp is None and TEXT_FOCUS.get("app") and _h in TH_ACTIVE_HOURS[:int(TEXT_FOCUS.get("slots", 0))]:
         tp = next((p_ for p_ in POSTS if p_.get("app") == TEXT_FOCUS["app"] and cooled("threads", p_)), None)
         if tp is not None:
