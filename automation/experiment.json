@@ -1,24 +1,24 @@
 {
- "note": "konan 2026-11-25 19:00「1日1本で行こう。スレッドではワンライフ / インスタとYouTubeではひたたん / xとYouTubeの文字投稿もワンライフ。来週の水曜日まで。全部1日1個。バンされないように徹底」→ 11/25夜〜12/02(水)。12/03 に自動で元の運用へ戻る。動画はひた単の未投稿分を全部許可(allow_videos キー無し)。時刻は 10/28 researcher の1日1本調査(YT19・IG18)、Threads は 11/25 再開時の6時枠のまま。X・YT投稿タブは scripts/daily_text_post.py(20:40・ワンライフ・1本ずつ)で、この hours は読まれない(記録用)",
- "until": "2026-12-03",
- "app": "ワンライフ：80億分の1の人生",
- "video_app": "ひたすら英単語 - ひた単",
- "hours": {
-  "youtube": [
-   19
-  ],
-  "instagram": [
-   18
-  ],
-  "threads": [
-   6
-  ],
-  "x_manual": [
-   20
-  ],
-  "yt_community_manual": [
-   20
-  ]
- },
- "threads_from": 0
+  "note": "konan 2026-11-25 19:00「1日1本で行こう。スレッドではワンライフ / インスタとYouTubeではひたたん / xとYouTubeの文字投稿もワンライフ。来週の水曜日まで。全部1日1個。バンされないように徹底」→ 11/25夜〜12/02(水)。12/03 に自動で元の運用へ戻る。動画はひた単の未投稿分を全部許可(allow_videos キー無し)。時刻は 10/28 researcher の1日1本調査(YT19・IG18)、Threads は 11/25 再開時の6時枠のまま。X・YT投稿タブは scripts/daily_text_post.py(20:40・ワンライフ・1本ずつ)で、この hours は読まれない(記録用)",
+  "until": "2026-12-03",
+  "app": "ワンライフ：80億分の1の人生",
+  "video_app": "ひたすら英単語 - ひた単",
+  "hours": {
+    "youtube": [
+      19
+    ],
+    "instagram": [
+      18
+    ],
+    "threads": [
+      18
+    ],
+    "x_manual": [
+      20
+    ],
+    "yt_community_manual": [
+      20
+    ]
+  },
+  "threads_from": 0
 }
