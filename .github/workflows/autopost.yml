@@ -10,7 +10,12 @@ on:
     # 各チャンネルの本数は「その日の目標に対する不足分」で決まる(IG=_ig_slot_target,
     # YT=_behind, Threads=枠)ので、ラン数を増やしても1日の投稿本数は増えない。
     - cron: '17,47 * * * *'
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      th_now_hour:
+        description: 'Threadsを今すぐ出す時刻(JST時)'
+        required: false
+        default: ''
 concurrency:
   group: autopost
   cancel-in-progress: false
@@ -113,6 +118,7 @@ jobs:
           # アプリ投稿の宛先を さくっとチョコビ(@sakuttotyokobi)に切替。ロック解除後に戻す。
           # 2026-11-25: 宛先を @unknownfreedom.1 に切替(@sakuttotyokobi は 10/30 から本人確認で停止中)。
           THREADS_USER_ID: ${{ secrets.UF_THREADS_USER_ID }}
+          TH_NOW_HOUR: ${{ inputs.th_now_hour }}
           THREADS_ACCESS_TOKEN: ${{ secrets.UF_THREADS_ACCESS_TOKEN }}
           # note集客は別アカ @sakuttotyokobi。未設定なら note枠は作られない(さくさくには絶対に出さない)
           # 【2026-08-30 konan指示】「ノート投稿も1日1投稿毎日昼の12:00ね。他のアプリ宣伝の

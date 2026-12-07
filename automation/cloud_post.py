@@ -939,6 +939,10 @@ if EXP:
 # 【2026-08-31】pin の時刻を枠として足す。Threads は「枠の時間でなければ投稿しない」ので、
 # 枠数だけ増やしても pin の時刻(konan の言う「今」)には出ない。時刻そのものを枠にする。
 TH_ACTIVE_HOURS += [h for h in _PIN_HOURS if h not in TH_ACTIVE_HOURS and h != NOTE_HOUR]
+# 2026-12-07: 手動ラン用の臨時枠(workflow_dispatch の th_now_hour)。空なら何もしない。
+_th_now = os.environ.get("TH_NOW_HOUR", "").strip()
+if _th_now.isdigit() and int(_th_now) not in TH_ACTIVE_HOURS:
+    TH_ACTIVE_HOURS.append(int(_th_now))
 # 【2026-10-31】THREADS_MAX_PER_DAY=0 は停止の指示。枠の判定は日次上限を見ないので、EXP の hours が
 # 0 を上書きして停止中のアカウントへ45分おきに投稿を試み、ラン全体が失敗扱いになっていた。
 if THREADS_MAX_PER_DAY <= 0:
