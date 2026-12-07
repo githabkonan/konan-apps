@@ -123,6 +123,15 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: python3 automation/cloud_post.py
+      # 2026-12-07: Threads の鍵が失効しても run が success のまま4日止まった(quota取得失敗を握りつぶしていた)。
+      # 鍵が通らなければ run を赤にして朝チェックで気づけるようにする。Persist は if: always() なので止まらない。
+      - name: Threads token check
+        if: always()
+        env:
+          TOK: ${{ secrets.UF_THREADS_ACCESS_TOKEN }}
+        run: |
+          r=$(curl -s "https://graph.threads.net/v1.0/me?fields=username&access_token=$TOK")
+          echo "$r" | grep -q '"username"' || { echo "::error::Threads token invalid: $(echo "$r" | head -c 200)"; exit 1; }
       # 【2026-08-08】以前は `git pull --rebase` で、こちらが同時にpushしていると
       # "could not apply ... chore: autopost state" で落ち、**投稿は成功しているのに state だけ消える**
       # (=72hクールダウンの記録が飛ぶ)事故が起きた。競合しても取りこぼさないよう意味を分かって合流させる。
