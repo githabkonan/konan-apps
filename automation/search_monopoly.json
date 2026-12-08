@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T05:40",
+ "updated": "2026-12-09T05:40",
  "rule": "video_ok = CTA語のApp Store検索(JP上位25件)に、題名か説明冒頭が題材語で被る他社が0本(無関係アプリは数えない・konan 10/28 15:32)",
  "apps": {
   "ひた単": {
@@ -18,7 +18,7 @@
     "スポットバイトル - すぐに働ける単発バイト探し"
    ],
    "video_ok": false,
-   "checked": "2026-12-08T05:40"
+   "checked": "2026-12-09T05:40"
   },
   "自衛官入隊試験対策": {
    "term": "自衛官入隊試験対策",
@@ -36,7 +36,7 @@
     "自衛消防技術試験対策クイズ"
    ],
    "video_ok": false,
-   "checked": "2026-12-08T05:40"
+   "checked": "2026-12-09T05:40"
   },
   "自衛官海曹昇任試験対策": {
    "term": "海曹昇任",
@@ -50,7 +50,7 @@
    "unrelated": 0,
    "unrelated_top": [],
    "video_ok": false,
-   "checked": "2026-12-08T05:40"
+   "checked": "2026-12-09T05:40"
   },
   "自衛官一般幹部候補生試験対策": {
    "term": "自衛官一般幹部候補生試験対策",
@@ -63,7 +63,7 @@
    "unrelated": 0,
    "unrelated_top": [],
    "video_ok": false,
-   "checked": "2026-12-08T05:40"
+   "checked": "2026-12-09T05:40"
   },
   "kankokugonoh": {
    "term": "kankokugonoh",
@@ -73,7 +73,7 @@
    "unrelated": 0,
    "unrelated_top": [],
    "video_ok": false,
-   "checked": "2026-12-08T05:40"
+   "checked": "2026-12-09T05:40"
   },
   "自衛官空曹昇任試験対策": {
    "term": "空曹昇任",
@@ -87,7 +87,7 @@
    "unrelated": 0,
    "unrelated_top": [],
    "video_ok": false,
-   "checked": "2026-12-08T05:40"
+   "checked": "2026-12-09T05:40"
   },
   "ミリタリー英語トレーナー": {
    "term": "ミリタリー英語",
@@ -99,25 +99,25 @@
     "NATOフォネティックコード 欧文通話表 英語発音練習"
    ],
    "video_ok": true,
-   "checked": "2026-12-08T05:40"
+   "checked": "2026-12-09T05:40"
   },
   "推しログ:推し活の記録帳": {
    "term": "推しログ:推し活の記録帳",
    "mine_found": true,
-   "others": 18,
+   "others": 19,
    "top_others": [
     "SNS風日記・メモ帳 シークログ - 秘密の独り言や推し活 [推し]",
     "推し活アプリ Pics - 推し管理・記録するカレンダー日記 [推し]",
     "人のめも-メモリオ-家族や親戚の記録、顧客管理、推し活メモ [推し]"
    ],
-   "unrelated": 6,
+   "unrelated": 5,
    "unrelated_top": [
     "シンプルノート - メモ帳・ノート管理(めも帳)のメモアプリ",
     "Caho日記帳 人気のかわいい鍵付きカレンダー日記アプリ",
     "コレクション管理 - NoteIt：画像・メモ・評価の記録帳"
    ],
    "video_ok": false,
-   "checked": "2026-12-08T05:40"
+   "checked": "2026-12-09T05:40"
   },
   "QC検定3級 総合対策": {
    "term": "QC検定3級",
@@ -128,14 +128,13 @@
     "QC検定 3級試験対策クイズ [QC検定]",
     "QC検定®3級 試験対策 問題集 [QC検定/品質管理]"
    ],
-   "unrelated": 3,
+   "unrelated": 2,
    "unrelated_top": [
     "シンプルToDoリスト・タスク - 洗練されたタスクアプリ",
-    "継続する技術｜ダイエットも筋トレも記録・習慣化で目標達成",
-    "統計検定３級 用語集"
+    "継続する技術｜ダイエットも筋トレも記録・習慣化で目標達成"
    ],
    "video_ok": false,
-   "checked": "2026-12-08T05:40"
+   "checked": "2026-12-09T05:40"
   },
   "自衛官陸曹昇任試験対策": {
    "term": "陸曹昇任",
@@ -148,14 +147,15 @@
    "unrelated": 0,
    "unrelated_top": [],
    "video_ok": false,
-   "checked": "2026-12-08T05:40"
+   "checked": "2026-12-09T05:40"
   },
   "TASK LEVELING": {
    "term": "TASK LEVELING",
    "mine_found": true,
-   "others": 1,
+   "others": 2,
    "top_others": [
-    "SideQuest - Task RPG [タスク/レベル/RPG/Task]"
+    "SideQuest - Task RPG [タスク/レベル/RPG/Task]",
+    "Levelyss [RPG/Task/Level]"
    ],
    "unrelated": 2,
    "unrelated_top": [
@@ -163,7 +163,7 @@
     "Main Quest: Time Log"
    ],
    "video_ok": false,
-   "checked": "2026-12-08T05:40"
+   "checked": "2026-12-09T05:40"
   },
   "運行管理者(貨物) 試験対策": {
    "term": "運行管理者",
@@ -180,7 +180,7 @@
     "NCS運行支援"
    ],
    "video_ok": false,
-   "checked": "2026-12-08T05:40"
+   "checked": "2026-12-09T05:40"
   },
   "予備自衛官補 採用試験対策": {
    "term": "予備自衛官補",
@@ -190,7 +190,7 @@
    "unrelated": 0,
    "unrelated_top": [],
    "video_ok": true,
-   "checked": "2026-12-08T05:40"
+   "checked": "2026-12-09T05:40"
   },
   "ミリタリー中国語トレーナー": {
    "term": "ミリタリー中国語",
@@ -200,7 +200,7 @@
    "unrelated": 0,
    "unrelated_top": [],
    "video_ok": false,
-   "checked": "2026-12-08T05:40",
+   "checked": "2026-12-09T05:40",
    "blocked": true
   },
   "ショートスリーパー育成プログラム": {
@@ -211,7 +211,7 @@
    "unrelated": 0,
    "unrelated_top": [],
    "video_ok": false,
-   "checked": "2026-12-08T05:40",
+   "checked": "2026-12-09T05:40",
    "blocked": true
   },
   "海上保安学校 学生採用試験対策": {
@@ -222,7 +222,7 @@
    "unrelated": 0,
    "unrelated_top": [],
    "video_ok": true,
-   "checked": "2026-12-08T05:40"
+   "checked": "2026-12-09T05:40"
   },
   "一陸技 試験対策": {
    "term": "一陸技",
@@ -240,7 +240,7 @@
     "心理咨询-抑郁焦虑和情感咨询平台"
    ],
    "video_ok": false,
-   "checked": "2026-12-08T05:40"
+   "checked": "2026-12-09T05:40"
   },
   "運行管理者(旅客) 試験対策": {
    "term": "運行管理者 旅客",
@@ -254,7 +254,7 @@
    "unrelated": 0,
    "unrelated_top": [],
    "video_ok": false,
-   "checked": "2026-12-08T05:40"
+   "checked": "2026-12-09T05:40"
   },
   "消防設備士 乙6 試験対策": {
    "term": "消防設備士 乙6",
@@ -270,7 +270,7 @@
     "三冷・ボイラー・危険物・電工-パスモン"
    ],
    "video_ok": false,
-   "checked": "2026-12-08T05:40"
+   "checked": "2026-12-09T05:40"
   },
   "消防設備士 甲4 試験対策": {
    "term": "消防設備士 甲4",
@@ -284,7 +284,7 @@
    "unrelated": 0,
    "unrelated_top": [],
    "video_ok": false,
-   "checked": "2026-12-08T05:40"
+   "checked": "2026-12-09T05:40"
   },
   "散財シミュレーションRPG": {
    "term": "散財シミュレーションRPG",
@@ -294,7 +294,7 @@
    "unrelated": 0,
    "unrelated_top": [],
    "video_ok": true,
-   "checked": "2026-12-08T05:40"
+   "checked": "2026-12-09T05:40"
   },
   "QC検定2級 総合対策": {
    "term": "QC検定2級",
@@ -310,7 +310,7 @@
     "統計検定2級 試験対策・問題集"
    ],
    "video_ok": false,
-   "checked": "2026-12-08T05:40"
+   "checked": "2026-12-09T05:40"
   },
   "韓国語脳トレーナー": {
    "term": "韓国語脳トレーナー",
@@ -320,7 +320,7 @@
    "unrelated": 0,
    "unrelated_top": [],
    "video_ok": true,
-   "checked": "2026-12-08T05:40"
+   "checked": "2026-12-09T05:40"
   },
   "CCNA試験対策 200-301": {
    "term": "CCNA",
@@ -334,7 +334,7 @@
    "unrelated": 0,
    "unrelated_top": [],
    "video_ok": false,
-   "checked": "2026-12-08T05:40"
+   "checked": "2026-12-09T05:40"
   },
   "自衛官一般幹部候補生試験対策 幹部候補曹対応": {
    "term": "自衛官一般幹部候補生試験対策",
@@ -347,7 +347,7 @@
    "unrelated": 0,
    "unrelated_top": [],
    "video_ok": false,
-   "checked": "2026-12-08T05:40"
+   "checked": "2026-12-09T05:40"
   },
   "ワンライフ：80億分の1の人生": {
    "term": "ワンライフ",
@@ -365,7 +365,7 @@
     "一生一拳：武道家の道"
    ],
    "video_ok": false,
-   "checked": "2026-12-08T05:40"
+   "checked": "2026-12-09T05:40"
   },
   "BIO HACK：健康年齢": {
    "term": "BIO HACK",
@@ -383,7 +383,7 @@
     "Bio-Calculator"
    ],
    "video_ok": false,
-   "checked": "2026-12-08T05:40"
+   "checked": "2026-12-09T05:40"
   },
   "ひたすら英単語 - ひた単": {
    "term": "ひたすら英単語",
@@ -393,7 +393,7 @@
    "unrelated": 0,
    "unrelated_top": [],
    "video_ok": true,
-   "checked": "2026-12-08T05:40"
+   "checked": "2026-12-09T05:40"
   },
   "5 minutes - 5分以内に死ぬ": {
    "term": "5分以内に死ぬ",
@@ -403,7 +403,17 @@
    "unrelated": 0,
    "unrelated_top": [],
    "video_ok": true,
-   "checked": "2026-12-08T05:40"
+   "checked": "2026-12-09T05:40"
+  },
+  "防衛時事": {
+   "term": "防衛時事",
+   "mine_found": false,
+   "others": 0,
+   "top_others": [],
+   "unrelated": 0,
+   "unrelated_top": [],
+   "video_ok": false,
+   "checked": "2026-12-09T05:40"
   },
   "Esthetician Exam: Board Prep": {
    "term": "Esthetician Exam: Board Prep",
@@ -417,7 +427,7 @@
    "unrelated": 0,
    "unrelated_top": [],
    "video_ok": false,
-   "checked": "2026-12-08T05:40"
+   "checked": "2026-12-09T05:40"
   },
   "国税専門官 仕訳帳": {
    "term": "国税専門官 仕訳帳",
@@ -427,7 +437,7 @@
    "unrelated": 0,
    "unrelated_top": [],
    "video_ok": true,
-   "checked": "2026-12-08T05:40"
+   "checked": "2026-12-09T05:40"
   },
   "工事担任者 DD第1種 試験対策": {
    "term": "DD第1種",
@@ -439,7 +449,7 @@
    "unrelated": 0,
    "unrelated_top": [],
    "video_ok": false,
-   "checked": "2026-12-08T05:40"
+   "checked": "2026-12-09T05:40"
   },
   "入国警備官 入管法": {
    "term": "入国警備官",
@@ -455,7 +465,7 @@
     "国境警察シミュレーター"
    ],
    "video_ok": false,
-   "checked": "2026-12-08T05:40"
+   "checked": "2026-12-09T05:40"
   },
   "自家用操縦士 学科試験対策": {
    "term": "自家用操縦士 学科試験対策",
@@ -473,7 +483,7 @@
     "第二級陸上特殊無線技士　試験対策"
    ],
    "video_ok": false,
-   "checked": "2026-12-08T05:40"
+   "checked": "2026-12-09T05:40"
   }
  }
 }

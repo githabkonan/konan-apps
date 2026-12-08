@@ -1,16 +1,18 @@
 {
- "updated": "2026-12-08T05:40",
- "since": "2026-12-01",
- "total_jpy": 1785,
+ "updated": "2026-12-09T05:40",
+ "since": "2026-12-02",
+ "total_jpy": 2465,
  "app": null,
- "share": 0.381,
+ "share": 0.276,
  "slots": 0,
  "by_app": {
   "ひたすら英単語 - ひた単": 680,
   "ワンライフ：80億分の1の人生": 680,
+  "?jcgexam": 680,
   "?sololevel-001": 425,
   "?jsdf-rikusou-001": 0,
   "?jsdfyobi-ios-2026": 0,
-  "?jsdf-rikuso-shiken-001": 0
+  "?jsdf-rikuso-shiken-001": 0,
+  "?koushu4-001": 0
  }
 }
