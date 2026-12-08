@@ -16,6 +16,10 @@ on:
         description: 'Threadsを今すぐ出す時刻(JST時)'
         required: false
         default: ''
+      threads_dry:
+        description: 'Threads複数アカを投稿せず確認だけ(1で有効)'
+        required: false
+        default: ''
 concurrency:
   group: autopost
   cancel-in-progress: false
@@ -110,7 +114,8 @@ jobs:
           # 2026-11-25 konan が新アカ @unknownfreedom.1 を作成し「アプリの集客」に使うと指示。公式API接続済み(secrets.UF_THREADS_*)。
           # 立ち上げは 1本/日・1枠(6時)。枠数と日次上限は同じ数字にする。増やす条件は 1本あたり再生>20(F-436)。
           # 旧2アカは同型宣伝の連投で停止している。text_posts.json の未投稿原稿を切らさないこと。
-          THREADS_MAX_PER_DAY: "1"
+          # 2026-12-09 Threads は threads_multi.py(下の step)へ移した。7アカ×各1本/日・URLは返信欄。ここは 0 のまま(戻すと二重投稿)。
+          THREADS_MAX_PER_DAY: "0"
           THREADS_DAILY_SLOTS: "1"   # (旧4) 2026-10-28 konan「深夜枠も欲しい」→ 23時を追加。 2026-09-20: アプリ宣伝は @sakuttotyokobi に完全移行(旧さくさくは凍結で廃止)。移行直後なので 2本/日で慣らす。note枠は廃止
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
@@ -129,6 +134,27 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: python3 automation/cloud_post.py
+      # 【2026-12-09】Threads 複数アカウント(1アカ=1ジャンル・各1本/日・URLは自己返信)。表は automation/threads_accounts.json。
+      # 失敗・原稿切れは赤にする。Persist は if: always() なので state は必ず保存される。
+      - name: Threads multi-account
+        if: always()
+        env:
+          SAKU_THREADS_USER_ID: ${{ secrets.SAKU_THREADS_USER_ID }}
+          SAKU_THREADS_ACCESS_TOKEN: ${{ secrets.SAKU_THREADS_ACCESS_TOKEN }}
+          SAKUTTO_THREADS_USER_ID: ${{ secrets.SAKUTTO_THREADS_USER_ID }}
+          SAKUTTO_THREADS_ACCESS_TOKEN: ${{ secrets.SAKUTTO_THREADS_ACCESS_TOKEN }}
+          UF_THREADS_USER_ID: ${{ secrets.UF_THREADS_USER_ID }}
+          UF_THREADS_ACCESS_TOKEN: ${{ secrets.UF_THREADS_ACCESS_TOKEN }}
+          QUAN_THREADS_USER_ID: ${{ secrets.QUAN_THREADS_USER_ID }}
+          QUAN_THREADS_ACCESS_TOKEN: ${{ secrets.QUAN_THREADS_ACCESS_TOKEN }}
+          HEALTH_THREADS_USER_ID: ${{ secrets.HEALTH_THREADS_USER_ID }}
+          HEALTH_THREADS_ACCESS_TOKEN: ${{ secrets.HEALTH_THREADS_ACCESS_TOKEN }}
+          IT_THREADS_USER_ID: ${{ secrets.IT_THREADS_USER_ID }}
+          IT_THREADS_ACCESS_TOKEN: ${{ secrets.IT_THREADS_ACCESS_TOKEN }}
+          FIELD_THREADS_USER_ID: ${{ secrets.FIELD_THREADS_USER_ID }}
+          FIELD_THREADS_ACCESS_TOKEN: ${{ secrets.FIELD_THREADS_ACCESS_TOKEN }}
+          DRY: ${{ inputs.threads_dry }}
+        run: python3 automation/threads_multi.py
       # 2026-12-07: Threads の鍵が失効しても run が success のまま4日止まった(quota取得失敗を握りつぶしていた)。
       # 鍵が通らなければ run を赤にして朝チェックで気づけるようにする。Persist は if: always() なので止まらない。
       - name: Threads token check
@@ -149,12 +175,14 @@ jobs:
           # 【F-442】このランが書いた state を退避。リトライ時の reset --hard で作業ツリーの
           # state.json が origin の古い版に戻り、ランの投稿記録ごと消えていた(=次のランが同じ枠を再投稿)。
           cp automation/state.json /tmp/run_state.json
+          cp automation/threads_multi_state.json /tmp/run_tm_state.json 2>/dev/null || echo '{}' > /tmp/run_tm_state.json
           for i in 1 2 3 4 5; do
             git fetch origin main
             git show origin/main:automation/state.json > /tmp/remote_state.json 2>/dev/null || echo '{}' > /tmp/remote_state.json
             cp /tmp/run_state.json automation/state.json
+            cp /tmp/run_tm_state.json automation/threads_multi_state.json   # このジョブだけが書く(concurrency で直列)ので、ランの版を正とする
             python3 automation/merge_state.py /tmp/remote_state.json
-            git add automation/state.json
+            git add automation/state.json automation/threads_multi_state.json
             git diff --cached --quiet && { echo "state 変化なし"; exit 0; }
             git commit -m "chore: autopost state"
             git reset --hard HEAD >/dev/null

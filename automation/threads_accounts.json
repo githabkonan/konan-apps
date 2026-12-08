@@ -1,0 +1,64 @@
+{
+ "note": "1アカウント=1ジャンル=別アプリ。各1本/日。時刻は JST。enabled:false は鍵が未接続。割当は konan 2026-12-09。",
+ "accounts": [
+  {
+   "key": "saku",
+   "handle": "tyokobisakusaku",
+   "genre": "自衛隊",
+   "queue": "threads_q/jsdf.json",
+   "hour_jst": 18,
+   "secret": "SAKU"
+  },
+  {
+   "key": "sakutto",
+   "handle": "sakuttotyokobi",
+   "genre": "人生・ワンライフ",
+   "queue": "threads_q/onelife.json",
+   "hour_jst": 18,
+   "secret": "SAKUTTO"
+  },
+  {
+   "key": "uf",
+   "handle": "unknownfreedom.1",
+   "genre": "note・Kindle発信",
+   "queue": "threads_q/uf.json",
+   "hour_jst": 18,
+   "secret": "UF"
+  },
+  {
+   "key": "quan",
+   "handle": "quan171718",
+   "genre": "英語・語学",
+   "queue": "threads_q/lang.json",
+   "hour_jst": 19,
+   "secret": "QUAN"
+  },
+  {
+   "key": "health",
+   "handle": "",
+   "genre": "健康・睡眠・習慣",
+   "queue": "threads_q/health.json",
+   "hour_jst": 20,
+   "secret": "HEALTH",
+   "enabled": false
+  },
+  {
+   "key": "it",
+   "handle": "",
+   "genre": "IT・通信資格",
+   "queue": "threads_q/it.json",
+   "hour_jst": 21,
+   "secret": "IT",
+   "enabled": false
+  },
+  {
+   "key": "field",
+   "handle": "",
+   "genre": "現場系資格",
+   "queue": "threads_q/field.json",
+   "hour_jst": 12,
+   "secret": "FIELD",
+   "enabled": false
+  }
+ ]
+}

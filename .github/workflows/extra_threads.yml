@@ -1,7 +1,6 @@
 name: extra_threads
 on:
-  schedule:
-    - cron: "3 9 * * *"   # JST 18:03 のみ(konan 12/8「18時にしろ」)
+  # 2026-12-09 定時は停止。sakutto / UF は autopost.yml の threads_multi.py へ移した(ここを戻すと二重投稿)。
   workflow_dispatch:
     inputs:
       force: {default: ""}
