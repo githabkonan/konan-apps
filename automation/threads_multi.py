@@ -42,6 +42,17 @@ def publish(uid, tok, text, reply_to=None):
     return call(f"{uid}/threads_publish", {"creation_id": cid, "access_token": tok})["id"]
 
 
+PT = "128934847"                           # App Store Connect の provider ID(キャンペーンリンク用)
+
+
+def campaign(url, key):
+    """App Store の URL にキャンペーン印を付ける(ct=th_<アカウントkey>)。
+    App Store Connect の App アナリティクス →「キャンペーン」で、どのアカウントから何件入ったかが分かる。"""
+    if url and "apps.apple.com" in url and "ct=" not in url:
+        url += ("&" if "?" in url else "?") + f"pt={PT}&ct=th_{key}&mt=8"
+    return url
+
+
 def reply_url(uid, tok, pid, url):
     time.sleep(25)                         # 公開直後は返信先が未反映のことがある
     return publish(uid, tok, url, reply_to=pid)
@@ -117,9 +128,9 @@ def main():
             json.dump(state, open(STATE_F, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
             if item.get("reply"):
                 try:
-                    reply_url(uid, tok, pid, item["reply"]); print(f"{key}: URL 返信 OK")
+                    reply_url(uid, tok, pid, campaign(item["reply"], key)); print(f"{key}: URL 返信 OK")
                 except Exception as e:
-                    st["pending_reply"] = {"pid": pid, "url": item["reply"], "tries": 1}
+                    st["pending_reply"] = {"pid": pid, "url": campaign(item["reply"], key), "tries": 1}
                     errors.append(f"{key}: URL 返信に失敗(次のランで再試行){str(e)[:120]}")
             if left - 1 <= STOCK_WARN:
                 print(f"::warning::{key}: 原稿の残りが {left - 1} 本")
