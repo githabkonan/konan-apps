@@ -1,5 +1,5 @@
 {
- "note": "1アカウント=1ジャンル=別アプリ。各1本/日。時刻は JST。enabled:false は鍵が未接続。割当は konan 2026-12-09。",
+ "note": "1アカウント=1ジャンル=別アプリ。各1本/日。時刻は JST。enabled:false は鍵が未接続。割当は konan 2026-12-09。 2026-12-09 konan「noteとkindleは一旦中止」→ uf は note・Kindle 発信をやめ、習慣・タスク管理へ。",
  "accounts": [
   {
    "key": "saku",
@@ -20,8 +20,8 @@
   {
    "key": "uf",
    "handle": "unknownfreedom.1",
-   "genre": "note・Kindle発信",
-   "queue": "threads_q/uf.json",
+   "genre": "習慣・タスク管理(TASK LEVELING)",
+   "queue": "threads_q/habit.json",
    "hour_jst": 18,
    "secret": "UF"
   },
@@ -36,7 +36,7 @@
   {
    "key": "health",
    "handle": "martaupeace",
-   "genre": "健康・睡眠・習慣",
+   "genre": "健康・睡眠(BIO HACK・ショートスリーパー)",
    "queue": "threads_q/health.json",
    "hour_jst": 20,
    "secret": "HEALTH"
