@@ -1,1 +1,18 @@
-{}
+{
+ "saku": {
+  "next": 0,
+  "last_date": ""
+ },
+ "sakutto": {
+  "next": 0,
+  "last_date": ""
+ },
+ "uf": {
+  "next": 0,
+  "last_date": ""
+ },
+ "quan": {
+  "next": 0,
+  "last_date": ""
+ }
+}
