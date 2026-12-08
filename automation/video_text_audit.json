@@ -2061,5 +2061,31 @@
  "news_20261211_kassoudan.mp4:6826541": {
   "ok": true,
   "hits": []
+ },
+ "news_20261212_osprey.mp4:6394000": {
+  "ok": true,
+  "hits": []
+ },
+ "news_20261213_kyuyo.mp4:5724703": {
+  "ok": false,
+  "hits": [
+   "円価格[※画像はイメージです 高卒で入隊した自衛官 月給が25万300円に ※画像はイメージです 高卒で入隊した自衛官 月給が25万]"
+  ]
+ },
+ "news_20261214_sensha.mp4:6806454": {
+  "ok": true,
+  "hits": []
+ },
+ "news_20261213_kyuyo.mp4:5652029": {
+  "ok": true,
+  "hits": []
+ },
+ "news_20261215_scramble.mp4:7230808": {
+  "ok": true,
+  "hits": []
+ },
+ "news_20261216_p1.mp4:7575646": {
+  "ok": true,
+  "hits": []
  }
 }
