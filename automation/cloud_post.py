@@ -442,10 +442,13 @@ def threads_text(post):
         i = int(used.get(post.get("app"), -1)) + 1
         if EXP and post.get("app") == EXP["app"]:
             i = max(i, int(EXP.get("threads_from", 0)))  # マーケター以前の原稿は使わない
-        used[post.get("app")] = i
         if i >= len(native):
-            print(f"WARN text_posts.json の {post.get('app')} を一周した(新しい原稿を足すこと)")
-        return native[i % len(native)].strip()[:500]
+            # 【2026-12-08 F-615】一周したら同じ文を出さずに止める(同文の再投稿=スパム判定の危険)。
+            # 旧実装は i % len で先頭から再投稿し、カウンタも進み続けて後から足した原稿を飛ばしていた。
+            raise RuntimeError(f"text_posts.json の {post.get('app')} の Threads 原稿を使い切った"
+                               f"(index {i} / {len(native)}本)。原稿を足すまで投稿しない")
+        used[post.get("app")] = i
+        return native[i].strip()[:500]
     base = (post.get("threads_text") or "").strip()
     key = post.get("video") or post.get("app")
     pool = THREADS_VARIANTS.get(key) or []
@@ -1319,6 +1322,10 @@ if not results:
     # 見送りは1ランだけ見れば正常に見える。だが**一日を通して0本**なら、それは谷ではなく故障
     # (在庫の全隔離・ローテ表の空・クールダウンの計算ミス等)。8/11-12 の16時間半停止も
     # 誰も気づかないまま進んだ。昼を過ぎて0本なら失敗として鳴らす(=GitHubが通知を出す)。
-    if now.hour >= 12 and all(_today_count(p) == 0 for p in ("instagram", "threads")):
-        print("ALERT: 正午を過ぎて本日の投稿が0本 — 見送りではなく配信ラインの故障")
+    # 【2026-12-08】12/7 に全媒体を18時台1本へ寄せたため「正午」固定だと 12-17時の全ランが誤報になった。
+    # 今日の最初の予定枠(IG・Threads)から3時間過ぎても0本なら故障とみなす(枠設定から自動で決まる)。
+    _first_slot = min(list(IG_ACTIVE_HOURS) + list(TH_ACTIVE_HOURS) or [9])
+    _alarm_hour = max(12, min(23, _first_slot + 3))
+    if now.hour >= _alarm_hour and all(_today_count(p) == 0 for p in ("instagram", "threads")):
+        print(f"ALERT: {_alarm_hour}時(最初の枠{_first_slot}時+3h)を過ぎて本日の投稿が0本 — 見送りではなく配信ラインの故障")
         sys.exit(1)
