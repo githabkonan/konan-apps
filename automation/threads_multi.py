@@ -13,6 +13,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 B = "https://graph.threads.net/v1.0"
 STATE_F = os.path.join(HERE, "threads_multi_state.json")
 DRY = bool(os.environ.get("DRY"))
+FORCE = bool(os.environ.get("FORCE"))
 ONLY = os.environ.get("ONLY", "")          # 1アカウントだけ動かす(手動テスト用)
 STOCK_WARN = 3                             # 残りがこの本数以下なら警告を出す
 
@@ -83,8 +84,8 @@ def main():
                 print(f"{key}: @{me} OK / 残り{left}本 / 次: {nxt}"); continue
             if st["last_date"] == today:
                 continue                   # 今日はもう出した
-            if now.hour < int(a["hour_jst"]):
-                continue                   # まだ時刻前
+            if now.hour < int(a["hour_jst"]) and not FORCE:
+                continue                   # まだ時刻前(FORCE=1 は手動テスト用。1日1本の上限は外れない)
             if left <= 0:
                 errors.append(f"{key}: 原稿を使い切った({len(q)}本)。足すまで投稿しない"); continue
             item = q[st["next"]]
@@ -94,12 +95,18 @@ def main():
             recent = call(f"me/threads?fields=text,timestamp&limit=5&access_token={urllib.parse.quote(tok)}").get("data", [])
             def _jst(ts):
                 return (datetime.datetime.strptime(ts[:19], "%Y-%m-%dT%H:%M:%S") + datetime.timedelta(hours=9)).strftime("%Y-%m-%d")
-            if any((r.get("text") or "").strip()[:40] == text[:40] for r in recent):
-                st["next"] += 1; st["last_date"] = today
-                print(f"{key}: 同じ原稿が既に出ている → 記録だけ進めて出さない"); continue
             if any(_jst(r["timestamp"]) == today for r in recent if r.get("timestamp")):
                 st["last_date"] = today
                 print(f"{key}: 今日はもう投稿がある → 出さない"); continue
+            # 記録が巻き戻っていても同じ原稿を二度出さない: 既に出ている原稿は飛ばして次へ進む
+            while any((r.get("text") or "").strip()[:40] == text[:40] for r in recent):
+                st["next"] += 1
+                print(f"{key}: 原稿{st['next'] - 1}は既に出ている → 飛ばす")
+                if st["next"] >= len(q):
+                    break
+                item = q[st["next"]]; text = item["text"].strip()
+            if st["next"] >= len(q):
+                errors.append(f"{key}: 原稿を使い切った({len(q)}本)。足すまで投稿しない"); continue
             if "http" in text:
                 errors.append(f"{key}: 原稿{st['next']}の本文に URL がある。出さない"); continue
             pid = publish(uid, tok, text[:500])
