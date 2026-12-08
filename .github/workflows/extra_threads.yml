@@ -1,0 +1,20 @@
+name: extra_threads
+on:
+  schedule:
+    - cron: "3 23,3,12 * * *"   # JST 8:03 / 12:03 / 21:03
+  workflow_dispatch:
+    inputs:
+      force: {default: ""}
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: sakutto (One Life 21時)
+        continue-on-error: true
+        env: {TH_UID: "${{ secrets.SAKUTTO_THREADS_USER_ID }}", TH_TOK: "${{ secrets.SAKUTTO_THREADS_ACCESS_TOKEN }}", FORCE: "${{ inputs.force }}"}
+        run: python3 automation/extra_threads.py sakutto
+      - name: unknownfreedom (8/12/21時)
+        continue-on-error: true
+        env: {TH_UID: "${{ secrets.UF_THREADS_USER_ID }}", TH_TOK: "${{ secrets.UF_THREADS_ACCESS_TOKEN }}", FORCE: "${{ inputs.force }}"}
+        run: python3 automation/extra_threads.py uf
