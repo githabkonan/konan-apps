@@ -43,12 +43,11 @@
   },
   {
    "key": "it",
-   "handle": "",
+   "handle": "kazuya89318",
    "genre": "IT・通信資格",
    "queue": "threads_q/it.json",
    "hour_jst": 21,
-   "secret": "IT",
-   "enabled": false
+   "secret": "IT"
   },
   {
    "key": "field",
