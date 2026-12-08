@@ -23,7 +23,7 @@
 <script>
   var p = new URLSearchParams(location.search);
   var el = document.getElementById('c');
-  if (p.get('code')) { el.textContent = 'Code received.'; }
+  if (p.get('code')) { el.innerHTML = '<button id="b" style="font-size:22px;padding:16px 32px;background:#1877f2;color:#fff;border:0;border-radius:10px">コピーする</button><br><span id="m"></span>'; document.getElementById('b').onclick=function(){navigator.clipboard.writeText(location.href).then(function(){document.getElementById('m').textContent='コピーしました。チャットに貼り付けてください';});}; }
   else if (p.get('error')) { el.textContent = 'Error: ' + (p.get('error_description') || p.get('error')); }
 </script>
 </body>
