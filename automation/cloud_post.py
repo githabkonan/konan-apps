@@ -108,11 +108,13 @@ def _exp_hours(k):
     return sorted(int(x) for x in (v if isinstance(v, list) else [v]))
 
 
+_TODAY_JST = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).date().isoformat()
+
+
 def _video_ok(p):
     # 【2026-12-09 konan「防衛の時事ネタを1日1本18時。アプリの紹介もしなくていい」】type=news は日付つきの時事動画。
     # pin の日より前にローテで前倒しに出さない(「あす配備」の動画が先に出ると中身が嘘になる)。
-    if p.get("type") == "news" and str(p.get("pin") or "")[:10] > datetime.datetime.now(
-            datetime.timezone(datetime.timedelta(hours=9))).date().isoformat():
+    if p.get("type") == "news" and str(p.get("pin") or "")[:10] > _TODAY_JST:
         return False
     if EXP:
         # 【2026-11-25 konan「スレッドではワンライフ、インスタとYouTubeではひたたん」】動画のアプリは video_app(無ければ app)。
