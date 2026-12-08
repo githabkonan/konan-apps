@@ -36,9 +36,21 @@ API = "https://www.googleapis.com/youtube/v3"
 
 
 def _get(url, tok, **params):
+    # 2026-11-10: 読み取り途中の socket.timeout で yt-credit-append(launchd)が exit=1 になった。
+    # GET は副作用が無いので、一時的な通信エラーだけ間隔を空けて3回まで取り直す。HTTP 4xx は即失敗。
+    import socket, time, urllib.error
     q = urllib.parse.urlencode(params)
-    req = urllib.request.Request(f"{url}?{q}", headers={"Authorization": f"Bearer {tok}"})
-    return json.load(urllib.request.urlopen(req, timeout=60))
+    for i in range(3):
+        req = urllib.request.Request(f"{url}?{q}", headers={"Authorization": f"Bearer {tok}"})
+        try:
+            return json.load(urllib.request.urlopen(req, timeout=60))
+        except urllib.error.HTTPError as e:
+            if e.code < 500 or i == 2:
+                raise
+        except (socket.timeout, TimeoutError, ConnectionError, urllib.error.URLError):
+            if i == 2:
+                raise
+        time.sleep(5 * (i + 1))
 
 
 LOCAL_CRED = "/Users/konan/claude-tools/marketing/auto-post/credentials/youtube.json"
