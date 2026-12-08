@@ -35,12 +35,11 @@
   },
   {
    "key": "health",
-   "handle": "",
+   "handle": "martaupeace",
    "genre": "健康・睡眠・習慣",
    "queue": "threads_q/health.json",
    "hour_jst": 20,
-   "secret": "HEALTH",
-   "enabled": false
+   "secret": "HEALTH"
   },
   {
    "key": "it",
