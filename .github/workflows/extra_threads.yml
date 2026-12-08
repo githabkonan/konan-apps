@@ -1,7 +1,7 @@
 name: extra_threads
 on:
   schedule:
-    - cron: "3 12 * * *"   # JST 21:03 のみ(konan 12/8 1日1回)
+    - cron: "3 9 * * *"   # JST 18:03 のみ(konan 12/8「18時にしろ」)
   workflow_dispatch:
     inputs:
       force: {default: ""}
