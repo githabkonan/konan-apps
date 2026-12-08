@@ -1,33 +1,74 @@
 {
  "saku": {
-  "next": 0,
-  "last_date": ""
+  "q": {
+   "threads_q/jsdf.json": 0
+  },
+  "done": {
+   "7": "2026-12-09",
+   "19": ""
+  }
  },
  "sakutto": {
-  "next": 0,
-  "last_date": ""
+  "q": {
+   "threads_q/onelife.json": 0
+  },
+  "done": {
+   "7": "2026-12-09",
+   "19": ""
+  }
  },
  "uf": {
-  "next": 0,
-  "last_date": ""
+  "q": {
+   "threads_q/habit.json": 0
+  },
+  "done": {
+   "7": "2026-12-09",
+   "19": ""
+  }
  },
  "quan": {
-  "next": 0,
-  "last_date": ""
+  "q": {
+   "threads_q/lang.json": 0
+  },
+  "done": {
+   "7": "2026-12-09",
+   "19": ""
+  }
  },
  "health": {
-  "next": 0,
-  "last_date": ""
+  "q": {
+   "threads_q/health.json": 0
+  },
+  "done": {
+   "7": "2026-12-09",
+   "19": ""
+  }
  },
  "it": {
-  "next": 1,
-  "last_date": "2026-12-09",
+  "q": {
+   "threads_q/it.json": 1
+  },
+  "done": {
+   "7": "2026-12-09",
+   "19": "2026-12-09"
+  },
   "log": [
    {
     "date": "2026-12-09",
     "pid": "18114325697267468",
-    "i": 0
+    "i": 0,
+    "slot": "19",
+    "queue": "threads_q/it.json"
    }
   ]
+ },
+ "field": {
+  "q": {
+   "threads_q/field.json": 0
+  },
+  "done": {
+   "7": "2026-12-09",
+   "19": ""
+  }
  }
 }

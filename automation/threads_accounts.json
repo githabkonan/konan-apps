@@ -1,62 +1,132 @@
 {
- "note": "1アカウント=1ジャンル=別アプリ。各1本/日。時刻は JST。enabled:false は鍵が未接続。割当は konan 2026-12-09。 2026-12-09 konan「noteとkindleは一旦中止」→ uf は note・Kindle 発信をやめ、習慣・タスク管理へ。",
+ "note": "1アカウント=1ジャンル=別アプリ。1日2本(konan 2026-12-09 決定): 朝7時=事実だけ(宣伝なし)/ 夜19時=事実+アプリ+返信URL。時刻は JST。enabled:false は鍵が未接続。時刻・本数・割当は konan の了承なしに変えない。note・Kindle 発信は 12/9 中止。",
  "accounts": [
   {
    "key": "saku",
    "handle": "tyokobisakusaku",
    "genre": "自衛隊",
-   "queue": "threads_q/jsdf.json",
-   "hour_jst": 18,
-   "secret": "SAKU"
+   "secret": "SAKU",
+   "slots": [
+    {
+     "hour_jst": 7,
+     "kind": "info",
+     "queue": "threads_q/info_jsdf.json"
+    },
+    {
+     "hour_jst": 19,
+     "kind": "promo",
+     "queue": "threads_q/jsdf.json"
+    }
+   ]
   },
   {
    "key": "sakutto",
    "handle": "sakuttotyokobi",
    "genre": "人生・ワンライフ",
-   "queue": "threads_q/onelife.json",
-   "hour_jst": 18,
-   "secret": "SAKUTTO"
+   "secret": "SAKUTTO",
+   "slots": [
+    {
+     "hour_jst": 7,
+     "kind": "info",
+     "queue": "threads_q/info_onelife.json"
+    },
+    {
+     "hour_jst": 19,
+     "kind": "promo",
+     "queue": "threads_q/onelife.json"
+    }
+   ]
   },
   {
    "key": "uf",
    "handle": "unknownfreedom.1",
    "genre": "習慣・タスク管理(TASK LEVELING)",
-   "queue": "threads_q/habit.json",
-   "hour_jst": 18,
-   "secret": "UF"
+   "secret": "UF",
+   "slots": [
+    {
+     "hour_jst": 7,
+     "kind": "info",
+     "queue": "threads_q/info_habit.json"
+    },
+    {
+     "hour_jst": 19,
+     "kind": "promo",
+     "queue": "threads_q/habit.json"
+    }
+   ]
   },
   {
    "key": "quan",
    "handle": "quan171718",
    "genre": "英語・語学",
-   "queue": "threads_q/lang.json",
-   "hour_jst": 19,
-   "secret": "QUAN"
+   "secret": "QUAN",
+   "slots": [
+    {
+     "hour_jst": 7,
+     "kind": "info",
+     "queue": "threads_q/info_lang.json"
+    },
+    {
+     "hour_jst": 19,
+     "kind": "promo",
+     "queue": "threads_q/lang.json"
+    }
+   ]
   },
   {
    "key": "health",
    "handle": "martaupeace",
    "genre": "健康・睡眠(BIO HACK・ショートスリーパー)",
-   "queue": "threads_q/health.json",
-   "hour_jst": 20,
-   "secret": "HEALTH"
+   "secret": "HEALTH",
+   "slots": [
+    {
+     "hour_jst": 7,
+     "kind": "info",
+     "queue": "threads_q/info_health.json"
+    },
+    {
+     "hour_jst": 19,
+     "kind": "promo",
+     "queue": "threads_q/health.json"
+    }
+   ]
   },
   {
    "key": "it",
    "handle": "kazuya89318",
    "genre": "IT・通信資格",
-   "queue": "threads_q/it.json",
-   "hour_jst": 21,
-   "secret": "IT"
+   "secret": "IT",
+   "slots": [
+    {
+     "hour_jst": 7,
+     "kind": "info",
+     "queue": "threads_q/info_it.json"
+    },
+    {
+     "hour_jst": 19,
+     "kind": "promo",
+     "queue": "threads_q/it.json"
+    }
+   ]
   },
   {
    "key": "field",
    "handle": "",
    "genre": "現場系資格",
-   "queue": "threads_q/field.json",
-   "hour_jst": 12,
    "secret": "FIELD",
-   "enabled": false
+   "enabled": false,
+   "slots": [
+    {
+     "hour_jst": 7,
+     "kind": "info",
+     "queue": "threads_q/info_field.json"
+    },
+    {
+     "hour_jst": 19,
+     "kind": "promo",
+     "queue": "threads_q/field.json"
+    }
+   ]
   }
  ]
 }

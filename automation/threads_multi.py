@@ -1,8 +1,10 @@
 """threads_multi.py — Threads 複数アカウントの定時投稿(2026-12-09)。
 
-1アカウント=1ジャンル。automation/threads_accounts.json の表どおりに、各アカウント1日1本だけ出す。
+1アカウント=1ジャンル。automation/threads_accounts.json の表どおりに、各アカウント1日2本(konan 2026-12-09 決定):
+  朝7時=事実だけ(宣伝なし・返信なし)/ 夜19時=事実+アプリへの一言+URLの自己返信。
+  時刻・本数・割当は konan の了承なしに変えない(「運用方法は勝手に変えるな」12/9)。
   - 本文に URL を置かない。URL は自己返信(queue の "reply")に置く(本文URL入りは再生の中央値2回・なしは197回)。
-  - その日の時刻(hour_jst)を過ぎていれば出す=GitHub の遅延で枠を逃さない。1日1本は last_date で守る。
+  - 枠の時刻から5時間以内なら出す(朝7〜11時台 / 夜19〜23時台)=GitHub の遅延で枠を逃さない。窓を過ぎた枠は捨てる(取り戻しの連投をしない)。
   - 原稿を使い切ったら同じ文を出さずに止める(同文の再投稿=スパム判定の危険・F-615)。
   - 失敗・原稿切れは最後に exit 1(run を赤にして気づけるようにする)。他のアカウントは続行する。
 環境変数: <SECRET>_THREADS_USER_ID / <SECRET>_THREADS_ACCESS_TOKEN、DRY=1 で投稿せず /me と次の原稿だけ確認。
@@ -15,6 +17,7 @@ STATE_F = os.path.join(HERE, "threads_multi_state.json")
 DRY = bool(os.environ.get("DRY"))
 FORCE = bool(os.environ.get("FORCE"))
 ONLY = os.environ.get("ONLY", "")          # 1アカウントだけ動かす(手動テスト用)
+WINDOW_H = 5                               # 枠の時刻から何時間以内なら出すか(GitHub の遅延の吸収)
 STOCK_WARN = 3                             # 残りがこの本数以下なら警告を出す
 
 
@@ -58,22 +61,34 @@ def reply_url(uid, tok, pid, url):
     return publish(uid, tok, url, reply_to=pid)
 
 
+def save(state):
+    json.dump(state, open(STATE_F, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
 def main():
     conf = json.load(open(os.path.join(HERE, "threads_accounts.json"), encoding="utf-8"))
     state = json.load(open(STATE_F, encoding="utf-8")) if os.path.exists(STATE_F) else {}
     now = datetime.datetime.utcnow() + datetime.timedelta(hours=9)
     today = now.strftime("%Y-%m-%d")
     errors = []
+
+    def _jst(ts):
+        return datetime.datetime.strptime(ts[:19], "%Y-%m-%dT%H:%M:%S") + datetime.timedelta(hours=9)
+
     for a in conf["accounts"]:
         key = a["key"]
         if not a.get("enabled", True) or (ONLY and ONLY != key):
             continue
-        st = state.setdefault(key, {"next": 0, "last_date": ""})
+        slots = sorted(a["slots"], key=lambda x: int(x["hour_jst"]))
+        st = state.setdefault(key, {})
+        if "next" in st or "last_date" in st:          # 旧形式(1日1枠)からの移行: 夜枠=宣伝の原稿として引き継ぐ
+            st.setdefault("q", {})[slots[-1]["queue"]] = st.pop("next", 0)
+            st.setdefault("done", {})[str(slots[-1]["hour_jst"])] = st.pop("last_date", "")
+        st.setdefault("q", {}); st.setdefault("done", {})
         uid = os.environ.get(f"{a['secret']}_THREADS_USER_ID", "")
         tok = os.environ.get(f"{a['secret']}_THREADS_ACCESS_TOKEN", "")
         if not uid or not tok:
             errors.append(f"{key}: 鍵が無い({a['secret']}_THREADS_*)"); continue
-        q = json.load(open(os.path.join(HERE, a["queue"]), encoding="utf-8"))
         try:
             me = call(f"me?fields=username&access_token={urllib.parse.quote(tok)}").get("username")
             if me != a["handle"]:          # 別アカウントの鍵で出さない(宛先の取り違え防止)
@@ -89,55 +104,71 @@ def main():
                     if pend["tries"] >= 5:
                         st.pop("pending_reply")
                     errors.append(f"{key}: URL 返信に失敗({pend['tries']}回目){str(e)[:120]}")
-            left = len(q) - st["next"]
             if DRY:
-                nxt = q[st["next"]]["text"][:40] if left > 0 else "(原稿切れ)"
-                print(f"{key}: @{me} OK / 残り{left}本 / 次: {nxt}"); continue
-            if st["last_date"] == today:
-                continue                   # 今日はもう出した
-            if now.hour < int(a["hour_jst"]) and not FORCE:
-                continue                   # まだ時刻前(FORCE=1 は手動テスト用。1日1本の上限は外れない)
-            if left <= 0:
-                errors.append(f"{key}: 原稿を使い切った({len(q)}本)。足すまで投稿しない"); continue
-            item = q[st["next"]]
-            text = item["text"].strip()
-            # 二重投稿の防止: state の保存に失敗したラン(push 競合など)の次でも同じ日に2本出さない。
-            # アカウント自身の直近の投稿を API で見て、今日すでに出ていれば記録だけ合わせて出さない。
-            recent = call(f"me/threads?fields=text,timestamp&limit=5&access_token={urllib.parse.quote(tok)}").get("data", [])
-            def _jst(ts):
-                return (datetime.datetime.strptime(ts[:19], "%Y-%m-%dT%H:%M:%S") + datetime.timedelta(hours=9)).strftime("%Y-%m-%d")
-            if any(_jst(r["timestamp"]) == today for r in recent if r.get("timestamp")):
-                st["last_date"] = today
-                print(f"{key}: 今日はもう投稿がある → 出さない"); continue
+                for s in slots:
+                    f = os.path.join(HERE, s["queue"])
+                    q = json.load(open(f, encoding="utf-8")) if os.path.exists(f) else None
+                    n = st["q"].get(s["queue"], 0)
+                    if q is None:
+                        print(f"{key}: @{me} {s['hour_jst']}時 原稿ファイルがまだ無い(この枠は休み)")
+                    else:
+                        nxt = q[n]["text"][:36] if n < len(q) else "(原稿切れ)"
+                        print(f"{key}: @{me} {s['hour_jst']}時 残り{len(q) - n}本 / 済={st['done'].get(str(s['hour_jst']), '') == today} / 次: {nxt}")
+                continue
+            # 1日2枠(朝=事実だけ / 夜=事実+アプリ)。出すのは「いま来ている最後の枠」だけ。
+            # 朝を逃したまま夜になったら朝の分は出さない(取り戻しの連投をしない)。
+            # 枠の窓: 朝=7〜11時台 / 夜=19〜23時台。窓の外では出さない(朝を逃して昼に出す、をしない)。
+            def win(i):
+                h = int(slots[i]["hour_jst"])
+                end = int(slots[i + 1]["hour_jst"]) if i + 1 < len(slots) else 24
+                return h, min(h + WINDOW_H, end)
+            due = [i for i in range(len(slots)) if win(i)[0] <= now.hour < win(i)[1]]
+            if FORCE and not due:
+                due = [len(slots) - 1]                 # 手動テスト: 時刻前でも夜枠を1本だけ出す
+            if not due:
+                continue
+            idx = due[-1]; s = slots[idx]; hk = str(s["hour_jst"]); w0, w1 = win(idx)
+            if st["done"].get(hk) == today:
+                continue                               # この枠は今日もう出した
+            f = os.path.join(HERE, s["queue"])
+            if not os.path.exists(f):
+                continue                               # 原稿ファイルが無い枠は休み(エラーにしない)
+            q = json.load(open(f, encoding="utf-8"))
+            n = st["q"].get(s["queue"], 0)
+            # 二重投稿の防止: state の保存に失敗したランの次でも同じ枠で2本出さない。
+            # アカウント自身の直近の投稿を API で見て、今日この枠の窓の中に投稿が既にあれば出さない。
+            recent = call(f"me/threads?fields=text,timestamp&limit=10&access_token={urllib.parse.quote(tok)}").get("data", [])
+            if any(r.get("timestamp") and _jst(r["timestamp"]).strftime("%Y-%m-%d") == today
+                   and w0 <= _jst(r["timestamp"]).hour < w1 for r in recent):
+                st["done"][hk] = today
+                print(f"{key}: {hk}時枠の時間帯に今日の投稿が既にある → 出さない"); continue
             # 記録が巻き戻っていても同じ原稿を二度出さない: 既に出ている原稿は飛ばして次へ進む
-            while any((r.get("text") or "").strip()[:40] == text[:40] for r in recent):
-                st["next"] += 1
-                print(f"{key}: 原稿{st['next'] - 1}は既に出ている → 飛ばす")
-                if st["next"] >= len(q):
-                    break
-                item = q[st["next"]]; text = item["text"].strip()
-            if st["next"] >= len(q):
-                errors.append(f"{key}: 原稿を使い切った({len(q)}本)。足すまで投稿しない"); continue
+            while n < len(q) and any((r.get("text") or "").strip()[:40] == q[n]["text"].strip()[:40] for r in recent):
+                print(f"{key}: {s['queue']} の原稿{n}は既に出ている → 飛ばす"); n += 1
+            st["q"][s["queue"]] = n
+            if n >= len(q):
+                errors.append(f"{key}: {hk}時枠の原稿を使い切った({s['queue']} {len(q)}本)。足すまで投稿しない"); continue
+            item = q[n]; text = item["text"].strip()
             if "http" in text:
-                errors.append(f"{key}: 原稿{st['next']}の本文に URL がある。出さない"); continue
+                errors.append(f"{key}: {s['queue']} の原稿{n}の本文に URL がある。出さない"); continue
             pid = publish(uid, tok, text[:500])
-            st["next"] += 1; st["last_date"] = today
-            st.setdefault("log", []).append({"date": today, "pid": pid, "i": st["next"] - 1})
-            st["log"] = st["log"][-60:]
-            print(f"{key}: 投稿 OK {pid}(残り{left - 1}本)")
-            json.dump(state, open(STATE_F, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+            st["q"][s["queue"]] = n + 1; st["done"][hk] = today
+            st.setdefault("log", []).append({"date": today, "slot": hk, "pid": pid, "queue": s["queue"], "i": n})
+            st["log"] = st["log"][-90:]
+            print(f"{key}: {hk}時枠 投稿 OK {pid}(残り{len(q) - n - 1}本)")
+            save(state)
             if item.get("reply"):
                 try:
                     reply_url(uid, tok, pid, campaign(item["reply"], key)); print(f"{key}: URL 返信 OK")
                 except Exception as e:
                     st["pending_reply"] = {"pid": pid, "url": campaign(item["reply"], key), "tries": 1}
                     errors.append(f"{key}: URL 返信に失敗(次のランで再試行){str(e)[:120]}")
-            if left - 1 <= STOCK_WARN:
-                print(f"::warning::{key}: 原稿の残りが {left - 1} 本")
+            if len(q) - n - 1 <= STOCK_WARN:
+                print(f"::warning::{key}: {s['queue']} の残りが {len(q) - n - 1} 本")
         except Exception as e:
             errors.append(f"{key}: {str(e)[:200]}")
         finally:
-            json.dump(state, open(STATE_F, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+            save(state)
     for e in errors:
         print(f"::error::{e}")
     sys.exit(1 if errors else 0)
