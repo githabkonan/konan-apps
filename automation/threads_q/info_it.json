@@ -1,22 +1,32 @@
 [
  {
-  "text": "120分。Ciscoの試験ページに載っているCCNA 200-301の試験時間だ。この試験に合格するとCCNA認定になる。出題範囲の全分野を、この2時間で通して解くことになる。",
-  "source": "https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccna.html"
+  "text": "CCNAって試験時間が120分もあるんよね。知識より先に集中力が切れそう。",
+  "source": "https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccna.html",
+  "app": "CCNA試験対策 200-301",
+  "reply": "https://apps.apple.com/jp/app/id6808085723"
  },
  {
-  "text": "無線従事者規則第6条では、一陸技の国家試験で合格点を取った科目は、試験のあった月の翌月の初めから3年以内なら、申請で免除される(原則)。4科目を一度にそろえなくても、科目ごとに積み上げていける。",
-  "source": "https://laws.e-gov.go.jp/law/402M50001000018"
+  "text": "一陸技の試験、受かった科目は3年間持ち越せるんよね。4科目を一気に取らなくていい。1科目ずつ積み上げていける。",
+  "source": "https://laws.e-gov.go.jp/law/402M50001000018",
+  "app": "一陸技 試験対策",
+  "reply": "https://apps.apple.com/jp/app/id6798504295"
  },
  {
-  "text": "通信回線に端末設備をつなぐ工事は、誰がやってもいいのか。電気通信事業法第71条は、利用者に対し、工事担任者に工事をさせるか、実地に監督させることを求めている。適合表示端末機器を決められた方式でつなぐ場合などは例外になる。",
-  "source": "https://laws.e-gov.go.jp/law/359AC0000000086"
+  "text": "家やオフィスの回線に機器をつなぐ工事、実は誰でもやっていいわけじゃない。原則、工事担任者がやるか監督する決まり。資格の出番、意外と身近。",
+  "source": "https://laws.e-gov.go.jp/law/359AC0000000086",
+  "app": "工事担任者 DD第1種 試験対策",
+  "reply": "https://apps.apple.com/jp/app/id6824047217"
  },
  {
-  "text": "2027年1月の一陸技の国家試験は、19日と20日の2日間。1日目が無線工学の基礎と法規、2日目が無線工学AとB。日本無線協会の一陸技の試験は、7月期と1月期の年2回だけ実施される。",
-  "source": "https://www.nichimu.or.jp/vc-files/kshiken/pdf/R81001_riku.pdf"
+  "text": "一陸技の試験、年2回しかないんよね。7月と1月。次は1月19日と20日。逃すと半年待ち。",
+  "source": "https://www.nichimu.or.jp/vc-files/kshiken/pdf/R81001_riku.pdf",
+  "app": "一陸技 試験対策",
+  "reply": "https://apps.apple.com/jp/app/id6798504295"
  },
  {
-  "text": "工事担任者資格者証は5種類ある。第一級・第二級アナログ通信、第一級・第二級デジタル通信、そして総合通信。種類ごとに工事できる範囲が工事担任者規則第4条の表で決まっていて、総合通信はアナログとデジタルの両方の回線を扱える。",
-  "source": "https://laws.e-gov.go.jp/law/360M50001000028"
+  "text": "工事担任者の資格、5種類ある。アナログとデジタルにそれぞれ一級と二級、あと総合通信。総合通信は両方いける全部入り。",
+  "source": "https://laws.e-gov.go.jp/law/360M50001000028",
+  "app": "工事担任者 DD第1種 試験対策",
+  "reply": "https://apps.apple.com/jp/app/id6824047217"
  }
 ]
