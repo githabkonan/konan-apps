@@ -14,5 +14,13 @@
  "quan": {
   "next": 0,
   "last_date": ""
+ },
+ "health": {
+  "next": 0,
+  "last_date": ""
+ },
+ "it": {
+  "next": 0,
+  "last_date": ""
  }
 }
