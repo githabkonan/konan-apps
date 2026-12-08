@@ -15,7 +15,7 @@ Q = os.path.join(os.path.dirname(os.path.abspath(__file__)), "post_queue.json")
 
 
 def check():
-    posts = json.load(open(Q, encoding="utf-8"))["posts"]
+    posts = [p for p in json.load(open(Q, encoding="utf-8"))["posts"] if p.get("type") != "news"]   # 時事動画は対象外
     rid = lambda p: (re.search(r"/id(\d+)", p.get("appstore_url") or "") or [None, None])[1]
     ids = sorted({rid(p) for p in posts if rid(p)})
     live = set()

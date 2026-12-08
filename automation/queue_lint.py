@@ -141,6 +141,8 @@ def lint(path, bad_keys=None):
         tag = f"{os.path.basename(path)}[{i}] {p.get('app','?')}"
         _n0 = len(errs)
         for k in REQUIRED:
+            if k == "threads_text" and p.get("type") == "news":
+                continue   # 時事動画は IG と YouTube だけ(2026-12-09)
             if not p.get(k):
                 errs.append(f"{tag}: 必須キー欠落 {k}")
         url = p.get("appstore_url", "")

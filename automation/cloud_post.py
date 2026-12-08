@@ -109,6 +109,11 @@ def _exp_hours(k):
 
 
 def _video_ok(p):
+    # 【2026-12-09 konan「防衛の時事ネタを1日1本18時。アプリの紹介もしなくていい」】type=news は日付つきの時事動画。
+    # pin の日より前にローテで前倒しに出さない(「あす配備」の動画が先に出ると中身が嘘になる)。
+    if p.get("type") == "news" and str(p.get("pin") or "")[:10] > datetime.datetime.now(
+            datetime.timezone(datetime.timedelta(hours=9))).date().isoformat():
+        return False
     if EXP:
         # 【2026-11-25 konan「スレッドではワンライフ、インスタとYouTubeではひたたん」】動画のアプリは video_app(無ければ app)。
         # allow_videos のキーが無い時は、そのアプリの動画を全部許可する(空リストは従来どおり「1本も出さない」)。
@@ -155,8 +160,9 @@ def _live_app_ids(posts):
 try:
     _live, _ = _live_app_ids(POSTS)
     _unpub = [p for p in POSTS
-              if not re.search(r"/id(\d+)", p.get("appstore_url") or "")
-              or re.search(r"/id(\d+)", p["appstore_url"]).group(1) not in _live]
+              if p.get("type") != "news"   # 時事動画はアプリの宣伝ではない=ストア照会の対象外(2026-12-09)
+              and (not re.search(r"/id(\d+)", p.get("appstore_url") or "")
+                   or re.search(r"/id(\d+)", p["appstore_url"]).group(1) not in _live)]
     if _unpub:
         for p in _unpub[:10]:
             print(f"  ⛔ 未公開アプリ: {p.get('app')} / {p.get('video')}")
@@ -335,7 +341,11 @@ IG_PER_RUN = int(os.environ.get("IG_PER_RUN") or
 # 根本原因は解決されないからやめろ」で撤回し 240 に戻した。実測(video_metrics.db)でも
 # 7/30以降は 1〜7本/日に落としても平均viewsは 0.3〜4.7 のままで、**本数を減らしても回復しない**。
 # = 本数は原因ではない。減らすと露出だけ失って原因は残る。本数はここで触らない。
-THREADS_MAX_PER_DAY = int(os.environ.get("THREADS_MAX_PER_DAY", "3")) + _PIN_BONUS   # v4(2026-08-26): 最適2〜3本/日調査に合わせる(旧240→回復期4→3)
+THREADS_MAX_PER_DAY = int(os.environ.get("THREADS_MAX_PER_DAY", "3"))   # v4(2026-08-26): 最適2〜3本/日調査に合わせる(旧240→回復期4→3)
+# 【2026-12-09】上限0は停止の指示(Threads は threads_multi.py が出す)。pin の増枠を 0 に足すと 1 になり、
+# 動画の pin がある日だけこちらの Threads が動き出して二重投稿になる。止めている時は pin があっても 0 のまま。
+if THREADS_MAX_PER_DAY > 0:
+    THREADS_MAX_PER_DAY += _PIN_BONUS
 THREADS_RUNS_PER_DAY = int(os.environ.get("THREADS_RUNS_PER_DAY", "24"))  # cron は毎時
 THREADS_GAP_S = int(os.environ.get("THREADS_GAP_S", "25"))       # 連投間隔
 _th_today = _today_count("threads")
@@ -487,6 +497,9 @@ def ig_caption(post):
     どこまで使ったかは Threads と別カウンタ(`ig_var`)で持つ。作り置きが無い投稿は元の文のまま。
     """
     base = post.get("ig_caption") or ""
+    if post.get("type") == "news":
+        # 【2026-12-09 konan】時事動画はただの情報発信。アプリの宣伝ではないので #PR も Threads の案内も足さない。
+        return base[:2200]
     key = post.get("video") or post.get("app")
     pool = THREADS_VARIANTS.get(key) or []
     tail = [l for l in base.split("\n")
@@ -662,7 +675,8 @@ def publish_instagram(post):
     ig = os.environ["IG_USER_ID"]; tok = os.environ["IG_TOKEN"]
     B = "https://graph.instagram.com/v21.0"
     video_url = f"{BASE}/{post['video']}"
-    params = {"media_type": "REELS", "video_url": video_url, "caption": _ensure_pr(ig_caption(post)),
+    _cap = ig_caption(post) if post.get("type") == "news" else _ensure_pr(ig_caption(post))
+    params = {"media_type": "REELS", "video_url": video_url, "caption": _cap,
               "share_to_feed": "true", "access_token": tok}
     if post.get("cover"):
         params["cover_url"] = f"{BASE}/{post['cover']}"
@@ -695,17 +709,19 @@ def publish_youtube(post):
     # 【2026-09-27 F-413】景表法対策。タイトル末尾に #PR を追加(既に含まれていなければ)。
     # 100文字制限内に収めるため、主文は 88字までに丸めて " #shorts #PR" を付ける
     title = post.get("yt_title") or (post["ig_caption"].split("\n")[0][:88] + " #shorts #PR")
-    if PR_TAG not in title:
+    _news = post.get("type") == "news"   # 2026-12-09: 時事動画は宣伝ではない=#PR・案内・プレイリストを付けない
+    if PR_TAG not in title and not _news:
         title = (title[:96] + " " + PR_TAG) if len(title) > 96 else (title + " " + PR_TAG)
     desc = post.get("yt_desc") or (post["ig_caption"] + "\n" + post.get("appstore_url", ""))
     # 【2026-08-22】Threadsが1投稿1〜5再生から動かない原因は本数でも中身でもなく
     # **フォロワーが1人で配信先が無い**こと(threads_diag.py の実測)。
     # 会話に入る(返信)にはMeta審査が要るので、当面の無料の入口はここしかない。
     # YouTubeは1日8.7万再生出ているので、説明欄が唯一まとまった観客に触れる面になる。
-    desc += "\n\nThreads: https://www.threads.com/@sakuttotyokobi"
+    if not _news:
+        desc += "\n\nThreads: https://www.threads.com/@sakuttotyokobi"
     # 【2026-08-28 konan指示】note の宣伝も投稿工場に載せる。YT説明欄は唯一まとまった
     # 観客に触れる面(1日8.7万再生)で、審査も要らず貼り替えも効く。最新記事1本だけ出す
-    if NOTE_NOTES and NOTE_NOTES[0].get("url"):
+    if NOTE_NOTES and NOTE_NOTES[0].get("url") and not _news:
         desc += f"\nnote: {NOTE_NOTES[0]['url']}"
     snip = {"title": title[:100], "description": desc[:4900], "categoryId": "27"}
     if post.get("yt_tags"):
@@ -741,7 +757,8 @@ def publish_youtube(post):
                   f"{body[:200].decode('utf-8', 'replace') if body else ''}")
     # 【2026-08-23 YT一次調査・ルール2】題材混在チャンネルはおすすめ精度が落ちる→ジャンル別プレイリストで分離
     try:
-        _yt_add_to_playlist(tok, vid, post)
+        if not _news:
+            _yt_add_to_playlist(tok, vid, post)
     except Exception as e:
         print(f"  playlist skip: {str(e)[:100]}")
     return f"https://youtube.com/shorts/{vid}"
@@ -848,6 +865,8 @@ def _pinned(platform):
             continue
         if d != now.date().isoformat() or now.hour < int(h):
             continue
+        if platform == "threads" and p.get("type") == "news":
+            continue   # 時事動画は IG と YouTube だけ(2026-12-09)
         if platform == "youtube" and p.get("video") in YT_POSTED:
             continue
         if platform != "youtube" and not cooled(platform, p):

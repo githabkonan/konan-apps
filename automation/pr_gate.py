@@ -28,6 +28,12 @@ def yt_title(post):
     return t[:100]
 
 posts = json.load(open(os.path.join(HERE, "post_queue.json")))["posts"]
+_news = [p for p in posts if p.get("type") == "news"]   # 時事動画(宣伝ではない)は #PR を付けない(2026-12-09 konan)
+posts = [p for p in posts if p.get("type") != "news"]
+for p in _news:
+    for _k in ("ig_caption", "yt_desc", "yt_title"):
+        if re.search(r"apps\.apple\.com|App Store", p.get(_k) or ""):
+            print(f"NG pr_gate: 時事動画 {p.get('video')} の {_k} にアプリの案内が入っている(宣伝なら type を news にしない)"); sys.exit(1)
 bad = []
 for variants in (ns["THREADS_VARIANTS"], {}):       # 作り置きあり/なしの両方の経路
     ns["THREADS_VARIANTS"] = variants
