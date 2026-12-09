@@ -1,10 +1,11 @@
 {
  "saku": {
   "q": {
-   "threads_q/jsdf.json": 1
+   "threads_q/jsdf.json": 1,
+   "threads_q/info_jsdf.json": 1
   },
   "done": {
-   "7": "2026-12-09",
+   "7": "2026-12-10",
    "19": "2026-12-09"
   },
   "log": [
@@ -14,15 +15,28 @@
     "pid": "18040990883902827",
     "queue": "threads_q/jsdf.json",
     "i": 0
+   },
+   {
+    "date": "2026-12-10",
+    "slot": "7",
+    "pid": "18136046203696869",
+    "queue": "threads_q/info_jsdf.json",
+    "i": 0
    }
-  ]
+  ],
+  "pending_reply": {
+   "pid": "18136046203696869",
+   "url": "https://apps.apple.com/jp/app/id6772919770?pt=128934847&ct=th_saku&mt=8",
+   "tries": 1
+  }
  },
  "sakutto": {
   "q": {
-   "threads_q/onelife.json": 1
+   "threads_q/onelife.json": 1,
+   "threads_q/info_onelife.json": 1
   },
   "done": {
-   "7": "2026-12-09",
+   "7": "2026-12-10",
    "19": "2026-12-09"
   },
   "log": [
@@ -32,15 +46,23 @@
     "pid": "18111230720354588",
     "queue": "threads_q/onelife.json",
     "i": 0
+   },
+   {
+    "date": "2026-12-10",
+    "slot": "7",
+    "pid": "17970931953233190",
+    "queue": "threads_q/info_onelife.json",
+    "i": 0
    }
   ]
  },
  "uf": {
   "q": {
-   "threads_q/habit.json": 1
+   "threads_q/habit.json": 1,
+   "threads_q/info_habit.json": 1
   },
   "done": {
-   "7": "2026-12-09",
+   "7": "2026-12-10",
    "19": "2026-12-09"
   },
   "log": [
@@ -50,15 +72,23 @@
     "pid": "18044777801891748",
     "queue": "threads_q/habit.json",
     "i": 0
+   },
+   {
+    "date": "2026-12-10",
+    "slot": "7",
+    "pid": "18121481279118306",
+    "queue": "threads_q/info_habit.json",
+    "i": 0
    }
   ]
  },
  "quan": {
   "q": {
-   "threads_q/lang.json": 1
+   "threads_q/lang.json": 1,
+   "threads_q/info_lang.json": 1
   },
   "done": {
-   "7": "2026-12-09",
+   "7": "2026-12-10",
    "19": "2026-12-09"
   },
   "log": [
@@ -68,15 +98,23 @@
     "pid": "18132246016849314",
     "queue": "threads_q/lang.json",
     "i": 0
+   },
+   {
+    "date": "2026-12-10",
+    "slot": "7",
+    "pid": "18035041571860838",
+    "queue": "threads_q/info_lang.json",
+    "i": 0
    }
   ]
  },
  "health": {
   "q": {
-   "threads_q/health.json": 1
+   "threads_q/health.json": 1,
+   "threads_q/info_health.json": 1
   },
   "done": {
-   "7": "2026-12-09",
+   "7": "2026-12-10",
    "19": "2026-12-09"
   },
   "log": [
@@ -86,15 +124,23 @@
     "pid": "17986098960151427",
     "queue": "threads_q/health.json",
     "i": 0
+   },
+   {
+    "date": "2026-12-10",
+    "slot": "7",
+    "pid": "18129701749810287",
+    "queue": "threads_q/info_health.json",
+    "i": 0
    }
   ]
  },
  "it": {
   "q": {
-   "threads_q/it.json": 2
+   "threads_q/it.json": 2,
+   "threads_q/info_it.json": 1
   },
   "done": {
-   "7": "2026-12-09",
+   "7": "2026-12-10",
    "19": "2026-12-09"
   },
   "log": [
@@ -111,6 +157,13 @@
     "pid": "18661586305044545",
     "queue": "threads_q/it.json",
     "i": 1
+   },
+   {
+    "date": "2026-12-10",
+    "slot": "7",
+    "pid": "18100560638661238",
+    "queue": "threads_q/info_it.json",
+    "i": 0
    }
   ]
  },
