@@ -59,7 +59,12 @@ def campaign(url, key):
 
 def reply_url(uid, tok, pid, url):
     time.sleep(25)                         # 公開直後は返信先が未反映のことがある
-    return publish(uid, tok, url, reply_to=pid)
+    try:
+        return publish(uid, tok, url, reply_to=pid)
+    except RuntimeError as e:              # 12/9 it・12/10 saku と2日続けて直後の返信だけ HTTP 400 → 同じランでもう1回
+        print(f"::warning::URL 返信 1回目失敗 → 60秒後に再試行 {str(e)[:160]}")
+        time.sleep(60)
+        return publish(uid, tok, url, reply_to=pid)
 
 
 def save(state):
