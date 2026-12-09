@@ -112,12 +112,7 @@
     "queue": "threads_q/it.json",
     "i": 1
    }
-  ],
-  "pending_reply": {
-   "pid": "18661586305044545",
-   "url": "https://apps.apple.com/jp/app/id6808085723?pt=128934847&ct=th_it&mt=8",
-   "tries": 1
-  }
+  ]
  },
  "field": {
   "q": {
