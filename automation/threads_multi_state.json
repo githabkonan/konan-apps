@@ -1,12 +1,12 @@
 {
  "saku": {
   "q": {
-   "threads_q/jsdf.json": 1,
+   "threads_q/jsdf.json": 2,
    "threads_q/info_jsdf.json": 1
   },
   "done": {
    "7": "2026-12-10",
-   "19": "2026-12-09"
+   "19": "2026-12-10"
   },
   "log": [
    {
@@ -22,17 +22,24 @@
     "pid": "18136046203696869",
     "queue": "threads_q/info_jsdf.json",
     "i": 0
+   },
+   {
+    "date": "2026-12-10",
+    "slot": "19",
+    "pid": "18083159738748888",
+    "queue": "threads_q/jsdf.json",
+    "i": 1
    }
   ]
  },
  "sakutto": {
   "q": {
-   "threads_q/onelife.json": 1,
+   "threads_q/onelife.json": 2,
    "threads_q/info_onelife.json": 1
   },
   "done": {
    "7": "2026-12-10",
-   "19": "2026-12-09"
+   "19": "2026-12-10"
   },
   "log": [
    {
@@ -48,17 +55,24 @@
     "pid": "17970931953233190",
     "queue": "threads_q/info_onelife.json",
     "i": 0
+   },
+   {
+    "date": "2026-12-10",
+    "slot": "19",
+    "pid": "18141460624639294",
+    "queue": "threads_q/onelife.json",
+    "i": 1
    }
   ]
  },
  "uf": {
   "q": {
-   "threads_q/habit.json": 1,
+   "threads_q/habit.json": 2,
    "threads_q/info_habit.json": 1
   },
   "done": {
    "7": "2026-12-10",
-   "19": "2026-12-09"
+   "19": "2026-12-10"
   },
   "log": [
    {
@@ -74,17 +88,24 @@
     "pid": "18121481279118306",
     "queue": "threads_q/info_habit.json",
     "i": 0
+   },
+   {
+    "date": "2026-12-10",
+    "slot": "19",
+    "pid": "18143786743711869",
+    "queue": "threads_q/habit.json",
+    "i": 1
    }
   ]
  },
  "quan": {
   "q": {
-   "threads_q/lang.json": 1,
+   "threads_q/lang.json": 2,
    "threads_q/info_lang.json": 1
   },
   "done": {
    "7": "2026-12-10",
-   "19": "2026-12-09"
+   "19": "2026-12-10"
   },
   "log": [
    {
@@ -100,17 +121,24 @@
     "pid": "18035041571860838",
     "queue": "threads_q/info_lang.json",
     "i": 0
+   },
+   {
+    "date": "2026-12-10",
+    "slot": "19",
+    "pid": "18223973065346165",
+    "queue": "threads_q/lang.json",
+    "i": 1
    }
   ]
  },
  "health": {
   "q": {
-   "threads_q/health.json": 1,
+   "threads_q/health.json": 2,
    "threads_q/info_health.json": 1
   },
   "done": {
    "7": "2026-12-10",
-   "19": "2026-12-09"
+   "19": "2026-12-10"
   },
   "log": [
    {
@@ -126,17 +154,24 @@
     "pid": "18129701749810287",
     "queue": "threads_q/info_health.json",
     "i": 0
+   },
+   {
+    "date": "2026-12-10",
+    "slot": "19",
+    "pid": "18121323869105621",
+    "queue": "threads_q/health.json",
+    "i": 1
    }
   ]
  },
  "it": {
   "q": {
-   "threads_q/it.json": 2,
+   "threads_q/it.json": 3,
    "threads_q/info_it.json": 1
   },
   "done": {
    "7": "2026-12-10",
-   "19": "2026-12-09"
+   "19": "2026-12-10"
   },
   "log": [
    {
@@ -159,6 +194,13 @@
     "pid": "18100560638661238",
     "queue": "threads_q/info_it.json",
     "i": 0
+   },
+   {
+    "date": "2026-12-10",
+    "slot": "19",
+    "pid": "18001218501056846",
+    "queue": "threads_q/it.json",
+    "i": 2
    }
   ]
  },
