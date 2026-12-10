@@ -1,7 +1,7 @@
 {
  "yt_date": "2026-12-10",
- "yt_count": 0,
- "last_yt_seq": null,
+ "yt_count": 1,
+ "last_yt_seq": 8250,
  "yt_posted": [
   "koushu4_news.mp4",
   "news_jieitai.mp4",
@@ -719,7 +719,8 @@
   "ht_scroll_10pun_20261125.mp4",
   "ht_scroll_asa_20261125.mp4",
   "ht_scroll_jikan_20261125.mp4",
-  "news_20261209_shiteki.mp4"
+  "news_20261209_shiteki.mp4",
+  "news_20261210_senkaku.mp4"
  ],
  "hist": {
   "threads": {
@@ -1935,10 +1936,11 @@
    "kankoku2_20261202_2021.mp4": "2026-12-07T06:08:45.813743",
    "fivemin_20261204_2250.mp4": "2026-12-07T12:02:39.362564",
    "ht_scroll_machi_20261125.mp4": "2026-12-08T18:19:47.941159",
-   "news_20261209_shiteki.mp4": "2026-12-09T18:20:56.299654"
+   "news_20261209_shiteki.mp4": "2026-12-09T18:20:56.299654",
+   "news_20261210_senkaku.mp4": "2026-12-10T18:06:19.228696"
   }
  },
- "last_yt_ts": "2026-12-09T18:20:56.299654",
+ "last_yt_ts": "2026-12-10T18:06:19.228696",
  "th_var": {
   "iritai_fuan_v3.mp4": 1,
   "kaiso_fune_v3.mp4": 0,
@@ -2153,7 +2155,9 @@
   "lifecontrol_seikatsu_reset_20260803_1600.mp4": 0,
   "ccna_20261007_0541.mp4": 0
  },
- "yt_apps_today": [],
+ "yt_apps_today": [
+  ""
+ ],
  "ig_var": {
   "game_kakikyuuka_20260816_0400.mp4": 0,
   "sololevel_ui_20260805_1315.mp4": 0,
@@ -3328,7 +3332,8 @@
   "kankoku2_20261202_2021.mp4",
   "fivemin_20261204_2250.mp4",
   "ht_scroll_machi_20261125.mp4",
-  "news_20261209_shiteki.mp4"
+  "news_20261209_shiteki.mp4",
+  "news_20261210_senkaku.mp4"
  ],
  "th_rep": {
   "iritai_soukoho_20260730_1205.mp4": 0,
