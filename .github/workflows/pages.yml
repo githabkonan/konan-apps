@@ -1,0 +1,46 @@
+name: pages
+
+# 2026-12-12: 旧式(legacy)の Pages ビルドが videos/ 約5GB で連続失敗していたため、Actions 配信に切り替え。
+# 載せる物は automation/pages_site.py が決める(動画はこれから投稿で使う物と直近10日分だけ)。
+# 自動投稿(autopost.yml)の state 保存の push は GITHUB_TOKEN なので、このワークフローは起動しない。
+# そのため毎時の schedule でも出し直す(投稿済みになった動画を外し、追加分を載せる)。
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '5 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Fetch recent history (for KEEP_DAYS)
+        run: git fetch --shallow-since="$(date -u -d '12 days ago' +%Y-%m-%d)" origin main || true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Build _site
+        run: python3 automation/pages_site.py --out _site
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
