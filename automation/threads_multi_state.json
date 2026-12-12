@@ -2,10 +2,10 @@
  "saku": {
   "q": {
    "threads_q/jsdf.json": 4,
-   "threads_q/info_jsdf.json": 3
+   "threads_q/info_jsdf.json": 4
   },
   "done": {
-   "7": "2026-12-12",
+   "7": "2026-12-13",
    "19": "2026-12-12"
   },
   "log": [
@@ -57,16 +57,23 @@
     "pid": "18037466663856590",
     "queue": "threads_q/jsdf.json",
     "i": 3
+   },
+   {
+    "date": "2026-12-13",
+    "slot": "7",
+    "pid": "18663766903000525",
+    "queue": "threads_q/info_jsdf.json",
+    "i": 3
    }
   ]
  },
  "sakutto": {
   "q": {
    "threads_q/onelife.json": 4,
-   "threads_q/info_onelife.json": 3
+   "threads_q/info_onelife.json": 4
   },
   "done": {
-   "7": "2026-12-12",
+   "7": "2026-12-13",
    "19": "2026-12-12"
   },
   "log": [
@@ -118,16 +125,23 @@
     "pid": "18106669571406013",
     "queue": "threads_q/onelife.json",
     "i": 3
+   },
+   {
+    "date": "2026-12-13",
+    "slot": "7",
+    "pid": "18133832650868028",
+    "queue": "threads_q/info_onelife.json",
+    "i": 3
    }
   ]
  },
  "uf": {
   "q": {
    "threads_q/habit.json": 4,
-   "threads_q/info_habit.json": 3
+   "threads_q/info_habit.json": 4
   },
   "done": {
-   "7": "2026-12-12",
+   "7": "2026-12-13",
    "19": "2026-12-12"
   },
   "log": [
@@ -179,16 +193,23 @@
     "pid": "18030640622869361",
     "queue": "threads_q/habit.json",
     "i": 3
+   },
+   {
+    "date": "2026-12-13",
+    "slot": "7",
+    "pid": "18657823663026936",
+    "queue": "threads_q/info_habit.json",
+    "i": 3
    }
   ]
  },
  "quan": {
   "q": {
    "threads_q/lang.json": 4,
-   "threads_q/info_lang.json": 3
+   "threads_q/info_lang.json": 4
   },
   "done": {
-   "7": "2026-12-12",
+   "7": "2026-12-13",
    "19": "2026-12-12"
   },
   "log": [
@@ -240,16 +261,23 @@
     "pid": "18119790425169181",
     "queue": "threads_q/lang.json",
     "i": 3
+   },
+   {
+    "date": "2026-12-13",
+    "slot": "7",
+    "pid": "17906752017438494",
+    "queue": "threads_q/info_lang.json",
+    "i": 3
    }
   ]
  },
  "health": {
   "q": {
    "threads_q/health.json": 4,
-   "threads_q/info_health.json": 3
+   "threads_q/info_health.json": 4
   },
   "done": {
-   "7": "2026-12-12",
+   "7": "2026-12-13",
    "19": "2026-12-12"
   },
   "log": [
@@ -301,16 +329,23 @@
     "pid": "17949268734384302",
     "queue": "threads_q/health.json",
     "i": 3
+   },
+   {
+    "date": "2026-12-13",
+    "slot": "7",
+    "pid": "18204463927381430",
+    "queue": "threads_q/info_health.json",
+    "i": 3
    }
   ]
  },
  "it": {
   "q": {
    "threads_q/it.json": 5,
-   "threads_q/info_it.json": 3
+   "threads_q/info_it.json": 4
   },
   "done": {
-   "7": "2026-12-12",
+   "7": "2026-12-13",
    "19": "2026-12-12"
   },
   "log": [
@@ -369,6 +404,13 @@
     "pid": "18134469854510935",
     "queue": "threads_q/it.json",
     "i": 4
+   },
+   {
+    "date": "2026-12-13",
+    "slot": "7",
+    "pid": "18118966601147993",
+    "queue": "threads_q/info_it.json",
+    "i": 3
    }
   ]
  },
