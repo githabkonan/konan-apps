@@ -40,5 +40,35 @@
   "reply": "https://apps.apple.com/jp/app/id6823197281",
   "app": "ワンライフ：80億分の1の人生",
   "source": "https://www.mhlw.go.jp/toukei/saikin/hw/life/life25/dl/life25-02.pdf"
+ },
+ {
+  "text": "世界の人口、2080年代半ばに約103億人でピークになる見込みらしい。いまは82億人。そこから先はゆっくり減っていく。",
+  "source": "https://population.un.org/wpp/assets/Files/WPP2024_Key-Messages.pdf",
+  "app": "ワンライフ：80億分の1の人生",
+  "reply": "https://apps.apple.com/jp/app/id6823197281"
+ },
+ {
+  "text": "世界の国の半分以上で、出生率が2.1を下回ってるらしい。2.1は移民なしで人口を保つのに必要なライン。",
+  "source": "https://population.un.org/wpp/assets/Files/WPP2024_Key-Messages.pdf",
+  "app": "ワンライフ：80億分の1の人生",
+  "reply": "https://apps.apple.com/jp/app/id6823197281"
+ },
+ {
+  "text": "日本の男性、平均寿命は81.35歳だけど、生まれた人のちょうど半分が生きてる年齢は84.13歳らしい。平均と真ん中って、意外とズレる。",
+  "source": "https://www.mhlw.go.jp/toukei/saikin/hw/life/life25/dl/life25-03.pdf",
+  "app": "ワンライフ：80億分の1の人生",
+  "reply": "https://apps.apple.com/jp/app/id6823197281"
+ },
+ {
+  "text": "65歳まで生きる人の割合、男性89.9%、女性94.5%なんだって。ほとんどの人が65歳を迎えられる時代。",
+  "source": "https://www.mhlw.go.jp/toukei/saikin/hw/life/life25/dl/life25-03.pdf",
+  "app": "ワンライフ：80億分の1の人生",
+  "reply": "https://apps.apple.com/jp/app/id6823197281"
+ },
+ {
+  "text": "2024年に日本で生まれた赤ちゃん、68万6,173人。統計を取り始めた明治32年以来で一番少ないんだって。",
+  "source": "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/kakutei24/dl/02_kek.pdf",
+  "app": "ワンライフ：80億分の1の人生",
+  "reply": "https://apps.apple.com/jp/app/id6823197281"
  }
 ]

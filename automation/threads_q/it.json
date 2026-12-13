@@ -52,5 +52,29 @@
   "reply": "https://apps.apple.com/jp/app/id6808085723",
   "app": "CCNA試験対策 200-301",
   "source": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html"
+ },
+ {
+  "text": "一陸技の試験、電卓が使えないんよね。計算問題も全部手計算。筆算の練習、地味に大事。",
+  "source": "https://www.nichimu.or.jp/vc-files/kshiken/pdf/R81001_riku.pdf",
+  "app": "一陸技 試験対策",
+  "reply": "https://apps.apple.com/jp/app/id6798504295"
+ },
+ {
+  "text": "来年度はアマチュア無線100周年で、8月に東京・名古屋・大阪で1アマと2アマの臨時試験があるらしい。",
+  "source": "https://www.nichimu.or.jp/kshiken/",
+  "app": "一陸技 試験対策",
+  "reply": "https://apps.apple.com/jp/app/id6798504295"
+ },
+ {
+  "text": "電気通信主任技術者って、通信ネットワークの工事・維持・運用の監督責任者なんだって。試験は7月と翌年1月の2回。",
+  "source": "https://www.dekyo.or.jp/shiken/",
+  "app": "工事担任者 DD第1種 試験対策",
+  "reply": "https://apps.apple.com/jp/app/id6824047217"
+ },
+ {
+  "text": "CCNAの新しい範囲、Ansibleでコマンドを流すって項目まである。自動化はもう入門の範囲。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
+  "app": "CCNA試験対策 200-301",
+  "reply": "https://apps.apple.com/jp/app/id6808085723"
  }
 ]

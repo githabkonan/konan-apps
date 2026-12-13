@@ -46,5 +46,35 @@
   "reply": "https://apps.apple.com/jp/app/id6782221037",
   "app": "BIO HACK：健康年齢",
   "source": "https://www.mhlw.go.jp/content/10900000/001774559.pdf"
+ },
+ {
+  "text": "野菜を食べてる量、1日平均256.3g。年齢が高い人ほど多く食べてるらしい。若い世代、野菜足りてない説。",
+  "source": "https://www.mhlw.go.jp/content/10900000/001774559.pdf",
+  "app": "BIO HACK：健康年齢",
+  "reply": "https://apps.apple.com/jp/app/id6782221037"
+ },
+ {
+  "text": "30分以上の昼寝が習慣になってる高齢の人は、昼寝しない人より将来の死亡リスクが1.27倍らしい。昼寝は短めがいいのかも。",
+  "source": "https://www.mhlw.go.jp/content/001305530.pdf",
+  "app": "ショートスリーパー育成プログラム",
+  "reply": "https://apps.apple.com/jp/app/id6803121721"
+ },
+ {
+  "text": "眠気のホルモンのメラトニン、寝る2時間くらい前から出始めるらしい。そこでスマホの強い光を浴びると出にくくなる。",
+  "source": "https://www.mhlw.go.jp/content/001305530.pdf",
+  "app": "ショートスリーパー育成プログラム",
+  "reply": "https://apps.apple.com/jp/app/id6803121721"
+ },
+ {
+  "text": "冬の寝室が寒くても、布団の中が暖かければ睡眠への影響は少ないらしい。逆に夏はエアコンで涼しくするのが大事なんだって。",
+  "source": "https://www.mhlw.go.jp/content/001305530.pdf",
+  "app": "ショートスリーパー育成プログラム",
+  "reply": "https://apps.apple.com/jp/app/id6803121721"
+ },
+ {
+  "text": "塩分をとりすぎると夜中にトイレが近くなって、目が覚めやすくなることがあるらしい。眠りと塩分、意外なつながり。",
+  "source": "https://www.mhlw.go.jp/content/001305530.pdf",
+  "app": "BIO HACK：健康年齢",
+  "reply": "https://apps.apple.com/jp/app/id6782221037"
  }
 ]
