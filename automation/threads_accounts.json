@@ -1,5 +1,5 @@
 {
- "note": "1アカウント=1ジャンル=別アプリ。1日2本(konan 2026-12-09 決定): 朝7時も夜19時も、本文は普通の情報発信だけ(アプリの話を書かない)+毎回 返信欄にアプリのURL(12/9 04:18 了承)。時刻は JST。enabled:false は鍵が未接続。時刻・本数・割当は konan の了承なしに変えない。note・Kindle 発信は 12/9 中止。",
+ "note": "1アカウント=1ジャンル=別アプリ。1日2本(konan 2026-12-09 決定・時刻は 2026-12-16 に 6時と18時へ変更): 朝6時も夜18時も、本文は普通の情報発信だけ(アプリの話を書かない)+返信1=話題とアプリをつなぐ一文(bridge)→ 返信2=アプリのURL の3段階(12/16 12:26 指示)。時刻は JST。enabled:false は鍵が未接続。時刻・本数・割当は konan の了承なしに変えない。note・Kindle 発信は 12/9 中止。",
  "accounts": [
   {
    "key": "saku",
@@ -8,12 +8,12 @@
    "secret": "SAKU",
    "slots": [
     {
-     "hour_jst": 7,
+     "hour_jst": 6,
      "kind": "info",
      "queue": "threads_q/info_jsdf.json"
     },
     {
-     "hour_jst": 19,
+     "hour_jst": 18,
      "kind": "promo",
      "queue": "threads_q/jsdf.json"
     }
@@ -26,12 +26,12 @@
    "secret": "SAKUTTO",
    "slots": [
     {
-     "hour_jst": 7,
+     "hour_jst": 6,
      "kind": "info",
      "queue": "threads_q/info_onelife.json"
     },
     {
-     "hour_jst": 19,
+     "hour_jst": 18,
      "kind": "promo",
      "queue": "threads_q/onelife.json"
     }
@@ -44,12 +44,12 @@
    "secret": "UF",
    "slots": [
     {
-     "hour_jst": 7,
+     "hour_jst": 6,
      "kind": "info",
      "queue": "threads_q/info_habit.json"
     },
     {
-     "hour_jst": 19,
+     "hour_jst": 18,
      "kind": "promo",
      "queue": "threads_q/habit.json"
     }
@@ -62,12 +62,12 @@
    "secret": "QUAN",
    "slots": [
     {
-     "hour_jst": 7,
+     "hour_jst": 6,
      "kind": "info",
      "queue": "threads_q/info_lang.json"
     },
     {
-     "hour_jst": 19,
+     "hour_jst": 18,
      "kind": "promo",
      "queue": "threads_q/lang.json"
     }
@@ -80,12 +80,12 @@
    "secret": "HEALTH",
    "slots": [
     {
-     "hour_jst": 7,
+     "hour_jst": 6,
      "kind": "info",
      "queue": "threads_q/info_health.json"
     },
     {
-     "hour_jst": 19,
+     "hour_jst": 18,
      "kind": "promo",
      "queue": "threads_q/health.json"
     }
@@ -98,12 +98,12 @@
    "secret": "IT",
    "slots": [
     {
-     "hour_jst": 7,
+     "hour_jst": 6,
      "kind": "info",
      "queue": "threads_q/info_it.json"
     },
     {
-     "hour_jst": 19,
+     "hour_jst": 18,
      "kind": "promo",
      "queue": "threads_q/it.json"
     }
@@ -117,12 +117,12 @@
    "enabled": false,
    "slots": [
     {
-     "hour_jst": 7,
+     "hour_jst": 6,
      "kind": "info",
      "queue": "threads_q/info_field.json"
     },
     {
-     "hour_jst": 19,
+     "hour_jst": 18,
      "kind": "promo",
      "queue": "threads_q/field.json"
     }

@@ -51,72 +51,84 @@
   "text": "CCNAの認定、有効期限が3年なんよね。一度取れば一生ものだと思ってた。変化が速い分野らしい決まり。",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
   "app": "CCNA試験対策 200-301",
-  "source": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html"
+  "source": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html",
+  "bridge": "3年ごとに学び直すなら、教材は手元にある方がいい。CCNAの読み物と問題をまとめたアプリです。"
  },
  {
   "text": "一陸技の試験、電卓が使えないんよね。計算問題も全部手計算。筆算の練習、地味に大事。",
   "source": "https://www.nichimu.or.jp/vc-files/kshiken/pdf/R81001_riku.pdf",
   "app": "一陸技 試験対策",
-  "reply": "https://apps.apple.com/jp/app/id6798504295"
+  "reply": "https://apps.apple.com/jp/app/id6798504295",
+  "bridge": "手計算は、数をこなすほど速くなる。一陸技の4科目を4択で練習できるアプリを作りました。"
  },
  {
   "text": "来年度はアマチュア無線100周年で、8月に東京・名古屋・大阪で1アマと2アマの臨時試験があるらしい。",
   "source": "https://www.nichimu.or.jp/kshiken/",
   "app": "一陸技 試験対策",
-  "reply": "https://apps.apple.com/jp/app/id6798504295"
+  "reply": "https://apps.apple.com/jp/app/id6798504295",
+  "bridge": "アマチュア無線の次に、プロの無線の資格を目指すなら。一陸技の4科目を練習できるアプリです。"
  },
  {
   "text": "電気通信主任技術者って、通信ネットワークの工事・維持・運用の監督責任者なんだって。試験は7月と翌年1月の2回。",
   "source": "https://www.dekyo.or.jp/shiken/",
   "app": "工事担任者 DD第1種 試験対策",
-  "reply": "https://apps.apple.com/jp/app/id6824047217"
+  "reply": "https://apps.apple.com/jp/app/id6824047217",
+  "bridge": "通信の資格なら、工事担任者から入る人も多い。DD第1種の対策問題を解けるアプリがあります。"
  },
  {
   "text": "CCNAの新しい範囲、Ansibleでコマンドを流すって項目まである。自動化はもう入門の範囲。",
   "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
   "app": "CCNA試験対策 200-301",
-  "reply": "https://apps.apple.com/jp/app/id6808085723"
+  "reply": "https://apps.apple.com/jp/app/id6808085723",
+  "bridge": "範囲が広がっても、まずは用語の意味から。CCNAを日本語の読み物と問題で進めるアプリです。"
  },
  {
   "text": "工事担任者の第1級デジタル通信、11月の令和8年度第2回は受けた920人のうち合格119人。合格率12.9%。前回の24.0%から半分近くまで下がった。",
   "source": "https://www.dekyo.or.jp/shiken/assets/files/articles/370/files3706b10eae639737.pdf",
   "app": "工事担任者 DD第1種 試験対策",
-  "reply": "https://apps.apple.com/jp/app/id6824047217"
+  "reply": "https://apps.apple.com/jp/app/id6824047217",
+  "bridge": "受かる人が8人に1人なら、弱い科目を先につぶしたい。科目ごとに解ける工事担任者のアプリです。"
  },
  {
   "text": "CCNAの新しい範囲、syslogのメッセージを読んで重要度を見分ける項目がある。ログが読めるかどうかも試験のうち。",
   "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
   "app": "CCNA試験対策 200-301",
-  "reply": "https://apps.apple.com/jp/app/id6808085723"
+  "reply": "https://apps.apple.com/jp/app/id6808085723",
+  "bridge": "ログを読むにも、基本の用語が要る。CCNAの章立ての教材と問題が入ったアプリを置いておきます。"
  },
  {
   "text": "一陸技の試験、スマホもスマートウォッチも電源を切って鞄の中。計算できる機器は全部ダメ。頼れるのは鉛筆と消しゴムだけ。",
   "source": "https://www.nichimu.or.jp/vc-files/kshiken/pdf/R81001_riku.pdf",
   "app": "一陸技 試験対策",
-  "reply": "https://apps.apple.com/jp/app/id6798504295"
+  "reply": "https://apps.apple.com/jp/app/id6798504295",
+  "bridge": "本番で頼れるのが自分だけなら、ふだんの反復がものを言う。一陸技を4択で練習できるアプリです。"
  },
  {
   "text": "工事担任者の第二級デジタル通信、令和8年度上期のCBTは1,301人受けて779人合格。59.9%。半分以上が受かってる。",
   "source": "https://www.dekyo.or.jp/shiken/assets/files/articles/370/files3706b10eae639737.pdf",
   "app": "工事担任者 DD第1種 試験対策",
-  "reply": "https://apps.apple.com/jp/app/id6824047217"
+  "reply": "https://apps.apple.com/jp/app/id6824047217",
+  "bridge": "2級に受かったら、次は1級が気になるころ。その対策問題をスマホで解けるアプリがあります。"
  },
  {
   "text": "CCNAの新しい範囲、DNSレコードの不具合を見つける項目まである。A、AAAA、CNAME、MX、NS、PTR。名前解決もネットワークの仕事。",
   "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
   "app": "CCNA試験対策 200-301",
-  "reply": "https://apps.apple.com/jp/app/id6808085723"
+  "reply": "https://apps.apple.com/jp/app/id6808085723",
+  "bridge": "名前だけ覚えても、役割がわからないと手が止まる。CCNAを読み物から学べるアプリです。"
  },
  {
   "text": "一陸技の試験、開始時刻に遅れたら原則受けられないんよね。しかも15分前までに入場。会場に駐車場もない。当日は早めに出るのが正解。",
   "source": "https://www.nichimu.or.jp/vc-files/kshiken/pdf/R81001_riku.pdf",
   "app": "一陸技 試験対策",
-  "reply": "https://apps.apple.com/jp/app/id6798504295"
+  "reply": "https://apps.apple.com/jp/app/id6798504295",
+  "bridge": "当日あわてないためにも、勉強は移動時間から。一陸技の4科目を4択で回せるアプリです。"
  },
  {
   "text": "工事担任者の総合通信、令和8年度第2回は2,605人受けて合格590人。合格率22.6%。全種別まとめると21.3%で、だいたい5人に1人。",
   "source": "https://www.dekyo.or.jp/shiken/assets/files/articles/370/files3706b10eae639737.pdf",
   "app": "工事担任者 DD第1種 試験対策",
-  "reply": "https://apps.apple.com/jp/app/id6824047217"
+  "reply": "https://apps.apple.com/jp/app/id6824047217",
+  "bridge": "5人に1人の側に入るには、毎日の少しずつ。工事担任者の対策問題を解けるアプリを作りました。"
  }
 ]

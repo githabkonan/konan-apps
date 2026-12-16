@@ -1,11 +1,13 @@
 """threads_multi.py — Threads 複数アカウントの定時投稿(2026-12-09)。
 
 1アカウント=1ジャンル。automation/threads_accounts.json の表どおりに、各アカウント1日2本(konan 2026-12-09 決定):
-  朝7時も夜19時も同じ型: 本文=たわいもない普通の情報発信(2〜3文)。アプリの話・「返信に」は本文に書かない。
-  毎回、自己返信にアプリの URL だけを置く(konan 2026-12-09 04:18 了承)。
+  朝6時も夜18時も同じ型(時刻は konan 2026-12-16 12:34 指示): 本文=たわいもない普通の情報発信(2〜3文)。アプリの話・「返信に」は本文に書かない。
+  3段階(konan 2026-12-16 12:26「URLと繋がってない時がある。3段階返信構成にして繋げて」):
+    ①本文 → ②本文への返信=話題とアプリをつなぐ一文(queue の "bridge") → ③②への返信=アプリの URL だけ(queue の "reply")。
+    bridge が無い原稿は従来どおり ①→URL の2段階で出す。
   時刻・本数・割当は konan の了承なしに変えない(「運用方法は勝手に変えるな」12/9)。
   - 本文に URL を置かない。URL は自己返信(queue の "reply")に置く(本文URL入りは再生の中央値2回・なしは197回)。
-  - 枠の時刻から5時間以内なら出す(朝7〜11時台 / 夜19〜23時台)=GitHub の遅延で枠を逃さない。窓を過ぎた枠は捨てる(取り戻しの連投をしない)。
+  - 枠の時刻から5時間以内なら出す(朝6〜10時台 / 夜18〜22時台)=GitHub の遅延で枠を逃さない。窓を過ぎた枠は捨てる(取り戻しの連投をしない)。
   - 原稿を使い切ったら同じ文を出さずに止める(同文の再投稿=スパム判定の危険・F-615)。
   - 失敗・原稿切れは最後に exit 1(run を赤にして気づけるようにする)。他のアカウントは続行する。
 環境変数: <SECRET>_THREADS_USER_ID / <SECRET>_THREADS_ACCESS_TOKEN、DRY=1 で投稿せず /me と次の原稿だけ確認。
@@ -67,6 +69,16 @@ def reply_url(uid, tok, pid, url):
         return publish(uid, tok, url, reply_to=pid)
 
 
+def reply_chain(uid, tok, pend, on_step):
+    """pend = {pid, url, bridge?, bridge_pid?}。つなぎの返信 → その返信に URL、の順に付ける。
+    つなぎが済んだら bridge_pid を控えるので、URL だけ失敗した時の再試行でつなぎを二重に出さない。"""
+    if pend.get("bridge") and not pend.get("bridge_pid"):
+        pend["bridge_pid"] = reply_url(uid, tok, pend["pid"], pend["bridge"])
+        on_step()
+    if pend.get("url"):
+        reply_url(uid, tok, pend.get("bridge_pid") or pend["pid"], pend["url"])
+
+
 def save(state):
     json.dump(state, open(STATE_F, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
@@ -103,7 +115,7 @@ def main():
             pend = st.get("pending_reply")
             if pend and not DRY:
                 try:
-                    reply_url(uid, tok, pend["pid"], pend["url"]); st.pop("pending_reply")
+                    reply_chain(uid, tok, pend, lambda: save(state)); st.pop("pending_reply")
                     print(f"{key}: 保留の URL 返信 OK → {pend['pid']}")
                 except Exception as e:
                     pend["tries"] = pend.get("tries", 0) + 1
@@ -123,7 +135,7 @@ def main():
                 continue
             # 1日2枠(朝=事実だけ / 夜=事実+アプリ)。出すのは「いま来ている最後の枠」だけ。
             # 朝を逃したまま夜になったら朝の分は出さない(取り戻しの連投をしない)。
-            # 枠の窓: 朝=7〜11時台 / 夜=19〜23時台。窓の外では出さない(朝を逃して昼に出す、をしない)。
+            # 枠の窓: 朝=6〜10時台 / 夜=18〜22時台。窓の外では出さない(朝を逃して昼に出す、をしない)。
             def win(i):
                 h = int(slots[i]["hour_jst"])
                 end = int(slots[i + 1]["hour_jst"]) if i + 1 < len(slots) else 24
@@ -164,10 +176,17 @@ def main():
             print(f"{key}: {hk}時枠 投稿 OK {pid}(残り{len(q) - n - 1}本)")
             save(state)
             if item.get("reply"):
+                bridge = (item.get("bridge") or "").strip()
+                if "http" in bridge:
+                    errors.append(f"{key}: {s['queue']} の原稿{n}のつなぎに URL がある。つなぎを省く"); bridge = ""
+                # 先に保留として記録してから付ける。途中でランが落ちても次のランが続きから付ける
+                st["pending_reply"] = pend = {"pid": pid, "url": campaign(item["reply"], key), "bridge": bridge, "tries": 0}
+                save(state)
                 try:
-                    reply_url(uid, tok, pid, campaign(item["reply"], key)); print(f"{key}: URL 返信 OK")
+                    reply_chain(uid, tok, pend, lambda: save(state)); st.pop("pending_reply")
+                    print(f"{key}: {'つなぎ+' if bridge else ''}URL 返信 OK")
                 except Exception as e:
-                    st["pending_reply"] = {"pid": pid, "url": campaign(item["reply"], key), "tries": 1}
+                    pend["tries"] = 1
                     errors.append(f"{key}: URL 返信に失敗(次のランで再試行){str(e)[:120]}")
             if len(q) - n - 1 <= STOCK_WARN:
                 print(f"::warning::{key}: {s['queue']} の残りが {len(q) - n - 1} 本")

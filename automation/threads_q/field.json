@@ -3,42 +3,49 @@
   "text": "飲食店って、火を使う設備があれば店の広さに関係なく消火器が要るんよね。小さい店にも必ず置いてあるの、そういう理由。",
   "reply": "https://apps.apple.com/jp/app/id6783586555",
   "app": "消防設備士 乙6 試験対策",
-  "source": "https://laws.e-gov.go.jp/law/336CO0000000037"
+  "source": "https://laws.e-gov.go.jp/law/336CO0000000037",
+  "bridge": "消火器の置き方や点検は、消防設備士の乙6の範囲。4択で練習できるアプリがあります。"
  },
  {
   "text": "消防設備の点検の報告、飲食店や病院は年1回、工場やマンションは3年に1回。同じ設備でも建物の使い道で変わるらしい。",
   "reply": "https://apps.apple.com/jp/app/id6786774938",
   "app": "消防設備士 甲4 試験対策",
-  "source": "https://laws.e-gov.go.jp/law/336M50000008006"
+  "source": "https://laws.e-gov.go.jp/law/336M50000008006",
+  "bridge": "こういう点検に関わるのが消防設備士。自動火災報知設備の甲4を4択で練習できるアプリです。"
  },
  {
   "text": "QC検定2級の合格率、9月の回は31%。7,258人受けて2,276人。3人に1人しか受からない。",
   "reply": "https://apps.apple.com/jp/app/id6788352237",
   "app": "QC検定2級 総合対策",
-  "source": "https://webdesk.jsa.or.jp/pdf/qc/md_4957.pdf"
+  "source": "https://webdesk.jsa.or.jp/pdf/qc/md_4957.pdf",
+  "bridge": "3人に1人に入るには、計算に慣れるのが近道。QC検定2級を手順つきの解説で解けるアプリです。"
  },
  {
   "text": "QC検定3級って、今はテストセンターのパソコンで受けるんよね。自宅じゃ受けられない。今回の試験期間は12月14日から3月21日まで。",
   "reply": "https://apps.apple.com/jp/app/id6780823003",
   "app": "QC検定3級 総合対策",
-  "source": "https://webdesk.jsa.or.jp/common/W10K0500/index/qc/qc_next_cbt/"
+  "source": "https://webdesk.jsa.or.jp/common/W10K0500/index/qc/qc_next_cbt/",
+  "bridge": "パソコンで受けるなら、画面で解くのに慣れておきたい。QC検定3級の対策問題アプリです。"
  },
  {
   "text": "トラックの営業所の運行管理者、何人要るかは計算式がある。車の数を30で割って端数切り捨て、プラス1。60台なら3人。",
   "reply": "https://apps.apple.com/jp/app/id6795367683",
   "app": "運行管理者(貨物) 試験対策",
-  "source": "https://laws.e-gov.go.jp/law/402M50000800022"
+  "source": "https://laws.e-gov.go.jp/law/402M50000800022",
+  "bridge": "この計算、試験でも使う考え方。運行管理者(貨物)の対策問題を、条文つきの解説で解けるアプリです。"
  },
  {
   "text": "運行管理者の人数、タクシーは車40台ごと、貸切バスは20台ごとで計算する。同じ「人を運ぶ」でも基準が違うんよね。",
   "reply": "https://apps.apple.com/jp/app/id6795834934",
   "app": "運行管理者(旅客) 試験対策",
-  "source": "https://laws.e-gov.go.jp/law/331M50000800044"
+  "source": "https://laws.e-gov.go.jp/law/331M50000800044",
+  "bridge": "貨物と旅客で違うところは、混ざりやすい。旅客の分だけをまとめて解けるアプリを作りました。"
  },
  {
   "text": "飛行機の自家用操縦士、17歳から取れるんよね。グライダーなら16歳。車の免許より先に空を飛べる。",
   "reply": "https://apps.apple.com/jp/app/id6805628873",
   "app": "自家用操縦士 学科試験対策",
-  "source": "https://laws.e-gov.go.jp/law/327M50000800056"
+  "source": "https://laws.e-gov.go.jp/law/327M50000800056",
+  "bridge": "空を飛ぶにも、まず学科試験がある。自家用操縦士の学科を練習できるアプリがこちら。"
  }
 ]

@@ -45,78 +45,91 @@
   "text": "幹部候補曹で入ると、陸は1年で3曹になる。海と空は2年3か月。昇任の早さが別格。",
   "reply": "https://apps.apple.com/jp/app/id6776236258",
   "app": "自衛官一般幹部候補生試験対策 幹部候補曹対応",
-  "source": "https://www.mod.go.jp/pco/ehime/recruit/09kankosou.html"
+  "source": "https://www.mod.go.jp/pco/ehime/recruit/09kankosou.html",
+  "bridge": "幹部候補曹を受けるなら、まず一般教養と専門の択一。通勤中に少しずつ解けるように、アプリにまとめてます。"
  },
  {
   "text": "即応予備自衛官の数、法律で7,981人って決まってる。端数まできっちり。呼ばれたら、あらかじめ指定された陸自の部隊で勤務するらしい。",
   "source": "https://laws.e-gov.go.jp/law/329AC0000000165",
   "app": "予備自衛官補 採用試験対策",
-  "reply": "https://apps.apple.com/jp/app/id6778490302"
+  "reply": "https://apps.apple.com/jp/app/id6778490302",
+  "bridge": "予備自衛官の入口が、経験がなくても受けられる予備自衛官補。筆記の国語・数学・地歴公民を練習できるアプリを作りました。"
  },
  {
   "text": "隊員は「何時でも職務に従事することのできる態勢」でいなきゃいけない、って法律に書いてある。休みの日でもスイッチが完全には切れない仕事。",
   "source": "https://laws.e-gov.go.jp/law/329AC0000000165",
   "app": "自衛官入隊試験対策",
-  "reply": "https://apps.apple.com/jp/app/id6772919770"
+  "reply": "https://apps.apple.com/jp/app/id6772919770",
+  "bridge": "そんな仕事を目指す人の最初の関門が筆記試験。国語・数学・英語と作文を練習できるアプリを置いておきます。"
  },
  {
   "text": "自衛隊員って、会社の役員になったり自分で商売を始めたりするのは原則ダメなんよね。大臣の承認をもらえば例外はあるらしい。",
   "source": "https://laws.e-gov.go.jp/law/329AC0000000165",
   "app": "自衛官一般幹部候補生試験対策 幹部候補曹対応",
-  "reply": "https://apps.apple.com/jp/app/id6776236258"
+  "reply": "https://apps.apple.com/jp/app/id6776236258",
+  "bridge": "こういう服務の決まりを守る側になる幹部候補生。その筆記の対策問題を、スマホで解けるアプリにしてます。"
  },
  {
   "text": "大きなスポーツ大会の運営を自衛隊が手伝うことがあるんだけど、これも自衛隊法に条文がある。国際的・全国的な規模の大会が対象らしい。",
   "source": "https://laws.e-gov.go.jp/law/329AC0000000165",
   "app": "自衛官入隊試験対策",
-  "reply": "https://apps.apple.com/jp/app/id6772919770"
+  "reply": "https://apps.apple.com/jp/app/id6772919770",
+  "bridge": "意外な仕事も多い自衛隊。入ってみたいと思った人向けに、入隊試験の筆記を練習できるアプリがあります。"
  },
  {
   "text": "自衛官の定員って、法律で24万7,154人って決まってる。一の位まで。そのうち陸が14万9,403人だから、だいたい6割が陸上自衛隊。",
   "source": "https://laws.e-gov.go.jp/law/329AC0000000164",
   "app": "自衛官入隊試験対策",
-  "reply": "https://apps.apple.com/jp/app/id6772919770"
+  "reply": "https://apps.apple.com/jp/app/id6772919770",
+  "bridge": "この24万人の1人になるための最初の一歩が入隊試験。筆記と作文の練習用に作ったアプリです。"
  },
  {
   "text": "自衛官の定員、海は4万5,462人で空は4万7,131人。島国だから海のほうが多いと思ってたけど、空のほうがちょっと多い。",
   "source": "https://laws.e-gov.go.jp/law/329AC0000000164",
   "app": "自衛官空曹昇任試験対策",
-  "reply": "https://apps.apple.com/jp/app/id6789531149"
+  "reply": "https://apps.apple.com/jp/app/id6789531149",
+  "bridge": "その空自で3曹を目指す人へ。服務や法令を1問ずつ解ける、空曹昇任の筆記対策アプリです。"
  },
  {
   "text": "海の機雷を取り除くのは、自衛隊法で「海上自衛隊は」って名指しで決まってる仕事。爆発物の処理まで含めて海自の担当。",
   "source": "https://laws.e-gov.go.jp/law/329AC0000000165",
   "app": "自衛官海曹昇任試験対策",
-  "reply": "https://apps.apple.com/jp/app/id6789518576"
+  "reply": "https://apps.apple.com/jp/app/id6789518576",
+  "bridge": "海自の人なら、こういう条文は昇任の勉強でも出会うはず。海曹の筆記対策をアプリにまとめてます。"
  },
  {
   "text": "外国の飛行機が勝手に日本の上空に入ってきたら、着陸させるか、上空から出ていかせる。自衛隊法の「領空侵犯に対する措置」って条文に書いてある。",
   "source": "https://laws.e-gov.go.jp/law/329AC0000000165",
   "app": "自衛官空曹昇任試験対策",
-  "reply": "https://apps.apple.com/jp/app/id6789531149"
+  "reply": "https://apps.apple.com/jp/app/id6789531149",
+  "bridge": "空自で昇任を目指すなら、自衛隊法は避けて通れない。1問ずつ解ける空曹の筆記対策アプリです。"
  },
  {
   "text": "自衛隊員は選挙に立候補できないし、政党の役員にもなれない。投票はもちろんできる。自衛隊法の「政治的行為の制限」って条文。",
   "source": "https://laws.e-gov.go.jp/law/329AC0000000165",
   "app": "自衛官一般幹部候補生試験対策 幹部候補曹対応",
-  "reply": "https://apps.apple.com/jp/app/id6776236258"
+  "reply": "https://apps.apple.com/jp/app/id6776236258",
+  "bridge": "自衛隊法は、条文を読むだけだと頭に残りにくい。幹部候補生の筆記対策は、問題を解きながら進められるアプリで。"
  },
  {
   "text": "自衛隊員は、勤務時間と「職務上の注意力のすべて」を仕事に使う、って法律に書いてある。注意力まで条文に入ってるの、なかなか。",
   "source": "https://laws.e-gov.go.jp/law/329AC0000000165",
   "app": "自衛官陸曹昇任試験対策",
-  "reply": "https://apps.apple.com/jp/app/id6774074604"
+  "reply": "https://apps.apple.com/jp/app/id6774074604",
+  "bridge": "こういう服務の条文、陸曹の昇任の勉強では何度も見るやつ。4択と○×で覚えられるアプリにしました。"
  },
  {
   "text": "原子力災害のときの派遣って、自衛隊法に専用の条文があるんよね。普通の災害派遣とは別で、原子力災害対策本部長の要請で出る。",
   "source": "https://laws.e-gov.go.jp/law/329AC0000000165",
   "app": "予備自衛官補 採用試験対策",
-  "reply": "https://apps.apple.com/jp/app/id6778490302"
+  "reply": "https://apps.apple.com/jp/app/id6778490302",
+  "bridge": "災害の時に力になりたい人には、予備自衛官補という道もある。その筆記を練習できるアプリがこちら。"
  },
  {
   "text": "防衛省の情報本部にいる自衛官、定員は1,936人。陸海空まとめての数字で、ちゃんと法律に載ってる。",
   "source": "https://laws.e-gov.go.jp/law/329AC0000000164",
   "app": "ミリタリー英語トレーナー",
-  "reply": "https://apps.apple.com/jp/app/id6793729335"
+  "reply": "https://apps.apple.com/jp/app/id6793729335",
+  "bridge": "情報の仕事で欠かせないのが英語。無線や号令の英語を、声に出して覚えるアプリを作ってます。"
  }
 ]

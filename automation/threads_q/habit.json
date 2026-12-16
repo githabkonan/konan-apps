@@ -45,66 +45,77 @@
   "text": "男の人の家事時間、1日平均51分。女の人は3時間24分。5年で7分増えたらしいけど、まだ差がすごい。",
   "reply": "https://apps.apple.com/jp/app/id6791684373",
   "app": "TASK LEVELING",
-  "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf"
+  "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf",
+  "bridge": "家事って、やっても誰にも気づかれない。だから終わったら経験値が入るようにした、タスク管理アプリです。"
  },
  {
   "text": "6歳未満の子がいる家のお父さん、育児の時間が1日1時間5分。2001年は25分だった。20年でだいぶ変わってる。",
   "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf",
   "app": "TASK LEVELING",
-  "reply": "https://apps.apple.com/jp/app/id6791684373"
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "育児も家事も、毎日ちゃんと積み重なってる。それがレベルとして見えるタスク管理アプリを作りました。"
  },
  {
   "text": "1年でカラオケに行った人、2016年は30.7%だったのが2021年は13.5%。コロナの時期とはいえ半分以下。",
   "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf",
   "app": "TASK LEVELING",
-  "reply": "https://apps.apple.com/jp/app/id6791684373"
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "行かなくなったカラオケも「今月やること」に入れると、意外と動ける。やることをゲームにするアプリです。"
  },
  {
   "text": "1年で旅行や行楽に出かけた人、49.5%。5年前から24ポイントも下がってた。2021年の調査だから、コロナの影響が大きそう。",
   "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf",
   "app": "TASK LEVELING",
-  "reply": "https://apps.apple.com/jp/app/id6791684373"
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "行きたい場所は、予定に書いた瞬間に近くなる。やることをこなすとレベルが上がるアプリです。"
  },
  {
   "text": "週に1日以上運動してる大人、51.7%。2人に1人くらい。前の年より0.8ポイント減ってた。",
   "source": "https://www.mext.go.jp/sports/content/260310-spt_kensport01-000048090_2.pdf",
   "app": "TASK LEVELING",
-  "reply": "https://apps.apple.com/jp/app/id6791684373"
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "週1回の運動も、記録がつくと続けやすい。こなすたびにレベルが上がるタスク管理アプリです。"
  },
  {
   "text": "大人の1週間の運動時間、真ん中の人で69分。男性90分、女性59.8分。1日10分弱って考えると意外と短い。",
   "source": "https://www.mext.go.jp/sports/content/260310-spt_kensport01-000048090_2.pdf",
   "app": "TASK LEVELING",
-  "reply": "https://apps.apple.com/jp/app/id6791684373"
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "1日10分なら、クエスト1個分。毎日の小さな運動をゲームみたいに続けるアプリがあります。"
  },
  {
   "text": "20〜50代の女性、1週間の運動が30〜40分くらいで、同じ世代の男性の半分ほどらしい。仕事と子育ての時期が重なるからかな。",
   "source": "https://www.mext.go.jp/sports/content/260310-spt_kensport01-000048090_2.pdf",
   "app": "TASK LEVELING",
-  "reply": "https://apps.apple.com/jp/app/id6791684373"
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "まとまった時間がないなら、5分を積む。小さなタスクでもちゃんと経験値になるアプリです。"
  },
  {
   "text": "1日30分以上の軽く汗をかく運動を、週2日以上・1年以上続けてる人は26.9%。4人に1人ちょっと。続けるのが一番むずかしい。",
   "source": "https://www.mext.go.jp/sports/content/260310-spt_kensport01-000048090_2.pdf",
   "app": "TASK LEVELING",
-  "reply": "https://apps.apple.com/jp/app/id6791684373"
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "続けるのが一番むずかしいなら、続けた分が見えるようにする。レベルで見えるタスク管理アプリです。"
  },
  {
   "text": "「週1日以上は運動したい」って人は63.3%。実際にできてる人は51.7%。やりたい気持ちと実際の差が11ポイントくらい。",
   "source": "https://www.mext.go.jp/sports/content/260310-spt_kensport01-000048090_2.pdf",
   "app": "TASK LEVELING",
-  "reply": "https://apps.apple.com/jp/app/id6791684373"
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "この11ポイントの差を埋めるのは、気合いより仕組み。やることをクエストに変えるアプリを作りました。"
  },
  {
   "text": "週1日以上運動してる人の割合、都道府県別の1位は東京で56.4%。いちばん低かったのは山形で45.3%。歩く距離の違いもありそう。",
   "source": "https://www.mext.go.jp/sports/content/260310-spt_kensport01-000048090_2.pdf",
   "app": "TASK LEVELING",
-  "reply": "https://apps.apple.com/jp/app/id6791684373"
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "ひと駅歩くだけでも、立派な運動。それを毎日のタスクにして、レベルを上げていくアプリです。"
  },
  {
   "text": "この1年でやった運動のトップはウォーキング。2位は階段の上り下り。わざわざ時間を取らなくてもできるものが上にくる。",
   "source": "https://www.mext.go.jp/sports/content/260310-spt_kensport01-000048090_2.pdf",
   "app": "TASK LEVELING",
-  "reply": "https://apps.apple.com/jp/app/id6791684373"
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "階段を使う、も立派なクエスト。日常の小さな行動でレベルが上がるアプリがあります。"
  }
 ]

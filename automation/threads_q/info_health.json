@@ -45,72 +45,84 @@
   "text": "日本人がとってる食塩、1日平均9.7g。男性10.6g、女性9.0g。男性のほうが1.6g多い。",
   "source": "https://www.mhlw.go.jp/content/10900000/001774559.pdf",
   "app": "BIO HACK：健康年齢",
-  "reply": "https://apps.apple.com/jp/app/id6782221037"
+  "reply": "https://apps.apple.com/jp/app/id6782221037",
+  "bridge": "減塩は、意識した日だけだと続かない。食事や運動の習慣を毎日のミッションにするアプリです。"
  },
  {
   "text": "睡眠で休養がとれてる人、全体だと79.7%。でも20〜59歳だと74.2%に下がる。働く世代ほど眠りで回復できてない。",
   "source": "https://www.mhlw.go.jp/content/10900000/001774559.pdf",
   "app": "BIO HACK：健康年齢",
-  "reply": "https://apps.apple.com/jp/app/id6782221037"
+  "reply": "https://apps.apple.com/jp/app/id6782221037",
+  "bridge": "自分の眠りは足りてるのか。睡眠や運動をまとめて入れて、健康年齢として眺めるアプリがあります。"
  },
  {
   "text": "お風呂は寝る1〜2時間前に入ると寝つきやすいらしい。体の奥の温度が下がり始めるタイミングで眠くなるんだって。",
   "source": "https://www.mhlw.go.jp/content/001305530.pdf",
   "app": "ショートスリーパー育成プログラム",
-  "reply": "https://apps.apple.com/jp/app/id6803121721"
+  "reply": "https://apps.apple.com/jp/app/id6803121721",
+  "bridge": "お風呂の時間を少し変えるだけでも、立派な睡眠の習慣。眠りの習慣を見直すためのアプリです。"
  },
  {
   "text": "休日の寝だめ、実は眠りを「ためる」ことはできないらしい。平日と休日で起きる時間がずれると、体のリズムが乱れるんだって。",
   "source": "https://www.mhlw.go.jp/content/001305530.pdf",
   "app": "ショートスリーパー育成プログラム",
-  "reply": "https://apps.apple.com/jp/app/id6803121721"
+  "reply": "https://apps.apple.com/jp/app/id6803121721",
+  "bridge": "寝だめより、毎日の起きる時間をそろえる。その習慣づくりを手伝うアプリを作りました。"
  },
  {
   "text": "カフェインは1日400mg、コーヒーだと700ccくらいを超えると夜眠りにくくなる可能性があるらしい。1日の合計で考えるのが大事。",
   "source": "https://www.mhlw.go.jp/content/001305530.pdf",
   "app": "ショートスリーパー育成プログラム",
-  "reply": "https://apps.apple.com/jp/app/id6803121721"
+  "reply": "https://apps.apple.com/jp/app/id6803121721",
+  "bridge": "コーヒーの時間も、眠りの習慣の一部。睡眠のリズムを見直したい人向けのアプリです。"
  },
  {
   "text": "日本人が食べてる野菜、1日平均256.3gらしい。国の目標は350gだから、だいたい小鉢1〜2皿ぶん足りてない。",
   "source": "https://www.mhlw.go.jp/content/10900000/001774559.pdf",
   "app": "BIO HACK：健康年齢",
-  "reply": "https://apps.apple.com/jp/app/id6782221037"
+  "reply": "https://apps.apple.com/jp/app/id6782221037",
+  "bridge": "あと小鉢1皿、を毎日のミッションにする。こなすと健康の習慣が積み上がるアプリです。"
  },
  {
   "text": "果物の摂取量、1日平均92.3g。目標は200gだから半分にも届いてない。いちばん食べてるのは70歳以上なんだって。",
   "source": "https://www.mhlw.go.jp/content/10900000/001774559.pdf",
   "app": "BIO HACK：健康年齢",
-  "reply": "https://apps.apple.com/jp/app/id6782221037"
+  "reply": "https://apps.apple.com/jp/app/id6782221037",
+  "bridge": "果物も野菜も、ちょっとの積み重ね。食事や運動の習慣をゲームみたいに続けるアプリがあります。"
  },
  {
   "text": "運動習慣がある人、35.4%。「30分以上を週2回、1年以上続けてる」って条件。男女とも30代がいちばん低いらしい。",
   "source": "https://www.mhlw.go.jp/content/10900000/001774559.pdf",
   "app": "BIO HACK：健康年齢",
-  "reply": "https://apps.apple.com/jp/app/id6782221037"
+  "reply": "https://apps.apple.com/jp/app/id6782221037",
+  "bridge": "1年続けるには、今日の1回から。毎日ひとつミッションが届く、健康習慣のアプリです。"
  },
  {
   "text": "日本人の1日の歩数、平均6,657歩。男性7,197歩、女性6,211歩。1万歩って意外と遠い。",
   "source": "https://www.mhlw.go.jp/content/10900000/001774559.pdf",
   "app": "BIO HACK：健康年齢",
-  "reply": "https://apps.apple.com/jp/app/id6782221037"
+  "reply": "https://apps.apple.com/jp/app/id6782221037",
+  "bridge": "1万歩が遠いなら、まず今日より少し多く。運動や睡眠の習慣を健康年齢で眺めるアプリです。"
  },
  {
   "text": "20代が「眠れない原因」でいちばん多く挙げたのは、寝る前のスマホやゲームに熱中すること、らしい。国の調査で男女ともトップ。",
   "source": "https://www.mhlw.go.jp/content/10900000/001774559.pdf",
   "app": "ショートスリーパー育成プログラム",
-  "reply": "https://apps.apple.com/jp/app/id6803121721"
+  "reply": "https://apps.apple.com/jp/app/id6803121721",
+  "bridge": "やめようと思うほど、つい見てしまう。寝る前の過ごし方から睡眠の習慣を見直すアプリです。"
  },
  {
   "text": "眠りの悩み、30〜50代の男性は「睡眠時間が足りない」がいちばん多い。60歳以上になると男女とも「夜中に何度も起きる」がトップに変わるらしい。",
   "source": "https://www.mhlw.go.jp/content/10900000/001774559.pdf",
   "app": "ショートスリーパー育成プログラム",
-  "reply": "https://apps.apple.com/jp/app/id6803121721"
+  "reply": "https://apps.apple.com/jp/app/id6803121721",
+  "bridge": "年代で悩みは変わっても、見直せるのは毎日の習慣。睡眠のリズムを整えたい人向けのアプリです。"
  },
  {
   "text": "お酒を体に負担がかかる量まで飲んでる人、10.5%。男性13.3%、女性8.1%。男性なら毎日2合以上がその目安なんだって。",
   "source": "https://www.mhlw.go.jp/content/10900000/001774559.pdf",
   "app": "BIO HACK：健康年齢",
-  "reply": "https://apps.apple.com/jp/app/id6782221037"
+  "reply": "https://apps.apple.com/jp/app/id6782221037",
+  "bridge": "お酒も食事も運動も、ひとつずつだと見えにくい。まとめて健康年齢として眺めるアプリを作りました。"
  }
 ]

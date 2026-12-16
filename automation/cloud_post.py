@@ -116,6 +116,10 @@ def _video_ok(p):
     # pin の日より前にローテで前倒しに出さない(「あす配備」の動画が先に出ると中身が嘘になる)。
     if p.get("type") == "news" and str(p.get("pin") or "")[:10] > _TODAY_JST:
         return False
+    # 【2026-12-16 konan「動画の最初に宣伝するようにしてそっから時事ネタ」「1日1本いつもの18時」】type=news_promo は
+    # 冒頭にアプリの宣伝が入る時事動画。宣伝なので #PR は付く。pin の日だけ出す(アプリ名での絞り込みは受けない)。
+    if p.get("type") == "news_promo":
+        return str(p.get("pin") or "")[:10] == _TODAY_JST
     if EXP:
         # 【2026-11-25 konan「スレッドではワンライフ、インスタとYouTubeではひたたん」】動画のアプリは video_app(無ければ app)。
         # allow_videos のキーが無い時は、そのアプリの動画を全部許可する(空リストは従来どおり「1本も出さない」)。
@@ -759,7 +763,7 @@ def publish_youtube(post):
                   f"{body[:200].decode('utf-8', 'replace') if body else ''}")
     # 【2026-08-23 YT一次調査・ルール2】題材混在チャンネルはおすすめ精度が落ちる→ジャンル別プレイリストで分離
     try:
-        if not _news:
+        if not _news and post.get("type") != "news_promo":
             _yt_add_to_playlist(tok, vid, post)
     except Exception as e:
         print(f"  playlist skip: {str(e)[:100]}")
@@ -867,7 +871,7 @@ def _pinned(platform):
             continue
         if d != now.date().isoformat() or now.hour < int(h):
             continue
-        if platform == "threads" and p.get("type") == "news":
+        if platform == "threads" and p.get("type") in ("news", "news_promo"):
             continue   # 時事動画は IG と YouTube だけ(2026-12-09)
         if platform == "youtube" and p.get("video") in YT_POSTED:
             continue

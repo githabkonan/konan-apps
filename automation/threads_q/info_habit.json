@@ -45,66 +45,77 @@
   "text": "仕事がある平日に、家でテレワークしてた人は全体の6.7%だったらしい。2021年の調査。もっと多いイメージあった。",
   "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf",
   "app": "TASK LEVELING",
-  "reply": "https://apps.apple.com/jp/app/id6791684373"
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "家だと誰も見てないから、だらけがち。やることをこなすとレベルが上がるアプリで、区切りをつけてます。"
  },
  {
   "text": "スマホやゲーム機でゲームしてる人、42.9%。5年で7.1ポイント増えてる。大人もけっこうゲームしてる。",
   "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf",
   "app": "TASK LEVELING",
-  "reply": "https://apps.apple.com/jp/app/id6791684373"
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "それだけゲームが好きなら、いっそ毎日のやることもゲームにしてしまおう、というアプリです。"
  },
  {
   "text": "1年間でボランティア活動をした人、17.8%。5年前より8.2ポイント下がってるらしい。",
   "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf",
   "app": "TASK LEVELING",
-  "reply": "https://apps.apple.com/jp/app/id6791684373"
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "やりたいと思ってるうちに1年が過ぎる。小さく予定に入れて、こなすとレベルが上がるアプリです。"
  },
  {
   "text": "仕事以外の勉強でいちばん多いの、男性は「パソコンなどの情報処理」なんだって。女性は「家政・家事」がトップ。",
   "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf",
   "app": "TASK LEVELING",
-  "reply": "https://apps.apple.com/jp/app/id6791684373"
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "勉強も家のことも、続いた人が強い。毎日の分を積むとレベルが上がるタスク管理アプリです。"
  },
  {
   "text": "日本人の睡眠時間、1日平均7時間54分。2021年の調査で、5年前より14分増えてる。思ってたより寝てる。",
   "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf",
   "app": "TASK LEVELING",
-  "reply": "https://apps.apple.com/jp/app/id6791684373"
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "しっかり寝た次の日は、やることも片づく。片づけた分がレベルになるアプリを作りました。"
  },
  {
   "text": "「休養・くつろぎ」に使ってる時間、1日1時間57分。5年前より20分も増えたらしい。ちゃんと休むのも生活の一部。",
   "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf",
   "app": "TASK LEVELING",
-  "reply": "https://apps.apple.com/jp/app/id6791684373"
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "休むためにも、やることは先に終わらせたい。終わらせるのが少し楽しくなるタスク管理アプリです。"
  },
  {
   "text": "仕事や学校以外で何か勉強してる人、39.6%。5年前より2.7ポイント増えてる。10人に4人は何か学んでる。",
   "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf",
   "app": "TASK LEVELING",
-  "reply": "https://apps.apple.com/jp/app/id6791684373"
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "学んでる人も、毎日やる気があるわけじゃないはず。続けた分がレベルで見えるアプリがあります。"
  },
  {
   "text": "1年でマンガを読んだ人36.8%、マンガ以外の本を趣味で読んだ人31.6%。2021年の調査だと、マンガのほうが多い。",
   "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf",
   "app": "TASK LEVELING",
-  "reply": "https://apps.apple.com/jp/app/id6791684373"
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "「1日10ページ」もタスクにすると進む。こなすたびに経験値が入るアプリです。"
  },
  {
   "text": "趣味でいちばん多いの、音楽を聴くことで53.5%。映画(家で観る)が52.7%で僅差の2位。",
   "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf",
   "app": "TASK LEVELING",
-  "reply": "https://apps.apple.com/jp/app/id6791684373"
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "好きなことの時間は、やることを片づけて作る。片づけをゲームにするタスク管理アプリです。"
  },
  {
   "text": "1年でカラオケに行った人、30.7%→13.5%。5年でここまで減ってる。2021年はコロナの時期が丸ごと入ってるけど。",
   "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf",
   "app": "TASK LEVELING",
-  "reply": "https://apps.apple.com/jp/app/id6791684373"
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "やらなくなったことを、もう一度予定に入れてみる。こなすとレベルが上がるアプリを作ってます。"
  },
  {
   "text": "1日の家事関連の時間、男性51分・女性3時間24分。2021年の調査。差は少しずつ縮まってるらしい。",
   "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf",
   "app": "TASK LEVELING",
-  "reply": "https://apps.apple.com/jp/app/id6791684373"
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "名前のつかない家事も、書き出せばちゃんと仕事。終わったら経験値になるタスク管理アプリです。"
  }
 ]

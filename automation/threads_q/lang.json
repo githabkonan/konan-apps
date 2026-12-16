@@ -45,72 +45,84 @@
   "text": "英検を受ける人、年間454万人。前の年より5万人増えてる。日本人、英語あきらめてない。",
   "reply": "https://apps.apple.com/jp/app/id6791685174",
   "app": "ひたすら英単語 - ひた単",
-  "source": "https://www.eiken.or.jp/association/report/2026/pdf/outline21.pdf"
+  "source": "https://www.eiken.or.jp/association/report/2026/pdf/outline21.pdf",
+  "bridge": "英検も、結局は単語の数がものを言う。英単語をひたすら反復するだけのアプリを作りました。"
  },
  {
   "text": "英検の検定料、全級一律で100円下がってた。AIで問題作りや採点を効率化した分の還元らしい。値上げばかりの時代に珍しい。",
   "source": "https://www.eiken.or.jp/association/report/2026/pdf/outline21.pdf",
   "app": "ひたすら英単語 - ひた単",
-  "reply": "https://apps.apple.com/jp/app/id6791685174"
+  "reply": "https://apps.apple.com/jp/app/id6791685174",
+  "bridge": "せっかく受けるなら、単語でつまずくのはもったいない。ひたすら英単語を回すアプリがあります。"
  },
  {
   "text": "IELTS、紙で受けるペーパー版がなくなって、パソコン受験に移ってるんだって。英語の試験もどんどんコンピューターになってる。",
   "source": "https://www.eiken.or.jp/association/report/2026/pdf/outline21.pdf",
   "app": "ひたすら英単語 - ひた単",
-  "reply": "https://apps.apple.com/jp/app/id6791685174"
+  "reply": "https://apps.apple.com/jp/app/id6791685174",
+  "bridge": "紙でも画面でも、知らない単語は読めないまま。スマホでひたすら英単語を反復するアプリです。"
  },
  {
   "text": "TOPIK IIの作文、上級レベルだと600〜700字の論述文なんだって。韓国語でそれを書くの、相当きつい。",
   "source": "https://www.kref.or.jp/topik/about/overview/",
   "app": "韓国語脳トレーナー",
-  "reply": "https://apps.apple.com/jp/app/id6793410091"
+  "reply": "https://apps.apple.com/jp/app/id6793410091",
+  "bridge": "長い作文も、ぱっと出てくる言葉の数から。見た瞬間に韓国語で言う練習をするアプリです。"
  },
  {
   "text": "TOEICの公開テスト、2025年度は75万5,473人が受けてる。前の年より2万人くらい増えてた。",
   "source": "https://www.iibc-global.org/hubfs/library/default/toeic/official_data/pdf/program-data-analysis-2026.pdf",
   "app": "ひたすら英単語 - ひた単",
-  "reply": "https://apps.apple.com/jp/app/id6791685174"
+  "reply": "https://apps.apple.com/jp/app/id6791685174",
+  "bridge": "この75万人と同じ日に受けるなら、まず単語から。すきま時間に英単語をひたすら回せるアプリです。"
  },
  {
   "text": "TOPIK、パソコンで受けるIBTっていう方式もあるんだって。作文はハングルをキーボードで打つ。手書きじゃないのは助かる。",
   "source": "https://www.kref.or.jp/topik/about/overview/",
   "app": "韓国語脳トレーナー",
-  "reply": "https://apps.apple.com/jp/app/id6793410091"
+  "reply": "https://apps.apple.com/jp/app/id6793410091",
+  "bridge": "打つにしても、言葉が頭に浮かばないと始まらない。韓国語がすぐ出るように練習するアプリです。"
  },
  {
   "text": "TOEICの公開テスト、受けてる人は社会人より学生のほうが多いんだって。2025年度は学生43万人、社会人31万人。",
   "source": "https://www.iibc-global.org/hubfs/library/default/toeic/official_data/pdf/program-data-analysis-2026.pdf",
   "app": "ひたすら英単語 - ひた単",
-  "reply": "https://apps.apple.com/jp/app/id6791685174"
+  "reply": "https://apps.apple.com/jp/app/id6791685174",
+  "bridge": "学生も社会人も、勉強の時間はすきま時間。数秒で1語ずつ進む英単語アプリを置いておきます。"
  },
  {
   "text": "TOPIKの成績、ずっと使えるわけじゃなくて有効期限は発表日から2年。資格というより「いまの実力」の証明なんよね。",
   "source": "https://www.kref.or.jp/topik/about/overview/",
   "app": "韓国語脳トレーナー",
-  "reply": "https://apps.apple.com/jp/app/id6793410091"
+  "reply": "https://apps.apple.com/jp/app/id6793410091",
+  "bridge": "2年後も「いまの実力」を保つには、毎日少しずつ。韓国語を反射で言う練習ができるアプリです。"
  },
  {
   "text": "英検に「準2級プラス」っていう級ができてる。準2級と2級のあいだ。高校生だと準2級プラス以上の受験者が前の年より7.9万人増えた。",
   "source": "https://www.eiken.or.jp/association/report/2026/pdf/outline21.pdf",
   "app": "ひたすら英単語 - ひた単",
-  "reply": "https://apps.apple.com/jp/app/id6791685174"
+  "reply": "https://apps.apple.com/jp/app/id6791685174",
+  "bridge": "級のあいだを埋めるのは、だいたい単語。ひたすら英単語を反復するアプリで少しずつ。"
  },
  {
   "text": "TOPIK IIを紙で受けると、問題は104問、試験時間は合わせて180分。午後まるごと韓国語漬け。",
   "source": "https://www.kref.or.jp/topik/about/overview/",
   "app": "韓国語脳トレーナー",
-  "reply": "https://apps.apple.com/jp/app/id6793410091"
+  "reply": "https://apps.apple.com/jp/app/id6793410091",
+  "bridge": "180分もたせるには、いちいち訳さず分かること。見てすぐ韓国語が出る練習をするアプリです。"
  },
  {
   "text": "高校を卒業するまでに、8割以上の人が英検系の試験を一度は受けてるらしい。もう通過儀礼みたいなもの。",
   "source": "https://www.eiken.or.jp/association/report/2026/pdf/outline21.pdf",
   "app": "ひたすら英単語 - ひた単",
-  "reply": "https://apps.apple.com/jp/app/id6791685174"
+  "reply": "https://apps.apple.com/jp/app/id6791685174",
+  "bridge": "試験が終わると、単語はどんどん抜けていく。もう一度ひたすら英単語を回したい人向けのアプリです。"
  },
  {
   "text": "TOPIKのパソコン版、読解でマウスを使って文を正しい順に並べ替える問題が出るんだって。紙の試験にはない形式。",
   "source": "https://www.kref.or.jp/topik/about/overview/",
   "app": "韓国語脳トレーナー",
-  "reply": "https://apps.apple.com/jp/app/id6793410091"
+  "reply": "https://apps.apple.com/jp/app/id6793410091",
+  "bridge": "並べ替えは、語順が体に入ってるかどうか。韓国語を声に出して反復するアプリを作りました。"
  }
 ]
