@@ -114,7 +114,8 @@ _TODAY_JST = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9)
 def _video_ok(p):
     # 【2026-12-09 konan「防衛の時事ネタを1日1本18時。アプリの紹介もしなくていい」】type=news は日付つきの時事動画。
     # pin の日より前にローテで前倒しに出さない(「あす配備」の動画が先に出ると中身が嘘になる)。
-    if p.get("type") == "news" and str(p.get("pin") or "")[:10] > _TODAY_JST:
+    # 2026-12-16: 過去日の時事動画も出さない(枠を2本に増やした日に、古い時事の再投稿で穴埋めされるのを防ぐ)。
+    if p.get("type") == "news" and str(p.get("pin") or "")[:10] != _TODAY_JST:
         return False
     # 【2026-12-16 konan「動画の最初に宣伝するようにしてそっから時事ネタ」「1日1本いつもの18時」】type=news_promo は
     # 冒頭にアプリの宣伝が入る時事動画。宣伝なので #PR は付く。pin の日だけ出す(アプリ名での絞り込みは受けない)。
