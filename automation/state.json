@@ -1,7 +1,7 @@
 {
  "yt_date": "2026-12-17",
- "yt_count": 1,
- "last_yt_seq": 8406,
+ "yt_count": 2,
+ "last_yt_seq": 8418,
  "yt_posted": [
   "koushu4_news.mp4",
   "news_jieitai.mp4",
@@ -727,7 +727,8 @@
   "news_20261214_sensha.mp4",
   "news_20261215_scramble.mp4",
   "news_20261216_p1.mp4",
-  "newsad_20261217_genssen.mp4"
+  "newsad_20261217_genssen.mp4",
+  "praise_20261217_kaizoku.mp4"
  ],
  "hist": {
   "threads": {
@@ -1951,10 +1952,11 @@
    "news_20261214_sensha.mp4": "2026-12-14T18:01:35.762619",
    "news_20261215_scramble.mp4": "2026-12-15T18:37:04.514118",
    "news_20261216_p1.mp4": "2026-12-16T18:09:30.794242",
-   "newsad_20261217_genssen.mp4": "2026-12-17T06:03:27.539191"
+   "newsad_20261217_genssen.mp4": "2026-12-17T06:03:27.539191",
+   "praise_20261217_kaizoku.mp4": "2026-12-17T18:43:18.381429"
   }
  },
- "last_yt_ts": "2026-12-17T06:03:27.539191",
+ "last_yt_ts": "2026-12-17T18:43:18.381429",
  "th_var": {
   "iritai_fuan_v3.mp4": 1,
   "kaiso_fune_v3.mp4": 0,
@@ -2170,6 +2172,7 @@
   "ccna_20261007_0541.mp4": 0
  },
  "yt_apps_today": [
+  "6793729335",
   "6793729335"
  ],
  "ig_var": {
@@ -3361,7 +3364,8 @@
   "news_20261214_sensha.mp4",
   "news_20261215_scramble.mp4",
   "news_20261216_p1.mp4",
-  "newsad_20261217_genssen.mp4"
+  "newsad_20261217_genssen.mp4",
+  "praise_20261217_kaizoku.mp4"
  ],
  "th_rep": {
   "iritai_soukoho_20260730_1205.mp4": 0,
