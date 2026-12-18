@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-18T05:40",
- "since": "2026-12-11",
- "total_jpy": 8497,
+ "updated": "2026-12-19T05:40",
+ "since": "2026-12-12",
+ "total_jpy": 7817,
  "app": null,
- "share": 0.3,
+ "share": 0.326,
  "slots": 0,
  "by_app": {
   "?jsdfyobi-ios-2026": 2550,
   "?JSDF-KANBU-01": 2550,
   "?koushu4-001": 1275,
   "?keiei-the-beginning-001": 822,
-  "ワンライフ：80億分の1の人生": 680,
   "?SACHKUNDE34A-001": 620,
-  "?psptesty-v1": 0,
   "?jsdf-kaiso-001": 0,
-  "?milchugo-001": 0
+  "ワンライフ：80億分の1の人生": 0,
+  "?milchugo-001": 0,
+  "?jsdf-rikusou-001": 0
  }
 }
