@@ -6931,7 +6931,8 @@
     "ニュース"
    ],
    "credits": "BGM: 追憶 - しゃろう (DOVA-SYNDROME) / 音声: VOICEVOX:雀松朱司(CV:狐狗狸ラク) / 画像: AI生成(FLUX.2 klein)",
-   "intro_ad": "誰何や警戒の英語を、イラストの場面で覚えるアプリがある。探すときは、App Storeでミリタリー英語。"
+   "intro_ad": "誰何や警戒の英語を、イラストの場面で覚えるアプリがある。探すときは、App Storeでミリタリー英語。",
+   "ad_pos": "after_hook"
   },
   {
    "app": "予備自衛官補 採用試験対策",
@@ -7074,7 +7075,8 @@
     "日本の誇り"
    ],
    "credits": "BGM: 遠くの街で - もっぴーさうんど (DOVA-SYNDROME) / 音声: VOICEVOX:雀松朱司(CV:狐狗狸ラク) / 画像: AI生成(FLUX.2 klein)",
-   "intro_ad": "探すときは、App Storeで予備自衛官補。世界地理や国際社会の問題も入った、予備自衛官補のアプリがある。"
+   "intro_ad": "探すときは、App Storeで予備自衛官補。世界地理や国際社会の問題も入った、予備自衛官補のアプリがある。",
+   "ad_pos": "after_hook"
   },
   {
    "app": "予備自衛官補 採用試験対策",
