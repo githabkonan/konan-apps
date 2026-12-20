@@ -57,10 +57,16 @@ def main():
     recent = set(x for x in git("log", f"--since={since}", "--name-only", "--pretty=format:", *excl, "--", "videos").split("\n") if x)
 
     files = [f for f in git("ls-files", "-z").split("\0") if f]
-    pick, skipped = [], 0
+    pick, skipped, skipped_img = [], 0, 0
     for f in files:
         if f.startswith("videos/") and f.lower().endswith(".mp4") and f not in need and f not in recent:
             skipped += 1
+            continue
+        # 2026-12-20: 投稿済み動画の表紙・サムネ(jpg/png 計150MB)も同じ扱いで外す。未投稿の動画104本(796MB)と
+        # 合わせて 1.00GB を超え、Pages の公開が朝から全部止まった(アプリのページ更新も反映されない)。
+        # 表紙は投稿の時に各媒体へ渡した後は公開 URL が要らない(html からの参照なし)。
+        if f.startswith("videos/") and f.lower().endswith((".jpg", ".jpeg", ".png")) and f not in need and f not in recent:
+            skipped_img += 1
             continue
         if f.startswith((".github/", "_site/")):
             continue
@@ -70,7 +76,7 @@ def main():
     total = sum(os.path.getsize(os.path.join(ROOT, f)) for f in pick)
     mp4 = sum(1 for f in pick if f.startswith("videos/") and f.lower().endswith(".mp4"))
     missing = sorted(x for x in need if x not in set(pick) and x.lower().endswith(".mp4"))
-    print(f"載せる {len(pick)} 件 / {total/1e9:.2f}GB(動画 {mp4} 本)/ 外した投稿済み動画 {skipped} 本")
+    print(f"載せる {len(pick)} 件 / {total/1e9:.2f}GB(動画 {mp4} 本)/ 外した投稿済み動画 {skipped} 本・画像 {skipped_img} 枚")
     if missing:
         print(f"⚠️ キューにあるのにリポジトリに無い動画 {len(missing)} 本: {missing[:5]}")
     if total > LIMIT_BYTES:
