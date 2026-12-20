@@ -134,6 +134,7 @@ def lint(path, bad_keys=None):
     posts = d["posts"] if isinstance(d, dict) else d
     is_queue = os.path.basename(path) == "post_queue.json"
     seen_video = {}
+    seen_intro = {}
     def _key(post, idx):
         return post.get("video") or f"{os.path.basename(path)}#{idx}"
 
@@ -255,6 +256,17 @@ def lint(path, bad_keys=None):
                 if not any(x in (fv or "") for x in OKV):
                     errs.append(f"{tag}: {fk} に読み上げ話者のクレジット(VOICEVOX:<キャラ名> / AivisSpeech: まお)が無い — 隔離(F-563)")
                     break
+        # 【2026-12-20 konan「アプリの紹介のシーン毎回同じ文言にしてない?量産スパムとして凍結される」】
+        # 冒頭宣伝つきの動画(news_promo)は、冒頭の文言(intro_ad)が1本ごとに違うこと。同じ文言の2本目と、文言の記録が無い物は隔離する。
+        # 文言・絵・寄り方の割り当ては claude-tools/marketing/video-pipeline/native/intro_var.py。
+        if is_queue and p.get("type") == "news_promo" and str(p.get("pin", ""))[:10] >= "2026-12-21":
+            ia = p.get("intro_ad")
+            if not ia:
+                errs.append(f"{tag}: intro_ad が無い — 冒頭の宣伝が旧型(全動画同じ文言)のまま。作り直す")
+            elif ia in seen_intro:
+                errs.append(f"{tag}: 冒頭の宣伝の文言が {seen_intro[ia]} と同じ — 同じ文言を二度使わない")
+            else:
+                seen_intro[ia] = p.get("video")
         v = p.get("video")
         if v:
             prev = seen_video.get(v)

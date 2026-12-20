@@ -2338,5 +2338,227 @@
  "praise_20261221_kyujo.mp4:9040116": {
   "ok": true,
   "hits": []
+ },
+ "praise_20270114_tohoku2011.mp4:8216675": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20270115_diamond_princess.mp4:6899066": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20270116_vaccine_center.mp4:8001175": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20270117_atami.mp4:8704267": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20270118_kyushu2017.mp4:8711265": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20270119_fukui_snow.mp4:9258194": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20270120_fuhatsudan.mp4:8258711": {
+  "ok": true,
+  "hits": []
+ },
+ "newsad_20261222_uchu.mp4:10239054": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20261222_fuhatsudan.mp4:9227059": {
+  "ok": true,
+  "hits": []
+ },
+ "newsad_20261223_koukou.mp4:8928372": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20261223_ofuro.mp4:10272863": {
+  "ok": false,
+  "hits": [
+   "¥表記[湯をわかし続けた ※画像はイメージです 能登への災害派遣は ¥244日間 ※画像はイメージです 能登への災害派遣は 1244]"
+  ]
+ },
+ "newsad_20261224_boueihi.mp4:11853437": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20261224_tousekimizu.mp4:10379954": {
+  "ok": true,
+  "hits": []
+ },
+ "newsad_20261225_kyuyo10.mp4:9798885": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20261225_scramble.mp4:7727632": {
+  "ok": true,
+  "hits": []
+ },
+ "newsad_20261226_eisei.mp4:9743139": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20261226_sudan.mp4:9912507": {
+  "ok": true,
+  "hits": []
+ },
+ "newsad_20261227_nenmatsu.mp4:8746383": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20261227_yamakaji.mp4:8026613": {
+  "ok": true,
+  "hits": []
+ },
+ "newsad_20261228_kunren.mp4:10247799": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20261228_haiti.mp4:11472670": {
+  "ok": true,
+  "hits": []
+ },
+ "newsad_20261229_shokuhi.mp4:8253312": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20261229_cooler.mp4:11018399": {
+  "ok": true,
+  "hits": []
+ },
+ "newsad_20261230_furikaeri.mp4:10290511": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20261230_saihayear.mp4:13604861": {
+  "ok": true,
+  "hits": []
+ },
+ "newsad_20261231_sanbunsho.mp4:9704520": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20261231_noto.mp4:13119734": {
+  "ok": true,
+  "hits": []
+ },
+ "newsad_20270101_gensen.mp4:7814954": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20270101_shirase.mp4:10236049": {
+  "ok": true,
+  "hits": []
+ },
+ "newsad_20270102_kakkuudan.mp4:9810343": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20270102_gouu.mp4:10499682": {
+  "ok": true,
+  "hits": []
+ },
+ "newsad_20270103_teiin.mp4:7885355": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20270103_tonga.mp4:10627280": {
+  "ok": true,
+  "hits": []
+ },
+ "newsad_20270104_houmentai.mp4:11382995": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20270104_iburi.mp4:12002427": {
+  "ok": true,
+  "hits": []
+ },
+ "newsad_20270105_mujinki.mp4:10209972": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20270105_sudanyuso.mp4:9132908": {
+  "ok": true,
+  "hits": []
+ },
+ "newsad_20270106_mogami.mp4:10561563": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20270106_turkey.mp4:10874680": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20270107_philippines.mp4:10312837": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20270108_nepal.mp4:8198929": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20270109_bousou.mp4:11805972": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20270110_higashinihon_typhoon.mp4:11873874": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20270111_r2gouu.mp4:9797860": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20270112_hiroshima.mp4:9059893": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20270113_kumamoto2016.mp4:10769382": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20270114_tohoku2011.mp4:10108879": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20270115_diamond_princess.mp4:8668109": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20270116_vaccine_center.mp4:8003124": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20270117_atami.mp4:12277876": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20270118_kyushu2017.mp4:9655919": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20270119_fukui_snow.mp4:9260304": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20270120_fuhatsudan.mp4:8270715": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20270108_nepal.mp4:8486574": {
+  "ok": true,
+  "hits": []
+ },
+ "praise_20261223_ofuro.mp4:10006864": {
+  "ok": true,
+  "hits": []
  }
 }
