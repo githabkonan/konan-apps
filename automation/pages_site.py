@@ -19,6 +19,10 @@ import json, os, shutil, subprocess, sys, time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KEEP_DAYS = 10
+# 2026-12-21: pin(投稿日時の指定)が PIN_AHEAD_DAYS 日より先の動画は、まだ公開 URL が要らないので載せない。
+# 6時・18時の動画を2〜3週間ぶん作り置きすると未投稿分だけで 0.91GB になり、上限に迫った(12/20 朝に一度 1GB 超えで全停止)。
+# このワークフローは毎時作り直すので、投稿日の PIN_AHEAD_DAYS 日前には自動で載る。
+PIN_AHEAD_DAYS = 2
 LIMIT_BYTES = 950 * 1000 * 1000  # Pages の上限 1GB の手前で止める
 
 
@@ -38,10 +42,20 @@ def main():
     ig = set(st.get("ig_posted", [])) | set(st.get("hist", {}).get("instagram", {}).keys())
     posts = json.load(open(os.path.join(ROOT, "automation/post_queue.json"), encoding="utf-8"))["posts"]
 
+    horizon = time.strftime("%Y-%m-%d", time.gmtime(time.time() + 9 * 3600 + PIN_AHEAD_DAYS * 86400))
+    later = set()   # 投稿日がまだ先の動画(と表紙・サムネ)
+    for p in posts:
+        pin = str(p.get("pin") or "").split(" ")[0]
+        if p.get("video") and len(pin) == 10 and pin > horizon:
+            later.add("videos/" + p["video"])
+            for k in ("cover", "yt_thumb"):
+                if p.get(k):
+                    later.add("videos/" + p[k])
+
     need = set()
     for p in posts:
         v = p.get("video")
-        if v and (v not in yt or v not in ig):
+        if v and ("videos/" + v) not in later and (v not in yt or v not in ig):
             need.add("videos/" + v)
             for k in ("cover", "yt_thumb"):
                 if p.get(k):
@@ -57,8 +71,11 @@ def main():
     recent = set(x for x in git("log", f"--since={since}", "--name-only", "--pretty=format:", *excl, "--", "videos").split("\n") if x)
 
     files = [f for f in git("ls-files", "-z").split("\0") if f]
-    pick, skipped, skipped_img = [], 0, 0
+    pick, skipped, skipped_img, skipped_later = [], 0, 0, 0
     for f in files:
+        if f in later:
+            skipped_later += 1
+            continue
         if f.startswith("videos/") and f.lower().endswith(".mp4") and f not in need and f not in recent:
             skipped += 1
             continue
@@ -76,7 +93,7 @@ def main():
     total = sum(os.path.getsize(os.path.join(ROOT, f)) for f in pick)
     mp4 = sum(1 for f in pick if f.startswith("videos/") and f.lower().endswith(".mp4"))
     missing = sorted(x for x in need if x not in set(pick) and x.lower().endswith(".mp4"))
-    print(f"載せる {len(pick)} 件 / {total/1e9:.2f}GB(動画 {mp4} 本)/ 外した投稿済み動画 {skipped} 本・画像 {skipped_img} 枚")
+    print(f"載せる {len(pick)} 件 / {total/1e9:.2f}GB(動画 {mp4} 本)/ 外した投稿済み動画 {skipped} 本・画像 {skipped_img} 枚 / 投稿日が {horizon} より先で外した {skipped_later} 件")
     if missing:
         print(f"⚠️ キューにあるのにリポジトリに無い動画 {len(missing)} 本: {missing[:5]}")
     if total > LIMIT_BYTES:
