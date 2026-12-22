@@ -138,5 +138,40 @@
   "app": "レベル10 丸暗記トレーナー",
   "source": "https://www.eiken.or.jp/eiken/exam/grade_3/",
   "bridge": "話す試験の前は、声に出して覚えるのが早い。英語の文章をレベル1から10まで段階的に隠して練習できるアプリがあります。"
+ },
+ {
+  "text": "TOEICって約2時間で200問。ならすと1問36秒くらい。しかも問題は全部英語。迷ってる時間、ほとんどない。",
+  "source": "https://www.iibc-global.org/toeic/test/lr/about/format.html",
+  "app": "ひたすら英単語 - ひた単",
+  "reply": "https://apps.apple.com/jp/app/id6791685174",
+  "bridge": "36秒で読むには、単語で止まらないのがいちばん効く。英単語をひたすら反復できるアプリがあります。"
+ },
+ {
+  "text": "アメリカ大統領の就任の宣誓、英語でたった35語なんだって。しかも文面が憲法にそのまま載ってる。もっと長いと思ってた。",
+  "source": "https://www.archives.gov/founding-docs/constitution-transcript",
+  "app": "レベル10 丸暗記トレーナー",
+  "reply": "https://apps.apple.com/jp/app/id6845566082",
+  "bridge": "35語でも、丸ごと言うのは意外とむずかしい。英文を10段階で少しずつ隠して覚えるアプリがあります。"
+ },
+ {
+  "text": "TOPIKを日本で受ける人、約25年で年間26倍くらいに増えたらしい。ドラマとK-POPの力、数字で見るとえぐい。",
+  "source": "https://www.kref.or.jp/topik/about/",
+  "app": "韓国語脳トレーナー",
+  "reply": "https://apps.apple.com/jp/app/id6793410091",
+  "bridge": "好きなドラマがきっかけでも、始めた人の勝ち。韓国語がとっさに出るように練習するアプリがあります。"
+ },
+ {
+  "text": "TOEICのPart2、質問も答えの選択肢も紙に印刷されてないんよね。25問ぜんぶ耳だけ。聞き逃したらそこで終わり。",
+  "source": "https://www.iibc-global.org/toeic/test/lr/about/format.html",
+  "app": "ひたすら英単語 - ひた単",
+  "reply": "https://apps.apple.com/jp/app/id6791685174",
+  "bridge": "聞き取れない原因が、ただ知らない単語だったりもする。英単語を反復して覚えるアプリがあります。"
+ },
+ {
+  "text": "リンカーンのゲティスバーグ演説、数えてみたら英語で270語くらいしかなかった。歴史に残るスピーチって、案外短い。",
+  "source": "https://www.abrahamlincolnonline.org/lincoln/speeches/gettysburg.htm",
+  "app": "レベル10 丸暗記トレーナー",
+  "reply": "https://apps.apple.com/jp/app/id6845566082",
+  "bridge": "この長さなら、丸暗記に挑戦したくなる。スピーチや条文を少しずつ隠して覚えるアプリがあります。"
  }
 ]
