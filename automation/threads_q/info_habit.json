@@ -117,5 +117,40 @@
   "app": "TASK LEVELING",
   "reply": "https://apps.apple.com/jp/app/id6791684373",
   "bridge": "名前のつかない家事も、書き出せばちゃんと仕事。終わったら経験値になるタスク管理アプリです。"
+ },
+ {
+  "text": "人との付き合いに使う時間、1日平均10分なんだって。5年前は17分。2021年の調査だから、コロナの影響もありそう。",
+  "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "会いたい人に連絡する、もタスクにしていい。自分で決めたことをこなすと経験値が入るアプリがあります。"
+ },
+ {
+  "text": "1年のうちに映画館で映画を観た人、39.6%から29.8%に減ってた。家で観る人は52.7%でほぼ変わらず。2021年の調査。",
+  "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "観たい映画があるなら、先にやることを片づける。タスクをこなすとレベルが上がるアプリがあります。"
+ },
+ {
+  "text": "庭いじりやガーデニングをしてる人、26%いるらしい。4人に1人。カラオケや映画館が減ったなかで、ここは5年前とほぼ同じ。",
+  "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "水やりみたいな毎日のことも、こなせば積み上がる。自分で決めたタスクで経験値が入るアプリがあります。"
+ },
+ {
+  "text": "1年のうちに楽器を演奏した人、10.2%。10人に1人。もっと少ないと思ってた。",
+  "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "練習は1日10分でも、続けば形になる。続けた分がレベルで見えるタスク管理アプリがあります。"
+ },
+ {
+  "text": "通勤や通学の時間、1日平均31分。休みの日や通ってない人も入れた平均だから、実際はもっと長いはず。5年前より3分減ってる。",
+  "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "移動中に、今日やることを決めておく。決めたタスクをこなすと経験値が入るアプリがあります。"
  }
 ]

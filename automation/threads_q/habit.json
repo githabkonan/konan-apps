@@ -117,5 +117,40 @@
   "app": "TASK LEVELING",
   "reply": "https://apps.apple.com/jp/app/id6791684373",
   "bridge": "階段を使う、も立派なクエスト。日常の小さな行動でレベルが上がるアプリがあります。"
+ },
+ {
+  "text": "食事に使ってる時間、1日1時間39分。5年前は1時間40分。ほぼ動いてない。忙しくてもここは削らないんだな。",
+  "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "削れない時間があるなら、残りをどう使うか。やることをゲームみたいにこなすタスク管理アプリがあります。"
+ },
+ {
+  "text": "スポーツに使う時間、1日平均13分らしい。男性16分、女性10分。やってない人も入れた平均だけど、短い。",
+  "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "13分でも、毎日ならちゃんと積み上がる。こなすたびにステータスが育つアプリがあります。"
+ },
+ {
+  "text": "趣味や娯楽の時間、1日平均48分。男性はちょうど1時間、女性は37分。この23分の差、家事の時間の差を思うと納得。",
+  "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "自分の時間は、やることを片づけた先にある。タスクをこなすたびにレベルが上がるアプリがあります。"
+ },
+ {
+  "text": "趣味で料理やお菓子作りをしてる人、19%。5年前より1.2ポイント増えてる。外に出る趣味が減った時期に、ここは伸びてた。",
+  "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "作ってみたいものを、ひとつタスクにしてみる。終わると達成の演出が出るアプリがあります。"
+ },
+ {
+  "text": "買い物に使う時間、1日平均26分。男性18分、女性33分。5年前とまったく同じ26分らしい。",
+  "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "買い出しも、書き出せば立派なタスク。家事でも勉強でも自分で登録できるアプリがあります。"
  }
 ]

@@ -117,5 +117,40 @@
   "app": "工事担任者 DD第1種 試験対策",
   "reply": "https://apps.apple.com/jp/app/id6824047217",
   "bridge": "40年続く資格には、続く理由がある。工事担任者の対策問題を、スマホで1問ずつ解けるアプリです。"
+ },
+ {
+  "text": "工事担任者の2級、CBTなら年末年始以外いつでも受けられるんよね。会場は全国に約300。定期試験を待たなくていい。",
+  "source": "https://www.dekyo.or.jp/shiken/charge/cbt",
+  "app": "工事担任者 DD第1種 試験対策",
+  "reply": "https://apps.apple.com/jp/app/id6824047217",
+  "bridge": "2級の次は、年2回の1級。第一級デジタル通信の対策問題を解けるアプリがあります。"
+ },
+ {
+  "text": "一陸技の申し込み、受付月の1日から20日までなんよね。土日でも関係なく20日で締め切り。1月の試験の受付は11月だった。",
+  "source": "https://www.nichimu.or.jp/vc-files/kshiken/pdf/R81001_riku.pdf",
+  "app": "一陸技 試験対策",
+  "reply": "https://apps.apple.com/jp/app/id6798504295",
+  "bridge": "次の受付までに、1科目ずつ。4択で解いてその場で解説が出る一陸技のアプリがあります。"
+ },
+ {
+  "text": "CCNAの新しい範囲、Windows・Mac・Linuxそれぞれで接続トラブルを切り分ける項目がある。ルーターだけ見てればいい試験じゃないんだな。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
+  "app": "CCNA試験対策 200-301",
+  "reply": "https://apps.apple.com/jp/app/id6808085723",
+  "bridge": "まず「何の話か」を日本語で読むところから。CCNAの範囲を順に読める教材アプリがあります。"
+ },
+ {
+  "text": "工事担任者の過去問、公式サイトに問題と正答がそのまま載ってるんよね。受験勉強に使うなら許可も使用料もいらないって書いてある。",
+  "source": "https://www.dekyo.or.jp/shiken/charge/exam",
+  "app": "工事担任者 DD第1種 試験対策",
+  "reply": "https://apps.apple.com/jp/app/id6824047217",
+  "bridge": "過去問のあとに、もう少し数を解きたい時に。科目ごとに10問ずつ演習できる工事担任者のアプリがあります。"
+ },
+ {
+  "text": "一陸技の申請、顔写真の登録がいるんよね。帽子なし・背景なしで、撮って4カ月以内のもの。受験票は試験の約1カ月前にメールで届く。",
+  "source": "https://www.nichimu.or.jp/vc-files/kshiken/pdf/R81001_riku.pdf",
+  "app": "一陸技 試験対策",
+  "reply": "https://apps.apple.com/jp/app/id6798504295",
+  "bridge": "受験票が届く頃に慌てないように。間違えた問題だけ解き直せる一陸技のアプリがあります。"
  }
 ]
