@@ -130,5 +130,40 @@
   "app": "工事担任者 DD第1種 試験対策",
   "reply": "https://apps.apple.com/jp/app/id6824047217",
   "bridge": "5人に1人の側に入るには、毎日の少しずつ。工事担任者の対策問題を解けるアプリがあります。"
+ },
+ {
+  "text": "CCNAの新しい範囲、「トラブルシュート」で始まる大きな項目が6つある。IPv4、IPv6、DHCP、つながらない端末。覚えるより直せるかを見られてる感じ。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
+  "app": "CCNA試験対策 200-301",
+  "reply": "https://apps.apple.com/jp/app/id6808085723",
+  "bridge": "直すには、まず仕組みがわかっていないと始まらない。CCNAを読み物と問題で進められるアプリがあります。"
+ },
+ {
+  "text": "一陸技の受験票、メールで届くのに当日はA4に印刷して持っていくんよね。家にプリンターがない人は早めに準備。",
+  "source": "https://www.nichimu.or.jp/vc-files/kshiken/pdf/R81001_riku.pdf",
+  "app": "一陸技 試験対策",
+  "reply": "https://apps.apple.com/jp/app/id6798504295",
+  "bridge": "印刷は前の週でも、勉強は今日からできる。一陸技の4科目を4択で練習できるアプリがあります。"
+ },
+ {
+  "text": "工事担任者の11月の試験、申し込んだ4,702人のうち実際に受けたのは3,751人。951人は受けてない。だいたい5人に1人。申し込んだだけで終わる人、意外と多い。",
+  "source": "https://www.dekyo.or.jp/shiken/assets/files/articles/370/files3706b10eae639737.pdf",
+  "app": "工事担任者 DD第1種 試験対策",
+  "reply": "https://apps.apple.com/jp/app/id6824047217",
+  "bridge": "まずは当日、席に座れるところまで続けたい。工事担任者の対策問題をスマホで解けるアプリがあります。"
+ },
+ {
+  "text": "CCNAなのに、仮想マシンとコンテナの役割を説明する項目があるんよね。ケーブルの不具合を見る項目と同じ分野に並んでる。ネットワークの人の守備範囲、広い。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
+  "app": "CCNA試験対策 200-301",
+  "reply": "https://apps.apple.com/jp/app/id6808085723",
+  "bridge": "範囲が広いときは、章ごとに区切ると進めやすい。CCNAの日本語教材と問題が入ったアプリがあります。"
+ },
+ {
+  "text": "工事担任者の1級、11月はアナログが合格率32.8%でデジタルが12.9%。同じ1級なのに2倍以上の差がついた。受けた人数はデジタルのほうが4倍以上多い。",
+  "source": "https://www.dekyo.or.jp/shiken/assets/files/articles/370/files3706b10eae639737.pdf",
+  "app": "工事担任者 DD第1種 試験対策",
+  "reply": "https://apps.apple.com/jp/app/id6824047217",
+  "bridge": "デジタルの1級を狙うなら、問題に慣れる時間がほしい。DD第1種の対策問題を解けるアプリがあります。"
  }
 ]
