@@ -47,5 +47,26 @@
   "app": "自家用操縦士 学科試験対策",
   "source": "https://laws.e-gov.go.jp/law/327M50000800056",
   "bridge": "空を飛ぶにも、まず学科試験がある。自家用操縦士の学科を練習できるアプリがこちら。"
+ },
+ {
+  "text": "第二種電気工事士の技能試験、出る問題の候補は13問、先に公表されてるんよね。その中から出題されて、試験時間は40分。知ってても手が間に合うかは別の話。",
+  "reply": "https://apps.apple.com/jp/app/id6846133897",
+  "app": "電工ライフ 電気工事士の道筋と学科・技能",
+  "source": "https://www.shiken.or.jp/construction/upload/K_R08K.pdf",
+  "bridge": "40分は、手順が頭に入っているかどうかで変わる。電気工事士の複線図と施工の手順を練習できるアプリがあります。"
+ },
+ {
+  "text": "第二種電気工事士の技能試験、令和8年度の上期は5万8,393人が受けて4万2,875人が合格。7割ちょい。逆に言うと4人に1人は落ちてる。",
+  "reply": "https://apps.apple.com/jp/app/id6846133897",
+  "app": "電工ライフ 電気工事士の道筋と学科・技能",
+  "source": "https://www.shiken.or.jp/construction/second/result/",
+  "bridge": "技能の練習は、まず複線図から。単線図を見て自分で線をつなぐ練習ができる電気工事士のアプリがあります。"
+ },
+ {
+  "text": "電気工事士の学科試験、令和9年度からパソコンで受けるCBT方式に移るんだって。マークシートに慣れてた人は最初ちょっと戸惑いそう。",
+  "reply": "https://apps.apple.com/jp/app/id6846133897",
+  "app": "電工ライフ 電気工事士の道筋と学科・技能",
+  "source": "https://www.shiken.or.jp/construction/upload/R09denkounittei.pdf",
+  "bridge": "受け方が変わっても、科目は同じ7つ。第二種電気工事士の学科の問題を解けるアプリがあります。"
  }
 ]
