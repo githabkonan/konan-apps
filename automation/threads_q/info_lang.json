@@ -138,5 +138,40 @@
   "app": "レベル10 丸暗記トレーナー",
   "source": "https://www.eiken.or.jp/eiken/exam/grade_2/",
   "bridge": "英作文は、型になる文を丸ごと持っていると書きやすい。貼り付けた文章を10段階で隠して覚えられるアプリがあります。"
+ },
+ {
+  "text": "TOEICのリーディング、75分で100問なんよね。ならすと1問45秒。しかも半分以上が長文のPart7。時計との勝負すぎる。",
+  "source": "https://www.iibc-global.org/toeic/test/lr/about/format.html",
+  "app": "ひたすら英単語 - ひた単",
+  "reply": "https://apps.apple.com/jp/app/id6791685174",
+  "bridge": "長文で時間を残すなら、単語で立ち止まらないのが近道。すきま時間に英単語をひたすら回せるアプリがあります。"
+ },
+ {
+  "text": "TOPIKの一番上の6級、紙の試験だと300点満点で230点から。8割弱でてっぺんに届く。満点じゃなくていいって、ちょっと希望ある。",
+  "source": "https://www.kref.or.jp/topik/about/overview/",
+  "app": "韓国語脳トレーナー",
+  "reply": "https://apps.apple.com/jp/app/id6793410091",
+  "bridge": "てっぺんへの最初の一歩は、短い一言がすぐ出ること。韓国語をとっさに口から出す練習ができるアプリがあります。"
+ },
+ {
+  "text": "英検1級を持ってると、通訳案内士の試験で英語の筆記が免除になるらしい。検定が国家試験につながってるの、知らなかった。",
+  "source": "https://www.eiken.or.jp/eiken/exam/grade_1/",
+  "app": "ひたすら英単語 - ひた単",
+  "reply": "https://apps.apple.com/jp/app/id6791685174",
+  "bridge": "1級まで行く人も、毎日の単語の積み重ねから。英単語をくり返し覚えられるアプリがあります。"
+ },
+ {
+  "text": "アメリカ憲法の書き出しの「We the People」、ピリオドが来るまで52語ある。まるごと1文。読み上げる人、どこで息継ぎするんだろう。",
+  "source": "https://www.archives.gov/founding-docs/constitution-transcript",
+  "app": "レベル10 丸暗記トレーナー",
+  "reply": "https://apps.apple.com/jp/app/id6845566082",
+  "bridge": "52語の1文でも、少しずつ隠していけば頭に残る。好きな英文を貼り付けて10段階で覚えるアプリがあります。"
+ },
+ {
+  "text": "TOPIKの5級、聞き取りの基準に、祝辞や弔辞を聞いて大まかにわかることも入ってる。結婚式とお葬式の韓国語まで。上級って生活まるごとなんだな。",
+  "source": "https://www.kref.or.jp/topik/about/overview/",
+  "app": "韓国語脳トレーナー",
+  "reply": "https://apps.apple.com/jp/app/id6793410091",
+  "bridge": "式のあいさつはまだ先でも、日常の一言なら今日から。韓国語が反射で出るように鍛えるアプリがあります。"
  }
 ]
