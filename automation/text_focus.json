@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-22T05:40",
- "since": "2026-12-15",
- "total_jpy": 3230,
+ "updated": "2026-12-23T05:40",
+ "since": "2026-12-16",
+ "total_jpy": 3640,
  "app": null,
- "share": 0.789,
+ "share": 0.701,
  "slots": 0,
  "by_app": {
-  "?JSDF-KANBU-01": 2550,
+  "?jsdf-rikuso-shiken-001": 2550,
   "ワンライフ：80億分の1の人生": 680,
+  "?sololevel-001": 410,
   "?jsdf-rikusou-001": 0,
-  "?jsdf-rikuso-shiken-001": 0,
   "?qc3exam-001": 0,
   "?keiei-the-beginning-001": 0
  }
