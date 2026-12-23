@@ -204,5 +204,40 @@
    "version": "1.3.0",
    "bridge": "SFTPとSCPの節も入れました。2027年2月3日からの新範囲 v2.0 に対応したCCNAの教材アプリです。"
   }
+ },
+ {
+  "text": "工事担任者って、試験に受かっただけだと資格者証は届かないんよね。原則3カ月以内に自分で申請する決まり。受かって満足しちゃうと危ない。",
+  "source": "https://laws.e-gov.go.jp/law/360M50001000028",
+  "app": "工事担任者 DD第1種 試験対策",
+  "reply": "https://apps.apple.com/jp/app/id6824047217",
+  "bridge": "申請の心配は、受かってからでいい。工事担任者の対策問題をスマホで解けるアプリがあります。"
+ },
+ {
+  "text": "CCNAの新しい範囲、パケットキャプチャの結果を見て原因を探す項目があるんよね。pingが通るかどうかの、もう一歩先。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
+  "app": "CCNA試験対策 200-301",
+  "reply": "https://apps.apple.com/jp/app/id6808085723",
+  "bridge": "用語でつまずいたら、そこだけ探して読む。本文をまるごと検索できるCCNAの教材アプリがあります。"
+ },
+ {
+  "text": "一陸技の試験地、転勤とかやむを得ない事情なら変更を相談できるらしい。連絡は試験日の10日前まで。1月に受ける人はもうすぐ。",
+  "source": "https://www.nichimu.or.jp/vc-files/kshiken/pdf/R81001_riku.pdf",
+  "app": "一陸技 試験対策",
+  "reply": "https://apps.apple.com/jp/app/id6798504295",
+  "bridge": "場所が決まったら、残りは中身。一陸技の4科目を4択で練習できるアプリがあります。"
+ },
+ {
+  "text": "新しいCCNA、ネットワークの構成図が実物と合ってるかをCDPとLLDPで確かめる項目がある。図が古いまま、ありそうな話。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
+  "app": "CCNA試験対策 200-301",
+  "reply": "https://apps.apple.com/jp/app/id6808085723",
+  "bridge": "範囲が広いときは、章ごとに区切ると進めやすい。CCNAの日本語教材と問題が入ったアプリがあります。"
+ },
+ {
+  "text": "工事担任者には、試験のほかに養成課程って道もある。総合通信だと授業が465時間以上。1日3時間でも155日。なかなかの長さ。",
+  "source": "https://laws.e-gov.go.jp/law/360M50001000028",
+  "app": "工事担任者 DD第1種 試験対策",
+  "reply": "https://apps.apple.com/jp/app/id6824047217",
+  "bridge": "独学なら、すきま時間の使い方しだい。科目と分野を選んで10問ずつ解ける工事担任者のアプリがあります。"
  }
 ]
