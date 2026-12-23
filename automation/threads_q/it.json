@@ -115,7 +115,12 @@
   "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
-  "bridge": "名前だけ覚えても、役割がわからないと手が止まる。CCNAを読み物から学べるアプリです。"
+  "bridge": "名前だけ覚えても、役割がわからないと手が止まる。CCNAを読み物から学べるアプリです。",
+  "bridge_after": {
+   "app_id": "6808085723",
+   "version": "1.3.0",
+   "bridge": "2027年2月3日からの新範囲(v2.0)に対応済み。DNSレコードの切り分けも、読み物と確認問題で学べるCCNAの教材アプリです。"
+  }
  },
  {
   "text": "一陸技の試験、開始時刻に遅れたら原則受けられないんよね。しかも15分前までに入場。会場に駐車場もない。当日は早めに出るのが正解。",
@@ -136,7 +141,12 @@
   "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
-  "bridge": "直すには、まず仕組みがわかっていないと始まらない。CCNAを読み物と問題で進められるアプリがあります。"
+  "bridge": "直すには、まず仕組みがわかっていないと始まらない。CCNAを読み物と問題で進められるアプリがあります。",
+  "bridge_after": {
+   "app_id": "6808085723",
+   "version": "1.3.0",
+   "bridge": "新範囲 v2.0 の「切り分ける」項目に合わせて章を書き足しました。2027年2月3日からの範囲に対応したCCNAの教材アプリです。"
+  }
  },
  {
   "text": "一陸技の受験票、メールで届くのに当日はA4に印刷して持っていくんよね。家にプリンターがない人は早めに準備。",
@@ -144,6 +154,18 @@
   "app": "一陸技 試験対策",
   "reply": "https://apps.apple.com/jp/app/id6798504295",
   "bridge": "印刷は前の週でも、勉強は今日からできる。一陸技の4科目を4択で練習できるアプリがあります。"
+ },
+ {
+  "text": "CCNAの出題範囲、2027年2月3日から新しい版(v2.0)に切り替わるんよね。今の版で受けられるのは2月2日まで。試験番号は200-301のまま。",
+  "source": "https://learningnetwork.cisco.com/s/ccna-exam-topics",
+  "app": "CCNA試験対策 200-301",
+  "reply": "https://apps.apple.com/jp/app/id6808085723",
+  "bridge": "まず「何の話か」を日本語で読むところから。CCNAの範囲を順に読める教材アプリがあります。",
+  "bridge_after": {
+   "app_id": "6808085723",
+   "version": "1.3.0",
+   "bridge": "この切り替えに対応済みです。今の範囲(v1.1)と新範囲(v2.0)の両方を1本で読めるCCNAの教材アプリ。"
+  }
  },
  {
   "text": "工事担任者の11月の試験、申し込んだ4,702人のうち実際に受けたのは3,751人。951人は受けてない。だいたい5人に1人。申し込んだだけで終わる人、意外と多い。",
@@ -157,7 +179,12 @@
   "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
-  "bridge": "範囲が広いときは、章ごとに区切ると進めやすい。CCNAの日本語教材と問題が入ったアプリがあります。"
+  "bridge": "範囲が広いときは、章ごとに区切ると進めやすい。CCNAの日本語教材と問題が入ったアプリがあります。",
+  "bridge_after": {
+   "app_id": "6808085723",
+   "version": "1.3.0",
+   "bridge": "新範囲 v2.0 の全項目と章の対応表つき。2027年2月からのCCNAに対応した教材アプリです。"
+  }
  },
  {
   "text": "工事担任者の1級、11月はアナログが合格率32.8%でデジタルが12.9%。同じ1級なのに2倍以上の差がついた。受けた人数はデジタルのほうが4倍以上多い。",
@@ -165,5 +192,17 @@
   "app": "工事担任者 DD第1種 試験対策",
   "reply": "https://apps.apple.com/jp/app/id6824047217",
   "bridge": "デジタルの1級を狙うなら、問題に慣れる時間がほしい。DD第1種の対策問題を解けるアプリがあります。"
+ },
+ {
+  "text": "新しいCCNA、ファイル転送はSFTPとSCPが名指しになってる。今の版にあったTFTPとFTPの名前は範囲表から消えた。暗号化が前提の時代らしい変更。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
+  "app": "CCNA試験対策 200-301",
+  "reply": "https://apps.apple.com/jp/app/id6808085723",
+  "bridge": "用語でつまずいたら、そこだけ探して読む。本文をまるごと検索できるCCNAの教材アプリがあります。",
+  "bridge_after": {
+   "app_id": "6808085723",
+   "version": "1.3.0",
+   "bridge": "SFTPとSCPの節も入れました。2027年2月3日からの新範囲 v2.0 に対応したCCNAの教材アプリです。"
+  }
  }
 ]

@@ -5,6 +5,7 @@
   3段階(konan 2026-12-16 12:26「URLと繋がってない時がある。3段階返信構成にして繋げて」):
     ①本文 → ②本文への返信=話題とアプリをつなぐ一文(queue の "bridge") → ③②への返信=アプリの URL だけ(queue の "reply")。
     bridge が無い原稿は従来どおり ①→URL の2段階で出す。
+    原稿に bridge_after = {app_id, version, bridge} があれば、その版が App Store で配信中になってからは、つなぎをそちらに替える(pick_bridge)。
   時刻・本数・割当は konan の了承なしに変えない(「運用方法は勝手に変えるな」12/9)。
   - 本文に URL を置かない。URL は自己返信(queue の "reply")に置く(本文URL入りは再生の中央値2回・なしは197回)。
   - 枠の時刻から5時間以内なら出す(朝6〜10時台 / 夜18〜22時台)=GitHub の遅延で枠を逃さない。窓を過ぎた枠は捨てる(取り戻しの連投をしない)。
@@ -12,7 +13,7 @@
   - 失敗・原稿切れは最後に exit 1(run を赤にして気づけるようにする)。他のアカウントは続行する。
 環境変数: <SECRET>_THREADS_USER_ID / <SECRET>_THREADS_ACCESS_TOKEN、DRY=1 で投稿せず /me と次の原稿だけ確認。
 """
-import datetime, json, os, sys, time, urllib.error, urllib.parse, urllib.request
+import datetime, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 B = "https://graph.threads.net/v1.0"
@@ -81,6 +82,31 @@ def reply_chain(uid, tok, pend, on_step):
 
 def save(state):
     json.dump(state, open(STATE_F, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
+def live_version(app_id):
+    """App Store(日本)で今配信中の版。鍵の要らない iTunes Lookup で引く。取れなければ None。"""
+    try:
+        d = json.load(urllib.request.urlopen(f"https://itunes.apple.com/lookup?id={app_id}&country=jp", timeout=20))
+        return d["results"][0]["version"]
+    except Exception:
+        return None
+
+
+def _ver(v):
+    return tuple(int(x) for x in re.findall(r"\d+", v or "")[:4])
+
+
+def pick_bridge(item, lookup=live_version):
+    """つなぎの一文を選ぶ。原稿に bridge_after = {app_id, version, bridge} があり、その版が App Store で
+    配信中になっていれば、そちらを使う。新しい版に入れた内容(例: CCNA の新範囲 v2.0 対応)を、
+    版が公開される前に言わないための決まり(2026-12-23)。引けない時・版が古い時は、ふだんの bridge を使う。"""
+    ba = item.get("bridge_after") or {}
+    if ba.get("bridge") and ba.get("app_id") and ba.get("version"):
+        lv = lookup(ba["app_id"])
+        if lv and _ver(lv) >= _ver(ba["version"]):
+            return ba["bridge"].strip()
+    return (item.get("bridge") or "").strip()
 
 
 def main():
@@ -176,7 +202,7 @@ def main():
             print(f"{key}: {hk}時枠 投稿 OK {pid}(残り{len(q) - n - 1}本)")
             save(state)
             if item.get("reply"):
-                bridge = (item.get("bridge") or "").strip()
+                bridge = pick_bridge(item)
                 if "http" in bridge:
                     errors.append(f"{key}: {s['queue']} の原稿{n}のつなぎに URL がある。つなぎを省く"); bridge = ""
                 # 先に保留として記録してから付ける。途中でランが落ちても次のランが続きから付ける
