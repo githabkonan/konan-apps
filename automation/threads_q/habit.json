@@ -152,5 +152,40 @@
   "app": "TASK LEVELING",
   "reply": "https://apps.apple.com/jp/app/id6791684373",
   "bridge": "買い出しも、書き出せば立派なタスク。家事でも勉強でも自分で登録できるアプリがあります。"
+ },
+ {
+  "text": "平日に家でテレワークした人、してない人より18分長く寝てたらしい。7時間32分と7時間14分。2021年の調査。通勤がない日の朝、大きい。",
+  "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "空いた18分を何に使うかは自分しだい。やることを自分で登録して、こなすとレベルが上がるアプリがあります。"
+ },
+ {
+  "text": "1年のうちに日曜大工をした人、11.0%。5年前が10.9%だから、ほぼ同じ。家のどこかを直してる人は、いつも10人に1人くらいいる。",
+  "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "後回しにしてる家の用事も、書き出せばクエスト。終わらせると経験値が入るアプリがあります。"
+ },
+ {
+  "text": "1年のうちにキャンプをした人、6.0%。ブームのイメージだったけど、5年前の6.4%とほとんど変わってなかった。2021年の調査。",
+  "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "やってみたいことは、予定に入れるまでが長い。最初の一歩をタスクにして進められるアプリがあります。"
+ },
+ {
+  "text": "1年のうちに水泳をした人、11.0%から5.7%へ。5年でほぼ半分。2021年の調査だから、コロナの時期も丸ごと入ってる。",
+  "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "止まってた習慣は、小さく再開するのがいちばん早い。運動も勉強も自分で決めて登録できるアプリがあります。"
+ },
+ {
+  "text": "身の回りの用事に使う時間、1日平均1時間24分。5年前より2分増えてる。男性1時間14分、女性1時間32分。支度って、なかなか短くならない。",
+  "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "毎日かならずやってることも、数えればけっこうな量。こなした分だけキャラが育つアプリがあります。"
  }
 ]
