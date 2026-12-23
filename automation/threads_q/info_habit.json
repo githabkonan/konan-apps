@@ -152,5 +152,40 @@
   "app": "TASK LEVELING",
   "reply": "https://apps.apple.com/jp/app/id6791684373",
   "bridge": "移動中に、今日やることを決めておく。決めたタスクをこなすと経験値が入るアプリがあります。"
+ },
+ {
+  "text": "平日に新聞を読む人、20.3%。4年前は31.2%だったらしい。気づいたら5人に1人まで減ってる。",
+  "source": "https://www.soumu.go.jp/main_content/001017159.pdf",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "朝の10分を何に使うかは、決めた人の勝ち。やることを登録して、こなすと経験値が入るアプリがあります。"
+ },
+ {
+  "text": "スマートウォッチを使ってる人、15.2%。20代と30代は2割を超えてるんだって。思ったより広まってる。",
+  "source": "https://www.soumu.go.jp/main_content/001017159.pdf",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "数字が見えると、ちょっと続けたくなる。筋力や知力のステータスが育っていくアプリがあります。"
+ },
+ {
+  "text": "40代の休日、ネットの時間がテレビの時間を初めて抜いたらしい。2024年12月の調査。テレビっ子だった世代なのに。",
+  "source": "https://www.soumu.go.jp/main_content/001017159.pdf",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "休みの日こそ、ひとつだけ決めておくと違う。自分で決めた用事をクエストみたいに片づけていけるアプリがあります。"
+ },
+ {
+  "text": "10代と20代のネット時間、前の年より減ってるんだって。平日も休日も。逆に増えてるのは40代から60代。ちょっと意外。",
+  "source": "https://www.soumu.go.jp/main_content/001017159.pdf",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "空いた時間は、放っておくとすぐ埋まる。勉強でも家事でも、こなした分だけレベルが上がるアプリがあります。"
+ },
+ {
+  "text": "夜にテレビを見ながらネットもしてる割合、平日は30代の22時台がいちばん高いらしい。一日が終わって、やっと座れた時間って感じがする。",
+  "source": "https://www.soumu.go.jp/main_content/001017159.pdf",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "寝る前に、今日できたことをひとつ数える。タスクを終えるたびにキャラが強くなるアプリがあります。"
  }
 ]

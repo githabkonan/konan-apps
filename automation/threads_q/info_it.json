@@ -152,5 +152,40 @@
   "app": "一陸技 試験対策",
   "reply": "https://apps.apple.com/jp/app/id6798504295",
   "bridge": "受験票が届く頃に慌てないように。間違えた問題だけ解き直せる一陸技のアプリがあります。"
+ },
+ {
+  "text": "工事担任者の試験、全科目が免除になる人でも手数料は9,400円かかる。普通に受けると1級は14,600円、2級は9,800円。",
+  "source": "https://laws.e-gov.go.jp/law/360M50001000028",
+  "app": "工事担任者 DD第1種 試験対策",
+  "reply": "https://apps.apple.com/jp/app/id6824047217",
+  "bridge": "受けるなら1回で決めたい。40分の時間付き模試で本番の感覚をつかめる工事担任者のアプリがあります。"
+ },
+ {
+  "text": "CCNAの新しい範囲、Wi-Fiの電波が干渉する原因まで入ってるんよね。家のWi-Fiが遅い理由、説明できるようになるかも。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
+  "app": "CCNA試験対策 200-301",
+  "reply": "https://apps.apple.com/jp/app/id6808085723",
+  "bridge": "用語でつまずいたら、そこだけ探して読む。本文をまるごと検索できるCCNAの教材アプリがあります。"
+ },
+ {
+  "text": "一陸技の申し込み、受付は20日までで、支払いの期限は22日。払い忘れると申請ごと無効になるんよね。申し込んで安心しちゃだめなやつ。",
+  "source": "https://www.nichimu.or.jp/vc-files/kshiken/pdf/R81001_riku.pdf",
+  "app": "一陸技 試験対策",
+  "reply": "https://apps.apple.com/jp/app/id6798504295",
+  "bridge": "手続きが済んだら、あとは解くだけ。4科目を分けて、残りの科目だけ集中できる一陸技のアプリがあります。"
+ },
+ {
+  "text": "一陸技か二陸技を持ってると、工事担任者の「電気通信技術の基礎」が免除になるんだって。申請は必要。資格どうし、意外とつながってる。",
+  "source": "https://laws.e-gov.go.jp/law/360M50001000028",
+  "app": "工事担任者 DD第1種 試験対策",
+  "reply": "https://apps.apple.com/jp/app/id6824047217",
+  "bridge": "残った科目だけ、しっかりやればいい。科目と分野を選んで10問ずつ解ける工事担任者のアプリがあります。"
+ },
+ {
+  "text": "CCNAの新しい範囲、OSPFはIPv4用とIPv6用の両方を設定できるか問われる。IPv6はもう「そのうちやる」じゃ済まないんだな。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
+  "app": "CCNA試験対策 200-301",
+  "reply": "https://apps.apple.com/jp/app/id6808085723",
+  "bridge": "IPv6の省略形、手を動かすと早い。毎回ちがう問題が出る計算ドリルつきのCCNAアプリがあります。"
  }
 ]
