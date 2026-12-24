@@ -173,5 +173,40 @@
   "app": "レベル10 丸暗記トレーナー",
   "reply": "https://apps.apple.com/jp/app/id6845566082",
   "bridge": "この長さなら、丸暗記に挑戦したくなる。スピーチや条文を少しずつ隠して覚えるアプリがあります。"
+ },
+ {
+  "text": "TOPIK、2027年度は紙の試験が4月・5月・7月・10月の年4回ある。ただし5月だけは東京の1会場のみ。地方の人は申し込む前に要チェック。",
+  "source": "https://www.kref.or.jp/topik/about/overview/",
+  "app": "韓国語脳トレーナー",
+  "reply": "https://apps.apple.com/jp/app/id6793410091",
+  "bridge": "受ける月が決まれば、あとは口と耳を慣らすだけ。韓国語を場面ごとに声に出して練習するアプリがあります。"
+ },
+ {
+  "text": "TOEICって、間違えても減点されないんよね。公式も、迷ったらどれか1つにマークするよう勧めてる。空欄がいちばんもったいない。",
+  "source": "https://www.iibc-global.org/toeic/test/lr/guide04.html",
+  "app": "ひたすら英単語 - ひた単",
+  "reply": "https://apps.apple.com/jp/app/id6791685174",
+  "bridge": "勘に頼る問題を減らすなら、やっぱり単語から。縦にめくって英単語を次々見ていくアプリがあります。"
+ },
+ {
+  "text": "アメリカ大統領の就任演説、ワシントンの2期目は英語でたったの135語。1分ちょっとで終わる。朝礼より短い。",
+  "source": "https://avalon.law.yale.edu/18th_century/wash2.asp",
+  "app": "レベル10 丸暗記トレーナー",
+  "reply": "https://apps.apple.com/jp/app/id6845566082",
+  "bridge": "135語なら、覚えて言えたらちょっとかっこいい。英文を貼り付けて、少しずつ隠しながら覚えるアプリがあります。"
+ },
+ {
+  "text": "TOPIK IIをパソコンで受けると、125分間ぶっ通しで休憩なし。紙のほうは途中で30分空く。受け方で、きつさの種類が全然違う。",
+  "source": "https://www.kref.or.jp/topik/about/overview/",
+  "app": "韓国語脳トレーナー",
+  "reply": "https://apps.apple.com/jp/app/id6793410091",
+  "bridge": "長い試験ほど、考えずに出てくる韓国語が助けになる。絵を見てすぐ声に出す練習ができるアプリがあります。"
+ },
+ {
+  "text": "TOEICに0点はない。いちばん下が10点で、上は990点。全部5点刻み。しかも正解数そのままじゃなくて、統計で換算した点数らしい。",
+  "source": "https://www.iibc-global.org/toeic/test/lr/guide04.html",
+  "app": "ひたすら英単語 - ひた単",
+  "reply": "https://apps.apple.com/jp/app/id6791685174",
+  "bridge": "点数の仕組みはややこしくても、やることはシンプル。通勤中に英単語を聞き流せるアプリがあります。"
  }
 ]
