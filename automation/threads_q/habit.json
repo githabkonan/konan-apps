@@ -187,5 +187,40 @@
   "app": "TASK LEVELING",
   "reply": "https://apps.apple.com/jp/app/id6791684373",
   "bridge": "毎日かならずやってることも、数えればけっこうな量。こなした分だけキャラが育つアプリがあります。"
+ },
+ {
+  "text": "ボウリングに行った人、20人に1人くらいまで減ってるらしい。5年前は8人に1人いたのに。2021年の調査だから、コロナの影響もありそう。",
+  "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "しばらくやってないことを、ひとつ予定に戻してみる。自分で決めた用事をこなすと経験値が入るアプリがあります。"
+ },
+ {
+  "text": "1年のうちに釣りをした人は7.8%、ゴルフをした人は6.9%らしい。2021年の調査。釣りのほうが多いの、ちょっと意外。",
+  "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "早起きの用事は、前の日に決めておくと動ける。やることを登録して、終えるとレベルが上がるアプリがあります。"
+ },
+ {
+  "text": "編み物や手芸をした人、1年で8.8%。5年前は10.6%。10人に1人くらいは、何かを手で作ってる。2021年の調査。",
+  "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "ひと目ずつ進むものは、続けた分が見えると楽しい。毎日の小さな作業でキャラが育つアプリがあります。"
+ },
+ {
+  "text": "70代がテレビを見る時間、平日でも1日平均300分を超えるらしい。5時間以上。2024年12月の調査。実家のテレビがずっとついてるわけだ。",
+  "source": "https://www.soumu.go.jp/main_content/001017159.pdf",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "なんとなく過ぎる時間に、先にひとつ用事を入れておく。片づけるたびにステータスが伸びるアプリがあります。"
+ },
+ {
+  "text": "遊園地や動物園、水族館に行った人、33.8%から19.0%に減ってた。2021年の調査。休みの日の行き先、だいぶ変わった時期だった。",
+  "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "行きたい場所は、書いておかないと忘れる。やりたいことを登録して、クエストみたいに進めるアプリがあります。"
  }
 ]

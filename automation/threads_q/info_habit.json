@@ -187,5 +187,40 @@
   "app": "TASK LEVELING",
   "reply": "https://apps.apple.com/jp/app/id6791684373",
   "bridge": "寝る前に、今日できたことをひとつ数える。タスクを終えるたびにキャラが強くなるアプリがあります。"
+ },
+ {
+  "text": "5年前より増えたスポーツ、主な種目だとウォーキングとサイクリングくらいらしい。どっちも、ひとりで始められるやつ。2021年の調査。",
+  "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "ひとりで始められることは、続けるのも自分しだい。運動を登録して、こなすと経験値が入るアプリがあります。"
+ },
+ {
+  "text": "LINEを使ってる人、91.1%。YouTubeは80.8%、Instagramは52.6%。2024年12月の調査。残りの1割がちょっと気になる。",
+  "source": "https://www.soumu.go.jp/main_content/001017159.pdf",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "画面を開く前に、今日の用事をひとつ終わらせる。その1回がキャラの成長になるアプリがあります。"
+ },
+ {
+  "text": "ニュースを早く知りたい時はネットが54.4%でトップ。でも信頼できる情報がほしい時は、テレビが51.6%でトップ。みんな使い分けてる。",
+  "source": "https://www.soumu.go.jp/main_content/001017159.pdf",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "使い分けは、時間の使い方でも同じ。勉強も家事も分けて登録して、こなすとレベルが上がるアプリがあります。"
+ },
+ {
+  "text": "いちばん信頼されてるメディア、新聞で59.9%らしい。2024年12月の調査。10代と20代でもトップが新聞なの、意外だった。",
+  "source": "https://www.soumu.go.jp/main_content/001017159.pdf",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "朝に何か読む、と決めるだけでも習慣の始まり。決めたことを終えるたびに経験値がたまるアプリがあります。"
+ },
+ {
+  "text": "1年のうちにスポーツを会場で観た人、21.5%から14.5%へ。2021年の調査。行けない時期があったぶん、現地の声援って特別だったんだな。",
+  "source": "https://www.stat.go.jp/data/shakai/2021/pdf/youyakua.pdf",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "観る側から、少しだけやる側へ。軽い運動も自分のクエストにして進められるアプリがあります。"
  }
 ]
