@@ -1,0 +1,729 @@
+#!/usr/bin/env python3
+"""yt_credit_append.py — 公開済み YouTube 動画の説明欄に、正しい VOICEVOX 話者クレジットを書き足す。
+
+きっかけ(2026-10-07 council_log 20:35):
+  VOICEVOX の各キャラ規約は「VOICEVOX:<キャラ名>」表記を要求する。過去動画の多くは「音声: VOICEVOX」のみ。
+  **違うキャラ名を書くこと自体が規約違反(帰属の偽り)** なので、話者は動画ごとに証拠から決める。
+  推測はしない。証拠が揃わない動画は一覧に出すだけで触らない。
+
+証拠の鎖(全部そろった動画だけ書き換える):
+  1. YouTube のアップロード ⇔ 動画ファイル名
+       post_queue.json / post_queue_v3_archived_20260826.json / post_queue.json の git 全履歴 の
+       yt_title(末尾 " #PR" の有無は無視)と、説明文本体(yt_desc か ig_caption+URL。後付けの
+       Threads/note 行は除く)で照合する。
+  2. 動画ファイル名 ⇔ 制作スクリプト
+       factory/runs/** と marketing/video-pipeline/** の .py のうち、実際に音声を作るもの(producer)に
+       ファイル名(拡張子なし)が語境界つきで書かれているもの。f-string で名前を組むスクリプトは
+       GENERATED に1本ずつ根拠つきで登録。ラン単位の台帳(p3_produce.md / p4_stock.md / build_manifest.json)
+       に名前があれば、そのランの producer も候補に入れる。
+  3. 制作スクリプト ⇔ 話者
+       スクリプト内の明示指定("sp": N / sp=N)。指定が無いシーンはエンジン既定:
+       v3_engine / v4_engine は 2026-10-07 20:36 まで既定 13(青山龍星)
+       (v3_engine は git 履歴で 2026-07-22 以降ずっと 13、v4 は v4_engine.py.bak_20261007)。
+       自前 tts のスクリプトは def tts の既定値か、zundamon_tts.py への直書き引数。
+       候補スクリプトが複数あって話者が食い違えば触らない。1本の動画に話者が2人以上でも触らない。
+  4. 音声の裏取り(既定オン): 手元の mp4 の基本周波数の中央値で男声/女声を判定し、
+       3 の結論と矛盾したら触らない(13/52=男声 ~130-160Hz、3/8=女声 ~390-420Hz)。
+       手元に mp4 が無い・判定不能な動画も触らない(同名のナレ無し版が archive_no_narration/ にあるため)。
+  5. 時点の裏取り: 聞いた mp4 か読んだ制作スクリプトの少なくとも一方の更新時刻が公開時刻以前であること。
+       両方とも公開後に作り直されていたら、公開版の声を裏取りできないので触らない。
+  ※ 2 の字面照合は「stem.jpg」等 mp4 以外の拡張子が続く参照(カバー画像)を証拠にしない。
+
+使い方:
+  python3 automation/yt_credit_append.py                 # = --dry-run。件数と差分サンプル10件
+  python3 automation/yt_credit_append.py --apply         # 先頭から --limit 本だけ書き換え(既定60)
+  python3 automation/yt_credit_append.py --apply --limit 20
+  python3 automation/yt_credit_append.py --list unmapped # 触らない動画を全件表示(credited_conflict / todo も可)
+  python3 automation/yt_credit_append.py --no-audio      # 音声の裏取りを省く(非推奨)
+
+クォータ: videos.update 50 + videos.list 1(取得) + 1(検証) ≒ 52 unit/本。自動投稿も同じ 10,000/日 を
+  1本 1,600 unit × 約3本/日 使うので、既定 --limit 60(約3,100 unit)で止める。quotaExceeded で即中断。
+状態: automation/yt_credit_append_state.json(done / skipped / unmapped / credited_conflict と理由)。
+"""
+import argparse
+import datetime as dt
+import json
+import os
+import re
+import subprocess
+import sys
+import unicodedata
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import yt_admin  # noqa: E402
+
+DEPLOY = os.path.dirname(HERE)
+VIDEOS_DIR = os.path.join(DEPLOY, "videos")
+STATE_PATH = os.path.join(HERE, "yt_credit_append_state.json")
+QUEUE_FILES = [os.path.join(HERE, "post_queue.json"),
+               os.path.join(HERE, "post_queue_v3_archived_20260826.json")]
+QUEUE_GIT_PATH = "automation/post_queue.json"
+
+CT = "/Users/konan/claude-tools"
+RUNS = f"{CT}/factory/runs"
+VP = f"{CT}/marketing/video-pipeline"
+NATIVE = f"{VP}/native"
+SCRIPT_ROOTS = [RUNS, VP]
+FF = "/Users/konan/.local/bin/ffmpeg"
+API = yt_admin.API
+
+SPEAKER_NAME = {13: "青山龍星", 3: "ずんだもん", 8: "春日部つむぎ", 52: "雀松朱司(CV:狐狗狸ラク)"}
+CREDIT = {k: f"音声: VOICEVOX:{v}" for k, v in SPEAKER_NAME.items()}
+MALE, FEMALE = {13, 52}, {3, 8}
+
+# v3_engine / v4_engine の既定話者が 13 → 52 に変わった時刻(v4_engine.py.bak_20261007 の mtime 20:36 JST、
+# council_log 2026-10-07 20:35)。これより後に公開された動画は既定話者を断定できないので触らない。
+ENGINE_DEFAULT = 13
+ENGINE_SWITCH_UTC = dt.datetime(2026, 10, 7, 11, 0, tzinfo=dt.timezone.utc)   # 20:00 JST(保守側)
+
+# f-string でファイル名を組むスクリプト(ファイル名がソースに字面で出てこない)。1本ずつ目で確認して登録。
+#   (ファイル名の正規表現, スクリプト, そのスクリプトに必ず含まれるべき文字列(根拠))
+GENERATED = [
+    (r"eigo_noh_([1-4])", f"{NATIVE}/eigo_noh.py", ['eigo_noh_{ep}.mp4']),
+    (r"mil_test_([1-4])", f"{NATIVE}/mil_test.py", ['mil_test_{ep}.mp4']),
+    (r"jsdf_hook_(ichijikin|kyufu120|shoninkyu)", f"{VP}/build_v2_variants.py", ['jsdf_hook_{k}.mp4']),
+    (r"(kaiso|kusou)_saiyou", f"{VP}/build_saiyou_pack.py", ['{k}_saiyou.mp4']),
+]
+# ラン単位の台帳(制作物の一覧)。p1/p2 は過去動画の重複チェックで他ランの名前が出るので使わない。
+RUN_LEDGERS = ("p3_produce.md", "p4_stock.md", "build_manifest.json")
+
+# 台帳の記述とコード・音声が食い違うと分かっているもの(報告用の注記。判定はコードと音声で行う)
+KNOWN_DOC_CONFLICTS = {
+    "post_20260803_1600": ("p3_produce.md:164 は「ずんだもん(sp=3)」と書くが、実際の制作スクリプト "
+                           "v3_batch_20260803_1600.py は build_v3 → v3_engine.tts(既定 13、git 履歴で 07-22 以降不変、"
+                           "シーンの sp は渡さない) で、音声の基本周波数も男声(~130Hz)。コードと音声に従い 13。"),
+}
+
+
+# ───────────────────────── 1. アップロード ⇔ 動画ファイル ─────────────────────────
+def norm_title(t):
+    t = unicodedata.normalize("NFKC", t or "")
+    t = re.sub(r"#\s*PR\b", "", t, flags=re.I)
+    return re.sub(r"\s+", " ", t).strip()
+
+
+DESC_TAIL_MARKERS = ("\n\nThreads: https://www.threads.com/", "\nThreads: https://www.threads.com/",
+                     "\nnote: https://note.com/")
+
+
+def norm_desc(d):
+    d = d or ""
+    for m in DESC_TAIL_MARKERS:
+        i = d.find(m)
+        if i >= 0:
+            d = d[:i]
+    d = unicodedata.normalize("NFKC", d)
+    return re.sub(r"\s+", " ", d).strip()
+
+
+def _queue_posts_from(text):
+    try:
+        q = json.loads(text)
+    except Exception:
+        return []
+    posts = q.get("posts", []) if isinstance(q, dict) else q
+    return [p for p in posts if isinstance(p, dict) and p.get("video")]
+
+
+def load_queue_index():
+    """title/desc → {video}。現行2ファイル + post_queue.json の git 全履歴。"""
+    texts = []
+    for f in QUEUE_FILES:
+        if os.path.isfile(f):
+            texts.append(open(f, encoding="utf-8").read())
+    try:
+        revs = subprocess.run(["git", "-C", DEPLOY, "log", "--format=%H", "--", QUEUE_GIT_PATH],
+                              capture_output=True, text=True, check=True).stdout.split()
+    except Exception as e:
+        print(f"WARN git 履歴を読めない: {e}")
+        revs = []
+    for r in revs:
+        out = subprocess.run(["git", "-C", DEPLOY, "show", f"{r}:{QUEUE_GIT_PATH}"],
+                             capture_output=True, text=True)
+        if out.returncode == 0:
+            texts.append(out.stdout)
+    by_title, by_desc, titles_long = {}, {}, {}
+    for t in texts:
+        for p in _queue_posts_from(t):
+            v = p["video"]
+            if p.get("yt_title"):
+                nt = norm_title(p["yt_title"])
+                by_title.setdefault(nt, set()).add(v)
+                titles_long.setdefault(nt, set()).add(v)
+            descs = []
+            if p.get("yt_desc"):
+                descs.append(p["yt_desc"])
+            if p.get("ig_caption"):
+                descs.append(p["ig_caption"] + "\n" + p.get("appstore_url", ""))
+                descs.append(p["ig_caption"])
+            for d in descs:
+                nd = norm_desc(d)
+                if len(nd) >= 20:
+                    by_desc.setdefault(nd, set()).add(v)
+    return by_title, by_desc, titles_long, len(revs)
+
+
+def map_upload(up, qi, yt_posted):
+    """→ (videos:set, how:str)。"""
+    by_title, by_desc, titles_long, _ = qi
+    nt, nd = norm_title(up["title"]), norm_desc(up["desc"])
+    ct = set(by_title.get(nt, ()))
+    how_t = "title"
+    if not ct and len(nt) >= 40:
+        # 100字丸め(cloud_post: title[:96]+" #PR")。YouTube 側が前方一致する長いタイトルだけ拾う
+        for k, vs in titles_long.items():
+            if len(k) > len(nt) and k.startswith(nt):
+                ct |= vs
+        how_t = "title-prefix"
+    cd = set(by_desc.get(nd, ()))
+    if ct and cd:
+        inter = ct & cd
+        if inter:
+            vids, how = inter, f"{how_t}+desc"
+        else:
+            vids, how = ct | cd, f"{how_t}/desc-disagree"
+    elif ct:
+        vids, how = ct, how_t
+    elif cd:
+        vids, how = cd, "desc"
+    else:
+        return set(), "no-queue-match"
+    posted = {v for v in vids if v in yt_posted}
+    if posted and posted != vids:
+        vids, how = posted, how + "(yt_posted)"
+    return vids, how
+
+
+# ───────────────────────── 2/3. 動画ファイル ⇔ 制作スクリプト ⇔ 話者 ─────────────────────────
+def _read(p):
+    try:
+        return open(p, encoding="utf-8", errors="replace").read()
+    except Exception:
+        return ""
+
+
+def classify_producer(text):
+    """音声(VOICEVOX)を実際に作るスクリプトか。→ kind or None"""
+    if re.search(r"\bbuild_v4\s*\(", text) and re.search(r"from\s+v4_engine\s+import|import\s+v4_engine", text):
+        return "v4"
+    if re.search(r"\bbuild_v3\s*\(", text) and re.search(r"from\s+v3_engine\s+import|import\s+v3_engine", text):
+        return "v3"
+    if "build_v2_all.py" in text and "exec(" in text:
+        return "exec_v2"
+    if re.search(r"^\s*import\s+news_promo2", text, re.M):
+        return "news_promo2"
+    if "zundamon_tts.py" in text and re.search(r"^\s*def\s+tts\b", text, re.M):
+        return "own_tts"
+    return None
+
+
+def load_scripts():
+    """producer スクリプトの一覧 {path: (kind, text)} とラン台帳 {run_root: text}。"""
+    prods, ledgers = {}, {}
+    for root in SCRIPT_ROOTS:
+        for dp, dn, fn in os.walk(root):
+            dn[:] = [d for d in dn if d not in ("node_modules", ".git", "imgs", "wd", "qa", "_cover_originals")]
+            for f in fn:
+                p = os.path.join(dp, f)
+                if f.endswith(".py") and f not in ("v3_engine.py", "v4_engine.py"):
+                    t = _read(p)
+                    k = classify_producer(t)
+                    if k:
+                        prods[p] = (k, t)
+                elif f in RUN_LEDGERS and dp.startswith(RUNS):
+                    rel = os.path.relpath(dp, RUNS).split(os.sep)
+                    run_root = os.path.join(RUNS, *rel[:2]) if rel[0] == "_archive" else os.path.join(RUNS, rel[0])
+                    ledgers[run_root] = ledgers.get(run_root, "") + "\n" + _read(p)
+    return prods, ledgers
+
+
+def _wb(stem):
+    # 語境界つき。ただし「stem.jpg」「stem.png」のように mp4 以外の拡張子が続く参照(カバー画像・背景素材)は
+    # 制作の証拠にならないので除外する(2026-10-08: rikuso_saiyou.jpg を参照するだけの v3_batch_0712.py が
+    # 07-10 公開の rikuso_saiyou.mp4 の制作者に化けていた)。
+    return re.compile(r"(?<![A-Za-z0-9_])" + re.escape(stem) +
+                      r"(?![A-Za-z0-9_])(?!\.(?!mp4\b)[A-Za-z0-9]{2,5}\b)")
+
+
+def _own_tts_default(text):
+    m = re.search(r"^\s*def\s+tts\s*\(([^)]*)\)\s*:(.*)$", text, re.M)
+    if m:
+        dm = re.search(r"\bsp\s*=\s*(\d+)", m.group(1))
+        if dm:
+            return int(dm.group(1))
+    # def tts(text, out): subprocess.run(["python3", Z, text, out, "13", "1.22"])
+    m2 = re.search(r"\[\s*[\"']python3[\"']\s*,\s*Z\s*,\s*text\s*,\s*out\s*,\s*[\"'](\d+)[\"']", text)
+    if m2:
+        return int(m2.group(1))
+    return None
+
+
+def _strip_comments(text):
+    return "\n".join(l.split("#", 1)[0] if not l.lstrip().startswith(("\"", "'")) else l
+                     for l in text.splitlines())
+
+
+def script_speakers(path, kind, text, published_utc):
+    """→ (set(speakers) | None, note)。None = 断定できない。"""
+    code = _strip_comments(text)
+    code_wo_def = "\n".join(l for l in code.splitlines() if not re.match(r"\s*def\s", l))
+    explicit = {int(x) for x in re.findall(r"[\"']sp[\"']\s*:\s*(\d+)", code_wo_def)}
+    explicit |= {int(x) for x in re.findall(r"(?<![\w.])sp\s*=\s*(\d+)", code_wo_def)}
+    var_ref = (re.search(r"[\"']sp[\"']\s*:\s*[A-Za-z_]", code_wo_def)
+               or re.search(r"(?<![\w.])sp\s*=\s*(?!\d)[A-Za-z_]\w*\s*[,)]", code_wo_def))
+    if var_ref:
+        return None, f"話者が変数で渡されている({var_ref.group(0).strip()})"
+
+    if kind in ("v3", "v4"):
+        if published_utc is None or published_utc >= ENGINE_SWITCH_UTC:
+            default = None
+        else:
+            default = ENGINE_DEFAULT
+    elif kind == "own_tts":
+        default = _own_tts_default(text)
+    elif kind == "exec_v2":
+        default = _own_tts_default(_read(f"{VP}/build_v2_all.py"))
+    elif kind == "news_promo2":
+        default = _own_tts_default(_read(f"{NATIVE}/news_promo2.py"))
+    else:
+        default = None
+
+    if not explicit:
+        if default is None:
+            return None, f"{kind}: 既定話者を断定できない(公開日時がエンジン切替後 or 既定値が読めない)"
+        return {default}, f"{kind}: 明示指定なし → 既定 {default}"
+
+    if kind == "v3":
+        # v3_engine は tts(speak, wv) で sp を渡さない = シーンの sp は効かない。混乱の元なので断定しない
+        return None, "v3 スクリプトに sp 指定がある(v3_engine は無視するはずだが断定しない)"
+    if kind == "v4":
+        sp_vars = set(re.findall(r"^\s*([A-Za-z_]\w*)\s*=\s*\{[^}\n]*[\"']sp[\"']\s*:", code, re.M))
+        starts = [m.start() for m in re.finditer(r"\{\s*[\"']bg[\"']\s*:", code)]
+        blocks = [code[s:(starts[i + 1] if i + 1 < len(starts) else len(code))] for i, s in enumerate(starts)]
+        covered = sum(1 for b in blocks
+                      if re.search(r"[\"']sp[\"']\s*:", b) or any(re.search(r"\*\*" + v + r"\b", b) for v in sp_vars))
+        if blocks and covered == len(blocks):
+            return explicit, f"v4: 全 {len(blocks)} シーンに明示指定 sp={sorted(explicit)}"
+        if default is None:
+            return None, f"v4: 一部シーンだけ sp={sorted(explicit)}、残りの既定を断定できない"
+        return explicit | {default}, f"v4: {covered}/{len(blocks)} シーンに sp={sorted(explicit)}、残りは既定 {default}"
+    if default is None:
+        return None, f"{kind}: 明示 sp={sorted(explicit)} と既定の関係を断定できない"
+    return explicit | {default}, f"{kind}: 明示 sp={sorted(explicit)} + 既定 {default}"
+
+
+class Resolver:
+    def __init__(self):
+        self.prods, self.ledgers = load_scripts()
+        self.run_prods = {}
+        for p in self.prods:
+            if p.startswith(RUNS + "/"):
+                rel = os.path.relpath(p, RUNS).split(os.sep)
+                rr = os.path.join(RUNS, *rel[:2]) if rel[0] == "_archive" else os.path.join(RUNS, rel[0])
+                self.run_prods.setdefault(rr, []).append(p)
+
+    def candidates(self, video):
+        stem = video[:-4] if video.endswith(".mp4") else video
+        rx = _wb(stem)
+        cands = {}
+        for p, (k, t) in self.prods.items():
+            if rx.search(t):
+                cands[p] = "literal"
+        for pat, script, must in GENERATED:
+            if re.fullmatch(pat, stem) and script in self.prods:
+                t = self.prods[script][1]
+                key = re.fullmatch(pat, stem).group(1)
+                if all(m in t for m in must) and key in t:
+                    cands.setdefault(script, "generated")
+        for rr, lt in self.ledgers.items():
+            if rx.search(lt):
+                for p in self.run_prods.get(rr, []):
+                    cands.setdefault(p, f"ledger:{os.path.basename(rr)}")
+        return cands
+
+    def resolve(self, video, published_utc):
+        """→ dict(speaker=int|None, reason, scripts=[...])"""
+        cands = self.candidates(video)
+        if not cands:
+            return {"speaker": None, "reason": "制作スクリプトが見つからない(ラン削除・手作業制作など)", "scripts": []}
+        per = []
+        for p, how in sorted(cands.items()):
+            k, t = self.prods[p]
+            sps, note = script_speakers(p, k, t, published_utc)
+            per.append({"script": p.replace(CT + "/", ""), "how": how, "speakers": sorted(sps) if sps else None,
+                        "note": note, "mtime": os.stat(p).st_mtime})
+        if any(x["speakers"] is None for x in per):
+            bad = [x for x in per if x["speakers"] is None]
+            return {"speaker": None, "reason": "話者を断定できない候補がある: " + "; ".join(
+                f"{x['script']}: {x['note']}" for x in bad), "scripts": per}
+        sets = {tuple(x["speakers"]) for x in per}
+        if len(sets) > 1:
+            return {"speaker": None, "reason": "候補スクリプト間で話者が食い違う: " + "; ".join(
+                f"{x['script']}={x['speakers']}" for x in per), "scripts": per}
+        sps = list(sets)[0]
+        if len(sps) != 1:
+            return {"speaker": None, "reason": f"1本に複数話者 {list(sps)}(クレジットは手で決める)", "scripts": per}
+        sp = sps[0]
+        if sp not in SPEAKER_NAME:
+            return {"speaker": None, "reason": f"話者 {sp} のクレジット表記が未登録", "scripts": per}
+        return {"speaker": sp, "reason": per[0]["note"], "scripts": per}
+
+
+# ───────────────────────── 4. 音声の裏取り ─────────────────────────
+def voice_pitch(path, seconds=60):
+    """先頭 seconds 秒の有声フレームの基本周波数の中央値(Hz)。BGM 入りでもナレが主なので男女は分かれる。"""
+    import numpy as np
+    raw = subprocess.run([FF, "-v", "error", "-i", path, "-t", str(seconds), "-ac", "1", "-ar", "16000",
+                          "-f", "s16le", "-"], capture_output=True, check=True).stdout
+    x = np.frombuffer(raw, dtype=np.int16).astype(np.float32) / 32768
+    sr, fl, hop = 16000, 640, 320
+    lo, hi = sr // 500, sr // 70
+    rms_all = float(np.sqrt(np.mean(x ** 2))) + 1e-9
+    win = np.hanning(fl)
+    f0 = []
+    for i in range(0, len(x) - fl, hop):
+        f = x[i:i + fl] * win
+        if np.sqrt(np.mean(f ** 2)) < rms_all * 0.8:
+            continue
+        f = f - f.mean()
+        ac = np.correlate(f, f, "full")[fl - 1:]
+        if ac[0] <= 0:
+            continue
+        ac = ac / ac[0]
+        k = lo + int(np.argmax(ac[lo:hi]))
+        if ac[k] > 0.5:
+            f0.append(sr / k)
+    if len(f0) < 20:
+        return None, len(f0)
+    return float(np.median(f0)), len(f0)
+
+
+def audio_class(hz):
+    if hz is None:
+        return "unclear"
+    if hz < 200:
+        return "male"
+    if hz > 260:
+        return "female"
+    return "unclear"
+
+
+def audio_check(video, cache):
+    path = os.path.join(VIDEOS_DIR, video)
+    if not os.path.isfile(path):
+        return {"cls": "nofile"}
+    st = os.stat(path)
+    key = f"{video}|{st.st_size}|{int(st.st_mtime)}"
+    if key not in cache:
+        try:
+            hz, n = voice_pitch(path)
+            cache[key] = {"cls": audio_class(hz), "hz": round(hz, 1) if hz else None, "n": n}
+        except Exception as e:
+            cache[key] = {"cls": "error", "err": str(e)[:120]}
+    return dict(cache[key], mtime=int(st.st_mtime))
+
+
+# ───────────────────────── 計画 ─────────────────────────
+CREDIT_RX = re.compile(r"VOICEVOX\s*[:：]\s*([^\s/\n|]+)")
+
+
+def _pub(up):
+    try:
+        return dt.datetime.fromisoformat(up["at"].replace("Z", "+00:00"))
+    except Exception:
+        return None
+
+
+def new_description(desc, sp):
+    sep = "" if desc.endswith("\n") or desc == "" else "\n"
+    return desc + sep + CREDIT[sp]
+
+
+def build_plan(uploads, use_audio=True, state=None):
+    state = state or {}
+    cache = state.setdefault("audio_cache", {})
+    qi = load_queue_index()
+    yt_posted = set(json.load(open(os.path.join(HERE, "state.json"))).get("yt_posted", []))
+    res = Resolver()
+    plan = {"todo": [], "already": [], "credited_conflict": [], "unmapped": [], "skipped": []}
+    vcache = {}
+    for up in uploads:
+        vid = up["id"]
+        pub = _pub(up)
+        videos, how = map_upload(up, qi, yt_posted)
+        row = {"id": vid, "title": up["title"], "at": up["at"], "videos": sorted(videos), "match": how}
+        # 動画ファイルごとに話者を決める(複数候補なら全部一致が条件)
+        rs = []
+        for v in sorted(videos):
+            k = (v, pub >= ENGINE_SWITCH_UTC if pub else None)
+            if k not in vcache:
+                vcache[k] = res.resolve(v, pub)
+            rs.append((v, vcache[k]))
+        sp, reason, scripts = None, None, []
+        if not videos:
+            reason = "キューのどの版にもタイトル/説明文が一致しない"
+        elif any(r["speaker"] is None for _, r in rs):
+            v, r = next((v, r) for v, r in rs if r["speaker"] is None)
+            reason = f"{v}: {r['reason']}"
+            scripts = r["scripts"]
+        elif len({r["speaker"] for _, r in rs}) > 1:
+            reason = "一致した動画ファイルが複数あり話者が食い違う: " + ", ".join(f"{v}={r['speaker']}" for v, r in rs)
+        else:
+            sp = rs[0][1]["speaker"]
+            reason = rs[0][1]["reason"]
+            scripts = rs[0][1]["scripts"]
+        row.update({"speaker": sp, "reason": reason,
+                    "scripts": [s["script"] for s in scripts]})
+        notes = [KNOWN_DOC_CONFLICTS[r] for r in KNOWN_DOC_CONFLICTS
+                 if any(f"/{r}" in s["script"] or r.replace("post_", "v3_batch_") in s["script"] for s in scripts)]
+        if notes:
+            row["doc_note"] = notes[0]
+        # 音声の裏取り
+        if use_audio and sp is not None and videos:
+            a = [audio_check(v, cache) for v in sorted(videos)]
+            row["audio"] = a
+            want = "male" if sp in MALE else "female"
+            if any(x["cls"] in ("male", "female") and x["cls"] != want for x in a):
+                row["audio_conflict"] = True
+        elif use_audio and videos and "VOICEVOX:" in up["desc"]:
+            row["audio"] = [audio_check(v, cache) for v in sorted(videos)]
+
+        m = CREDIT_RX.search(up["desc"])
+        if m or "VOICEVOX:" in up["desc"]:
+            row["credited_as"] = m.group(1) if m else "?"
+            plan["already"].append(row)
+            exp = SPEAKER_NAME.get(sp) if sp is not None and not row.get("audio_conflict") else None
+            heard = {x.get("cls") for x in row.get("audio", [])}
+            named_female = row["credited_as"] in ("ずんだもん", "春日部つむぎ")
+            named_male = row["credited_as"].startswith(("青山龍星", "雀松朱司"))
+            if (exp and not exp.startswith(row["credited_as"]) and not row["credited_as"].startswith(exp.split("(")[0])) \
+                    or (named_female and "male" in heard) or (named_male and "female" in heard):
+                plan["credited_conflict"].append(row)
+            continue
+        if sp is None:
+            plan["unmapped"].append(row)
+            continue
+        if row.get("audio_conflict"):
+            row["reason"] = f"音声が {sp}({SPEAKER_NAME[sp]}) と矛盾: {row['audio']}"
+            plan["unmapped"].append(row)
+            continue
+        if use_audio:
+            # (2026-10-08 追加) 音声が聞けない動画は書かない。videos/archive_no_narration/ に同名の
+            # ナレ無し版(jsdf_v2_* / qc3 / otsu6)があり、ナレーションの有無すら断定できないため。
+            a = row.get("audio") or []
+            bad = [x["cls"] for x in a if x["cls"] not in ("male", "female")]
+            if not a or bad:
+                row["reason"] = (f"音声を裏取りできない(手元の mp4: {', '.join(bad) or 'なし'})。"
+                                 "ナレーションの有無も話者も確かめられない")
+                plan["unmapped"].append(row)
+                continue
+            # (2026-10-08 追加) 聞いた mp4 と読んだスクリプトの少なくとも一方が「公開時点の物」であること。
+            # 両方とも公開後に更新されていたら、公開版がどの台本・どの声で作られたかを裏取りできない。
+            pts = pub.timestamp() if pub else None
+            all_scripts = [s for _, r in rs for s in r["scripts"]]
+            audio_fresh = pts is not None and all(x.get("mtime", 1e18) <= pts for x in a)
+            script_fresh = pts is not None and bool(all_scripts) and all(s["mtime"] <= pts for s in all_scripts)
+            if not (audio_fresh or script_fresh):
+                row["reason"] = ("公開後に mp4 も制作スクリプトも更新されている"
+                                 "(公開版の音声・台本を裏取りできない)")
+                plan["unmapped"].append(row)
+                continue
+            row["evidence"] = "+".join(k for k, ok in (("audio_at_publish", audio_fresh),
+                                                      ("script_at_publish", script_fresh)) if ok)
+        nd = new_description(up["desc"], sp)
+        if len(nd.encode("utf-8")) > 5000:
+            row["reason"] = "追記すると説明文が 5000 バイトを超える"
+            plan["skipped"].append(row)
+            continue
+        if "<" in CREDIT[sp] or ">" in CREDIT[sp]:
+            row["reason"] = "クレジットに YouTube 禁止文字"
+            plan["skipped"].append(row)
+            continue
+        row["new_tail"] = nd[-160:]
+        row["old_tail"] = up["desc"][-120:]
+        plan["todo"].append(row)
+    return plan, qi[3]
+
+
+# ───────────────────────── 状態 ─────────────────────────
+def load_state():
+    try:
+        return json.load(open(STATE_PATH, encoding="utf-8"))
+    except Exception:
+        return {"done": {}, "skipped": {}, "unmapped": {}, "credited_conflict": {}, "audio_cache": {}}
+
+
+def save_state(st):
+    tmp = STATE_PATH + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(st, f, ensure_ascii=False, indent=1)
+    os.replace(tmp, STATE_PATH)
+
+
+def record_plan(st, plan):
+    st["unmapped"] = {r["id"]: {"title": r["title"], "at": r["at"], "videos": r["videos"], "match": r["match"],
+                                "reason": r["reason"], "audio": r.get("audio")} for r in plan["unmapped"]}
+    st["skipped"] = {r["id"]: {"title": r["title"], "reason": r["reason"]} for r in plan["skipped"]}
+    for r in plan["already"]:
+        if r["id"] not in st.get("done", {}):
+            st["skipped"][r["id"]] = {"title": r["title"], "reason": f"既に VOICEVOX:{r.get('credited_as')} あり"}
+    st["credited_conflict"] = {r["id"]: {"title": r["title"], "at": r["at"], "videos": r["videos"],
+                                         "credited_as": r.get("credited_as"),
+                                         "evidence_speaker": r.get("speaker"),
+                                         "evidence": r.get("reason"), "scripts": r.get("scripts"),
+                                         "audio": r.get("audio")} for r in plan["credited_conflict"]}
+    st["plan"] = {r["id"]: {"speaker": r["speaker"], "videos": r["videos"], "scripts": r["scripts"],
+                            "reason": r["reason"], "evidence": r.get("evidence"),
+                            "doc_note": r.get("doc_note")} for r in plan["todo"]}
+    st["last_plan_at"] = dt.datetime.now().isoformat(timespec="seconds")
+
+
+# ───────────────────────── 実行 ─────────────────────────
+def _put_snippet(tok, vid, snippet):
+    body = json.dumps({"id": vid, "snippet": snippet}).encode()
+    req = yt_admin.urllib.request.Request(f"{API}/videos?part=snippet", data=body, method="PUT",
+                                          headers={"Authorization": f"Bearer {tok}",
+                                                   "Content-Type": "application/json; charset=UTF-8"})
+    return json.load(yt_admin.urllib.request.urlopen(req, timeout=60))
+
+
+KEEP = ("title", "categoryId", "tags", "defaultLanguage", "defaultAudioLanguage")
+
+
+def apply_one(tok, row):
+    vid, sp = row["id"], row["speaker"]
+    sn = yt_admin._video_snippet(tok, vid)
+    if not sn:
+        return "fail", "videos.list で見つからない"
+    cur = sn.get("description", "")
+    if "VOICEVOX:" in cur or CREDIT_RX.search(cur):
+        return "skip", "取得時点で既に VOICEVOX: あり"
+    before = {k: sn.get(k) for k in KEEP}
+    sn["description"] = new_description(cur, sp)
+    if len(sn["description"].encode("utf-8")) > 5000:
+        return "skip", "5000 バイト超"
+    _put_snippet(tok, vid, sn)
+    after = yt_admin._video_snippet(tok, vid) or {}
+    if after.get("description") != sn["description"]:
+        return "fail", "再取得した説明文が一致しない"
+    changed = [k for k in KEEP if after.get(k) != before.get(k)]
+    if changed:
+        return "fail", f"説明文以外が変わった: {changed}"
+    return "ok", CREDIT[sp]
+
+
+def main(argv):
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--apply", action="store_true")
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--limit", type=int, default=60)
+    ap.add_argument("--no-audio", action="store_true")
+    ap.add_argument("--list", choices=["unmapped", "credited_conflict", "todo", "skipped"])
+    ap.add_argument("--uploads-json", help="all_uploads の結果を保存した JSON(dry-run の検証用。API を呼ばない)")
+    a = ap.parse_args(argv)
+    if a.apply and a.uploads_json:
+        print("NG --apply は API の最新値でしか動かさない(--uploads-json と併用不可)")
+        return 2
+    if a.apply and a.no_audio:
+        print("NG --apply は音声の裏取りなしでは動かさない(--no-audio と併用不可)")
+        return 2
+
+    st = load_state()
+    st.setdefault("done", {})
+    tok = None
+    if a.uploads_json:
+        uploads = json.load(open(a.uploads_json, encoding="utf-8"))
+    else:
+        tok = yt_admin.access_token(local=True)
+        if a.apply:
+            sc = yt_admin.token_scopes(tok)
+            if not any(s.endswith(("/auth/youtube", "/auth/youtube.force-ssl")) for s in sc):
+                print("NG 権限不足: videos.update には youtube.force-ssl が要る")
+                return 2
+        uploads = yt_admin.all_uploads(tok)
+
+    plan, nrev = build_plan(uploads, use_audio=not a.no_audio, state=st)
+    record_plan(st, plan)
+    save_state(st)
+
+    # (2026-10-08 追加) 日次 cron 用: --apply で書き換える物が残っていなければ何も出さずに終わる
+    if a.apply and not a.list and not [r for r in plan["todo"] if r["id"] not in st["done"]]:
+        return 0
+
+    from collections import Counter
+    todo_by = Counter(r["speaker"] for r in plan["todo"])
+    already_by = Counter(r.get("credited_as") for r in plan["already"])
+    print(f"アップロード総数: {len(uploads)}  (キュー照合: 現行2ファイル + post_queue.json の git {nrev} 版)")
+    print(f"書き足し対象(証拠そろい): {len(plan['todo'])}  " +
+          "  ".join(f"{sp}={SPEAKER_NAME[sp]}:{n}" for sp, n in sorted(todo_by.items())))
+    print(f"既に VOICEVOX: あり(触らない): {len(plan['already'])}  " +
+          "  ".join(f"{k}:{n}" for k, n in already_by.most_common()))
+    print(f"  └ うち証拠と食い違う既存クレジット: {len(plan['credited_conflict'])}")
+    print(f"対応付け不能(触らない): {len(plan['unmapped'])}")
+    rc = Counter(re.sub(r"^[^:]+\.mp4: ", "", r["reason"]).split("(")[0].split(":")[0][:40] for r in plan["unmapped"])
+    for k, n in rc.most_common():
+        print(f"    {n:4d}  {k}")
+    print(f"スキップ: {len(plan['skipped'])}")
+    notes = {r["doc_note"] for r in plan["todo"] if r.get("doc_note")}
+    for n in notes:
+        cnt = sum(1 for r in plan["todo"] if r.get("doc_note") == n)
+        print(f"注記({cnt}本): {n}")
+
+    if a.list:
+        rows = plan[a.list]
+        print(f"\n=== {a.list} {len(rows)} 本 ===")
+        for r in rows:
+            extra = f" credited_as={r.get('credited_as')}" if a.list == "credited_conflict" else ""
+            au = ",".join(f"{x.get('cls')}:{x.get('hz')}" for x in r.get("audio", []) or [])
+            print(f"  {r['id']} {r['at'][:10]} sp={r.get('speaker')}{extra} audio=[{au}] {r['title'][:40]}")
+            print(f"      videos={r['videos']} match={r['match']}")
+            print(f"      理由: {r['reason']}")
+        return 0
+
+    if not a.apply:
+        print("\n=== 差分サンプル(説明文の末尾) ===")
+        step = max(1, len(plan["todo"]) // 10)
+        for r in plan["todo"][::step][:10]:
+            au = ",".join(f"{x.get('cls')}:{x.get('hz')}" for x in r.get("audio", []))
+            print(f"--- {r['id']} {r['at'][:10]} {r['videos']} sp={r['speaker']} audio=[{au}]")
+            print(f"    根拠: {', '.join(r['scripts'][:2])} / {r['reason']} / {r.get('evidence')}")
+            print("    BEFORE …" + r["old_tail"].replace("\n", "⏎"))
+            print("    AFTER  …" + r["new_tail"].replace("\n", "⏎"))
+        print("\n(dry-run。書き換えるには --apply [--limit N])")
+        return 0
+
+    targets = [r for r in plan["todo"] if r["id"] not in st["done"]][:a.limit]
+    print(f"\n=== 書き換え {len(targets)} 本(--limit {a.limit}、約 {len(targets) * 52} unit) ===")
+    ok = fail = 0
+    for i, r in enumerate(targets, 1):
+        try:
+            status, msg = apply_one(tok, r)
+        except Exception as e:
+            body = getattr(e, "read", lambda: b"")()
+            msg = (body[:300].decode("utf-8", "replace") if body else "") or str(e)
+            status = "fail"
+            if "quotaExceeded" in msg or "rateLimitExceeded" in msg:
+                print(f"  [{i}/{len(targets)}] クォータ超過で中断: {msg[:120]}")
+                save_state(st)
+                return 1
+        now = dt.datetime.now().isoformat(timespec="seconds")
+        if status == "ok":
+            ok += 1
+            st["done"][r["id"]] = {"at": now, "speaker": r["speaker"], "credit": msg, "videos": r["videos"],
+                                   "scripts": r["scripts"]}
+            st.get("plan", {}).pop(r["id"], None)
+        elif status == "skip":
+            st["skipped"][r["id"]] = {"title": r["title"], "reason": msg, "at": now}
+        else:
+            fail += 1
+            st.setdefault("failed", {})[r["id"]] = {"title": r["title"], "reason": msg, "at": now}
+        print(f"  [{i}/{len(targets)}] {status.upper()} {r['id']} sp={r['speaker']} {msg}")
+        save_state(st)
+    remain = len([r for r in plan["todo"] if r["id"] not in st["done"]])
+    print(f"\n=== 完了: OK {ok} / FAIL {fail} / 残り {remain} ===")
+    return 0 if fail == 0 else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
