@@ -85,9 +85,10 @@ def save(state):
 
 
 def live_version(app_id):
-    """App Store(日本)で今配信中の版。鍵の要らない iTunes Lookup で引く。取れなければ None。"""
+    """App Store(日本)で今配信中の版。鍵の要らない iTunes Lookup で引く。取れなければ None。
+    t= を付けないと Apple 側の古い控えが返り、公開済みの版を見落とす(2026-12-25 CCNA 1.3.0 で実測)。"""
     try:
-        d = json.load(urllib.request.urlopen(f"https://itunes.apple.com/lookup?id={app_id}&country=jp", timeout=20))
+        d = json.load(urllib.request.urlopen(f"https://itunes.apple.com/lookup?id={app_id}&country=jp&t={int(time.time())}", timeout=20))
         return d["results"][0]["version"]
     except Exception:
         return None
