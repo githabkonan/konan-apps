@@ -194,5 +194,40 @@
   "app": "自衛官一般幹部候補生試験対策 幹部候補曹対応",
   "reply": "https://apps.apple.com/jp/app/id6776236258",
   "bridge": "決まりを知ると、仕事の見え方も変わる。幹部候補生の一般教養と専門の対策問題を解けるアプリがあります。"
+ },
+ {
+  "text": "自衛官の給料の仕組み、自衛隊ができてから約70年、大きくは見直されてなかったらしい。来年度の予算案でやっと動く。",
+  "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/19.pdf",
+  "app": "自衛官入隊試験対策",
+  "reply": "https://apps.apple.com/jp/app/id6772919770",
+  "bridge": "これから入る人には、気になる変わり目。入隊試験の国語・数学・英語を練習できるアプリがあります。"
+ },
+ {
+  "text": "戦闘機より輸送機のほうが高いらしい。来年度の予算案だと、F-35Aは1機あたり約268億円、C-2は約364億円。逆だと思ってた。",
+  "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/19.pdf",
+  "app": "自衛官空曹昇任試験対策",
+  "reply": "https://apps.apple.com/jp/app/id6789531149",
+  "bridge": "飛行機の種類が分かると、空の仕事も見えてくる。空曹の筆記対策を1問ずつ解けるアプリがあります。"
+ },
+ {
+  "text": "自衛隊、来年度の予算案で「おとり」を買うらしい。59億円。本物を守るための偽物にも、ちゃんと予算がつくんだな。",
+  "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/19.pdf",
+  "app": "自衛官陸曹昇任試験対策",
+  "reply": "https://apps.apple.com/jp/app/id6774074604",
+  "bridge": "守り方にもいろいろある。陸曹昇任の筆記を4択と○×で練習できるアプリがあります。"
+ },
+ {
+  "text": "潜水艦1隻が1,259億円、補給艦1隻が1,139億円。来年度の予算案の数字。補給艦って、潜水艦とそんなに変わらない値段なんだ。",
+  "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/19.pdf",
+  "app": "自衛官海曹昇任試験対策",
+  "reply": "https://apps.apple.com/jp/app/id6789518576",
+  "bridge": "支える船も、主役の船も海自の仕事。海曹昇任の筆記対策を1問ずつ解けるアプリがあります。"
+ },
+ {
+  "text": "防衛の来年度の予算案に、シッターの活用が入ってた。臨時の託児。子どもの預け先まで考える時代なんだな。",
+  "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/19.pdf",
+  "app": "予備自衛官補 採用試験対策",
+  "reply": "https://apps.apple.com/jp/app/id6778490302",
+  "bridge": "働きながら関わる道もある。予備自衛官補の筆記を科目別に練習できるアプリがあります。"
  }
 ]

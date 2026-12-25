@@ -208,5 +208,40 @@
   "app": "自衛官入隊試験対策",
   "reply": "https://apps.apple.com/jp/app/id6772919770",
   "bridge": "任期制で入るにも、まずは試験から。自衛官の入隊試験を科目ごとに練習できるアプリがあります。"
+ },
+ {
+  "text": "自衛隊の装備の部品を3Dプリンターで作れないか、来年度の予算案で調べるらしい。課題は品質の保証なんだって。",
+  "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/19.pdf",
+  "app": "自衛官陸曹昇任試験対策",
+  "reply": "https://apps.apple.com/jp/app/id6774074604",
+  "bridge": "装備の話から、勉強に戻る。陸曹昇任の筆記を、すきま時間に1問ずつ解けるアプリがあります。"
+ },
+ {
+  "text": "防衛装備の国内生産と、海外への移転と、新しい技術。この3つをまとめて進める独立行政法人ができるらしい。来年度の予算案に656億円。",
+  "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/19.pdf",
+  "app": "自衛官一般幹部候補生試験対策 幹部候補曹対応",
+  "reply": "https://apps.apple.com/jp/app/id6776236258",
+  "bridge": "こういう動きを追うのも、幹部を目指す人の準備。一般教養と専門の対策問題を解けるアプリがあります。"
+ },
+ {
+  "text": "次の戦闘機、日本とイギリスとイタリアで一緒に作ってるんよね。来年度の予算案で2,830億円。打ち合わせは英語なのかな。",
+  "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/19.pdf",
+  "app": "ミリタリー英語トレーナー",
+  "reply": "https://apps.apple.com/jp/app/id6793729335",
+  "bridge": "英語が仕事道具になる場面は多い。無線や号令の英語を声に出して覚えるアプリがあります。"
+ },
+ {
+  "text": "隊舎の建て替え、食事、備品や日用品。自衛官の暮らしと職場をよくするお金が、来年度の予算案で7,481億円らしい。",
+  "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/19.pdf",
+  "app": "自衛官入隊試験対策",
+  "reply": "https://apps.apple.com/jp/app/id6772919770",
+  "bridge": "その隊舎で暮らし始める前に、まず筆記。国語・数学・英語を練習できるアプリがあります。"
+ },
+ {
+  "text": "停泊中の船の仕事を、一部は外の人に頼むらしい。来年度の予算案に入ってた。港にいる時くらい、ゆっくり休めるといいな。",
+  "source": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/19.pdf",
+  "app": "自衛官海曹昇任試験対策",
+  "reply": "https://apps.apple.com/jp/app/id6789518576",
+  "bridge": "休める時間が少しできたら、1問だけ。海曹昇任の筆記を4択と○×で練習できるアプリがあります。"
  }
 ]
