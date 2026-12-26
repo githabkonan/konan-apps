@@ -222,5 +222,40 @@
   "app": "TASK LEVELING",
   "reply": "https://apps.apple.com/jp/app/id6791684373",
   "bridge": "観る側から、少しだけやる側へ。軽い運動も自分のクエストにして進められるアプリがあります。"
+ },
+ {
+  "text": "2100年って、4で割れるのにうるう年じゃないらしい。100で割れて400で割れない年は、ふつうの年になるんだって。",
+  "source": "https://www.nao.ac.jp/faq/a0306.html",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "1年の長さは変えられないけど、使い方は決められる。毎日の用事を経験値に変えていくアプリがあります。"
+ },
+ {
+  "text": "大昔のローマの暦、最初は月が10個しかなかったとされてる。冬は農業をしないから、日付ごと無し。思い切りがすごい。",
+  "source": "https://www.nao.ac.jp/faq/a0308.html",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "日付があるから、続いた日も数えられる。決めたことをこなしてキャラを育てるアプリがあります。"
+ },
+ {
+  "text": "祝日がひとつもない月、6月と12月だけなんよね。法律に並んでる16個を数えたら、ほんとにそこだけ空いてた。",
+  "source": "https://laws.e-gov.go.jp/law/323AC1000000178",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "祝日のない月は、小さい区切りを自分で作るといい。タスクを終えるたびにレベルが上がっていくアプリがあります。"
+ },
+ {
+  "text": "日本の時刻が東経135度に合わせて決まったの、明治21年の元日からなんだって。みんなが同じ時計で動き出して、まだ140年たってない。",
+  "source": "https://laws.e-gov.go.jp/law/119IO0000000051",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "同じ24時間でも、ひとつ決めておくと進み方が違う。今日やることを登録して、こなすと強くなるアプリがあります。"
+ },
+ {
+  "text": "仕事の休憩、6時間を超えたら45分、8時間を超えたら1時間は必要って法律で決まってる。ちょうど6時間だと、無しでも違反じゃないらしい。",
+  "source": "https://laws.e-gov.go.jp/law/322AC0000000049",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "休憩の5分で終わる用事も、数えれば前に進んでる。小さなタスクから経験値がたまるアプリがあります。"
  }
 ]

@@ -222,5 +222,40 @@
   "app": "TASK LEVELING",
   "reply": "https://apps.apple.com/jp/app/id6791684373",
   "bridge": "行きたい場所は、書いておかないと忘れる。やりたいことを登録して、クエストみたいに進めるアプリがあります。"
+ },
+ {
+  "text": "有給を実際に使った日数、1人平均12.3日らしい。もらった分の68.5%で、1984年以降でいちばん高い。それでも3割は残ってる。",
+  "source": "https://www.mhlw.go.jp/toukei/itiran/roudou/jikan/syurou/26/dl/gaikyou.pdf",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "休みは、やることを先に決めると取りやすい。やりたいことをクエストにして片づけていくアプリがあります。"
+ },
+ {
+  "text": "会社の年間休日って、1社平均で113.2日なんだって。1年の3割くらいは休み。そんなに休んでる気がしないのはなんでだろう。",
+  "source": "https://www.mhlw.go.jp/toukei/itiran/roudou/jikan/syurou/26/dl/gaikyou.pdf",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "休みの日の1時間だけ、自分の用事に使ってみる。終わらせると経験値が入るアプリがあります。"
+ },
+ {
+  "text": "週休3日の会社、増えてる気がしてたけど、国の調査だと0.7%だった。1,000社あって7社。まだだいぶ遠い。",
+  "source": "https://www.mhlw.go.jp/toukei/itiran/roudou/jikan/syurou/26/dl/gaikyou.pdf",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "休みが増えるのを待つより、今日の15分を決めるほうが早い。自分で決めたタスクでキャラが育つアプリがあります。"
+ },
+ {
+  "text": "完全週休2日の会社、75.8%らしい。30人以上の会社の調査で、4社に1社はまだ違う。土日休みって、当たり前じゃないんだな。",
+  "source": "https://www.mhlw.go.jp/toukei/itiran/roudou/jikan/syurou/26/dl/gaikyou.pdf",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "休みの形は人それぞれ。自分の予定に合わせてやることを登録して、レベルを上げていくアプリがあります。"
+ },
+ {
+  "text": "1日の決まった労働時間、会社の平均は7時間47分。8時間より13分短い。その13分、どこに消えてるんだろう。",
+  "source": "https://www.mhlw.go.jp/toukei/itiran/roudou/jikan/syurou/26/dl/gaikyou.pdf",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "13分あれば、ひとつは片づく。短い用事でもこなすたびにステータスが伸びるアプリがあります。"
  }
 ]
