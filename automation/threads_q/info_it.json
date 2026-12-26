@@ -273,5 +273,40 @@
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
   "bridge": "例の番号だと分かると、説明が急に読みやすい。IPv6の計算も練習できるCCNAアプリがあります。"
+ },
+ {
+  "text": "無線局は、免許の記録にある周波数しか使えない。でも遭難した時の通信だけは例外。命がかかったら、決まりのほうが道をあける。",
+  "source": "https://laws.e-gov.go.jp/law/325AC0000000131",
+  "app": "一陸技 試験対策",
+  "reply": "https://apps.apple.com/jp/app/id6798504295",
+  "bridge": "例外が出てくる条文は、問題になりやすい。一陸技の法規も科目ごとに解けるアプリがあります。"
+ },
+ {
+  "text": "無限の数のサルにタイプライターを打たせて、シェイクスピアが書けたか調べる。そのための通信の決まりが、本当に公開されてる。",
+  "source": "https://www.rfc-editor.org/rfc/rfc2795.txt",
+  "app": "CCNA試験対策 200-301",
+  "reply": "https://apps.apple.com/jp/app/id6808085723",
+  "bridge": "笑える文書も、作りは本物そっくり。通信の決まりごとを基礎から読めるCCNAの教材アプリがあります。"
+ },
+ {
+  "text": "通信の仕事で知った他人の秘密は、辞めたあとも守る決まり。電気通信事業法の、かなり最初のほうに書いてある。",
+  "source": "https://laws.e-gov.go.jp/law/359AC0000000086",
+  "app": "工事担任者 DD第1種 試験対策",
+  "reply": "https://apps.apple.com/jp/app/id6824047217",
+  "bridge": "条文は、前のほうから大事なことが並ぶ。工事担任者の問題を科目ごとに練習できるアプリがあります。"
+ },
+ {
+  "text": "説明書でよく見る「example.com」、例に使うために取ってあるアドレスなんだって。1999年からずっと、例のためだけにある。",
+  "source": "https://www.rfc-editor.org/rfc/rfc2606.txt",
+  "app": "CCNA試験対策 200-301",
+  "reply": "https://apps.apple.com/jp/app/id6808085723",
+  "bridge": "見慣れた文字の意味が分かると、少し楽しい。用語をまるごと検索できるCCNAの教材アプリがあります。"
+ },
+ {
+  "text": "動画や通話でよく使われるUDPって仕組み、1980年に出た説明書はたったの3ページ。短いのに、今も現役。",
+  "source": "https://www.rfc-editor.org/rfc/rfc768.txt",
+  "app": "CCNA試験対策 200-301",
+  "reply": "https://apps.apple.com/jp/app/id6808085723",
+  "bridge": "短い仕組みから順に押さえると、全体が見えてくる。計算ドリルもついたCCNAアプリがあります。"
  }
 ]
