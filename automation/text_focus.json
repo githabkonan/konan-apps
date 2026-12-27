@@ -1,16 +1,18 @@
 {
- "updated": "2026-12-27T05:40",
- "since": "2026-12-20",
- "total_jpy": 3640,
+ "updated": "2026-12-28T05:40",
+ "since": "2026-12-21",
+ "total_jpy": 4590,
  "app": null,
- "share": 0.701,
+ "share": 0.556,
  "slots": 0,
  "by_app": {
   "?jsdf-rikuso-shiken-001": 2550,
-  "ワンライフ：80億分の1の人生": 680,
-  "?sololevel-001": 410,
+  "ワンライフ：80億分の1の人生": 2040,
   "?keiei-the-beginning-001": 0,
   "?fiveminutes001": 0,
-  "?JSDF-KANBU-01": 0
+  "?JSDF-KANBU-01": 0,
+  "?milchugo-001": 0,
+  "CCNA試験対策 200-301": 0,
+  "?unkankamotsu_ios_20260728": 0
  }
 }
