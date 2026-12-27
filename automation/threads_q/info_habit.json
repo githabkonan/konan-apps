@@ -257,5 +257,40 @@
   "app": "TASK LEVELING",
   "reply": "https://apps.apple.com/jp/app/id6791684373",
   "bridge": "休憩の5分で終わる用事も、数えれば前に進んでる。小さなタスクから経験値がたまるアプリがあります。"
+ },
+ {
+  "text": "春分の日って、昼と夜がぴったり同じ長さだと思ってた。2020年の東京だと、昼のほうが16分長かったらしい。",
+  "source": "https://www.nao.ac.jp/faq/a0303.html",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "16分あれば、本も数ページ読める。短い用事をこなすたびに経験値がたまるアプリがあります。"
+ },
+ {
+  "text": "旧暦には、1年が13か月ある年があったらしい。季節とのずれを直すために、ひと月まるごと足す。19年に7回くらい。",
+  "source": "https://www.nao.ac.jp/faq/a0304.html",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "ひと月増えなくても、今日の1つは増やせる。毎日の用事をクエストにして進めるアプリがあります。"
+ },
+ {
+  "text": "こどもの日って、法律には「母に感謝する」とも書いてあるらしい。子どもの幸せを願って、お母さんにもありがとうを言う日。",
+  "source": "https://laws.e-gov.go.jp/law/323AC1000000178",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "ありがとうの電話も、後回しにしがちな用事のひとつ。やることを登録して、終えるとキャラが育つアプリがあります。"
+ },
+ {
+  "text": "春分の日と秋分の日、正式に決まるのは前の年の2月らしい。官報に載るまでは、カレンダーの日付もまだ予定なんだって。",
+  "source": "https://www.nao.ac.jp/faq/a0301.html",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "先の予定は変わっても、今日やることは今日決められる。ひとつ終えるごとに強くなるアプリがあります。"
+ },
+ {
+  "text": "日の出って、東へ経度が1度進むごとに4分早くなるらしい。同じ日本の朝でも、始まる時間はけっこうばらばら。",
+  "source": "https://www.nao.ac.jp/faq/a0101.html",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "朝の始まりは、自分で決めたひとつから。起きてすぐの用事も経験値になるアプリがあります。"
  }
 ]
