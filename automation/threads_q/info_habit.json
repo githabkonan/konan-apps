@@ -292,5 +292,40 @@
   "app": "TASK LEVELING",
   "reply": "https://apps.apple.com/jp/app/id6791684373",
   "bridge": "朝の始まりは、自分で決めたひとつから。起きてすぐの用事も経験値になるアプリがあります。"
+ },
+ {
+  "text": "2月だけ28日しかないの、大昔のローマで2月が1年の最後の月だったからなんだって。しわ寄せが最後にくるの、今と変わらない。",
+  "source": "https://www.nao.ac.jp/faq/a0308.html",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "しわ寄せがくる前に、今日のうちにひとつ。やることを登録して、終えるとステータスが伸びるアプリがあります。"
+ },
+ {
+  "text": "日が沈んでからも30分くらいは、明かりなしで外のことができる明るさが残るらしい。日本での目安。あの時間の空、けっこう好き。",
+  "source": "https://www.nao.ac.jp/faq/a0102.html",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "暗くなる前の30分で、ひとつ片づける。散歩も買い物もクエストにして進められるアプリがあります。"
+ },
+ {
+  "text": "地球の回転、長い目で見ると遅くなってるらしい。このペースがずっと続いたとして、1日が25時間になるのは1億8千万年後。待てない。",
+  "source": "https://www.nao.ac.jp/faq/a0404.html",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "増えるのを待つより、今日の24時間から。決めた用事をこなすとキャラが強くなるアプリがあります。"
+ },
+ {
+  "text": "カレンダーの「月齢」に小数がつくの、その日の正午で数えてるかららしい。新月になった瞬間から、お昼までに何日たったか。細かい。",
+  "source": "https://www.nao.ac.jp/faq/a0204.html",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "細かく数えると、進んだのが分かる。小さな用事の積み重ねがレベルで見えるアプリがあります。"
+ },
+ {
+  "text": "仕事中でも、投票に行く時間がほしいと言われたら、会社は断っちゃいけない。法律に書いてある。時刻をずらすのはいいらしい。",
+  "source": "https://laws.e-gov.go.jp/law/322AC0000000049",
+  "app": "TASK LEVELING",
+  "reply": "https://apps.apple.com/jp/app/id6791684373",
+  "bridge": "行くと決めた用事は、先に予定へ入れておく。終わらせるたびに経験値がたまっていくアプリがあります。"
  }
 ]
