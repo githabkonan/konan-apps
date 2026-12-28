@@ -49,6 +49,18 @@ def publish(uid, tok, text, reply_to=None):
     return call(f"{uid}/threads_publish", {"creation_id": cid, "access_token": tok})["id"]
 
 
+def waiting_reauth(a, msg, now):
+    """本人の再許可待ちと分かっている鍵切れか(threads_accounts.json の reauth_since から14日間だけ True)。
+
+    2026-12-29: 1アカの鍵切れで run が毎回赤になり、他の工程が壊れても見分けが付かなかった。
+    投稿は毎回試すので、鍵が直れば何も触らず再開する。14日を過ぎるか、鍵切れ以外の失敗なら赤に戻す。
+    """
+    since = a.get("reauth_since")
+    if not since or "Session has expired" not in msg:
+        return False
+    return 0 <= (now.date() - datetime.date.fromisoformat(since)).days <= 14
+
+
 PT = "128934847"                           # App Store Connect の provider ID(キャンペーンリンク用)
 
 
@@ -218,7 +230,10 @@ def main():
             if len(q) - n - 1 <= STOCK_WARN:
                 print(f"::warning::{key}: {s['queue']} の残りが {len(q) - n - 1} 本")
         except Exception as e:
-            errors.append(f"{key}: {str(e)[:200]}")
+            if waiting_reauth(a, str(e), now):
+                print(f"::warning::{key}: 鍵切れ・再許可待ち({a['reauth_since']} から)。他のアカウントは続行")
+            else:
+                errors.append(f"{key}: {str(e)[:200]}")
         finally:
             save(state)
     for e in errors:
