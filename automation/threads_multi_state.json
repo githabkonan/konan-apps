@@ -1,13 +1,13 @@
 {
  "saku": {
   "q": {
-   "threads_q/jsdf.json": 19,
+   "threads_q/jsdf.json": 20,
    "threads_q/info_jsdf.json": 19
   },
   "done": {
    "7": "2026-12-16",
    "19": "2026-12-15",
-   "18": "2026-12-27",
+   "18": "2026-12-28",
    "6": "2026-12-28"
   },
   "log": [
@@ -276,6 +276,13 @@
     "pid": "18056366207825945",
     "queue": "threads_q/info_jsdf.json",
     "i": 18
+   },
+   {
+    "date": "2026-12-28",
+    "slot": "18",
+    "pid": "18038666333913912",
+    "queue": "threads_q/jsdf.json",
+    "i": 19
    }
   ]
  },
@@ -561,13 +568,13 @@
  },
  "uf": {
   "q": {
-   "threads_q/habit.json": 19,
+   "threads_q/habit.json": 20,
    "threads_q/info_habit.json": 19
   },
   "done": {
    "7": "2026-12-16",
    "19": "2026-12-15",
-   "18": "2026-12-27",
+   "18": "2026-12-28",
    "6": "2026-12-28"
   },
   "log": [
@@ -836,18 +843,25 @@
     "pid": "18005908089050036",
     "queue": "threads_q/info_habit.json",
     "i": 18
+   },
+   {
+    "date": "2026-12-28",
+    "slot": "18",
+    "pid": "17934254946433200",
+    "queue": "threads_q/habit.json",
+    "i": 19
    }
   ]
  },
  "quan": {
   "q": {
-   "threads_q/lang.json": 19,
+   "threads_q/lang.json": 20,
    "threads_q/info_lang.json": 19
   },
   "done": {
    "7": "2026-12-16",
    "19": "2026-12-15",
-   "18": "2026-12-27",
+   "18": "2026-12-28",
    "6": "2026-12-28"
   },
   "log": [
@@ -1116,18 +1130,32 @@
     "pid": "17921098467471146",
     "queue": "threads_q/info_lang.json",
     "i": 18
+   },
+   {
+    "date": "2026-12-28",
+    "slot": "18",
+    "pid": "18461684149124181",
+    "queue": "threads_q/lang.json",
+    "i": 19
    }
-  ]
+  ],
+  "pending_reply": {
+   "pid": "18461684149124181",
+   "url": "https://apps.apple.com/jp/app/id6845566082?pt=128934847&ct=th_quan&mt=8",
+   "bridge": "数分のために、言いたい英文を丸ごと入れておきたい時がある。文章を少しずつ隠しながら覚えられるアプリがあります。",
+   "tries": 1,
+   "bridge_pid": "18395588287226184"
+  }
  },
  "health": {
   "q": {
-   "threads_q/health.json": 19,
+   "threads_q/health.json": 20,
    "threads_q/info_health.json": 19
   },
   "done": {
    "7": "2026-12-16",
    "19": "2026-12-15",
-   "18": "2026-12-27",
+   "18": "2026-12-28",
    "6": "2026-12-28"
   },
   "log": [
@@ -1396,18 +1424,25 @@
     "pid": "18362688514172707",
     "queue": "threads_q/info_health.json",
     "i": 18
+   },
+   {
+    "date": "2026-12-28",
+    "slot": "18",
+    "pid": "18112876450965601",
+    "queue": "threads_q/health.json",
+    "i": 19
    }
   ]
  },
  "it": {
   "q": {
-   "threads_q/it.json": 20,
+   "threads_q/it.json": 21,
    "threads_q/info_it.json": 19
   },
   "done": {
    "7": "2026-12-16",
    "19": "2026-12-15",
-   "18": "2026-12-27",
+   "18": "2026-12-28",
    "6": "2026-12-28"
   },
   "log": [
@@ -1683,6 +1718,13 @@
     "pid": "17967448775999574",
     "queue": "threads_q/info_it.json",
     "i": 18
+   },
+   {
+    "date": "2026-12-28",
+    "slot": "18",
+    "pid": "18123068287816026",
+    "queue": "threads_q/it.json",
+    "i": 20
    }
   ]
  },
