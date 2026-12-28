@@ -1138,14 +1138,7 @@
     "queue": "threads_q/lang.json",
     "i": 19
    }
-  ],
-  "pending_reply": {
-   "pid": "18461684149124181",
-   "url": "https://apps.apple.com/jp/app/id6845566082?pt=128934847&ct=th_quan&mt=8",
-   "bridge": "数分のために、言いたい英文を丸ごと入れておきたい時がある。文章を少しずつ隠しながら覚えられるアプリがあります。",
-   "tries": 4,
-   "bridge_pid": "18395588287226184"
-  }
+  ]
  },
  "health": {
   "q": {
