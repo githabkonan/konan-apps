@@ -1,0 +1,284 @@
+{
+ "note": "2026-12-29 konan の割当(quan=ひた単・韓国語 / kazuya=CCNA・電工ライフ)に合わせて順番から外した未投稿の原稿。消していない。",
+ "info_it.json": [
+  {
+   "text": "一陸技の申し込み、受付月の1日から20日までなんよね。土日でも関係なく20日で締め切り。1月の試験の受付は11月だった。",
+   "source": "https://www.nichimu.or.jp/vc-files/kshiken/pdf/R81001_riku.pdf",
+   "app": "一陸技 試験対策",
+   "reply": "https://apps.apple.com/jp/app/id6798504295",
+   "bridge": "次の受付までに、1科目ずつ。4択で解いてその場で解説が出る一陸技のアプリがあります。"
+  },
+  {
+   "text": "工事担任者の過去問、公式サイトに問題と正答がそのまま載ってるんよね。受験勉強に使うなら許可も使用料もいらないって書いてある。",
+   "source": "https://www.dekyo.or.jp/shiken/charge/exam",
+   "app": "工事担任者 DD第1種 試験対策",
+   "reply": "https://apps.apple.com/jp/app/id6824047217",
+   "bridge": "過去問のあとに、もう少し数を解きたい時に。科目ごとに10問ずつ演習できる工事担任者のアプリがあります。"
+  },
+  {
+   "text": "一陸技の申請、顔写真の登録がいるんよね。帽子なし・背景なしで、撮って4カ月以内のもの。受験票は試験の約1カ月前にメールで届く。",
+   "source": "https://www.nichimu.or.jp/vc-files/kshiken/pdf/R81001_riku.pdf",
+   "app": "一陸技 試験対策",
+   "reply": "https://apps.apple.com/jp/app/id6798504295",
+   "bridge": "受験票が届く頃に慌てないように。間違えた問題だけ解き直せる一陸技のアプリがあります。"
+  },
+  {
+   "text": "工事担任者の試験、全科目が免除になる人でも手数料は9,400円かかる。普通に受けると1級は14,600円、2級は9,800円。",
+   "source": "https://laws.e-gov.go.jp/law/360M50001000028",
+   "app": "工事担任者 DD第1種 試験対策",
+   "reply": "https://apps.apple.com/jp/app/id6824047217",
+   "bridge": "受けるなら1回で決めたい。40分の時間付き模試で本番の感覚をつかめる工事担任者のアプリがあります。"
+  },
+  {
+   "text": "一陸技の申し込み、受付は20日までで、支払いの期限は22日。払い忘れると申請ごと無効になるんよね。申し込んで安心しちゃだめなやつ。",
+   "source": "https://www.nichimu.or.jp/vc-files/kshiken/pdf/R81001_riku.pdf",
+   "app": "一陸技 試験対策",
+   "reply": "https://apps.apple.com/jp/app/id6798504295",
+   "bridge": "手続きが済んだら、あとは解くだけ。4科目を分けて、残りの科目だけ集中できる一陸技のアプリがあります。"
+  },
+  {
+   "text": "一陸技か二陸技を持ってると、工事担任者の「電気通信技術の基礎」が免除になるんだって。申請は必要。資格どうし、意外とつながってる。",
+   "source": "https://laws.e-gov.go.jp/law/360M50001000028",
+   "app": "工事担任者 DD第1種 試験対策",
+   "reply": "https://apps.apple.com/jp/app/id6824047217",
+   "bridge": "残った科目だけ、しっかりやればいい。科目と分野を選んで10問ずつ解ける工事担任者のアプリがあります。"
+  },
+  {
+   "text": "ラジオを聞くだけの設備は、法律だと「無線局」に入らないんよね。受信だけのものは除く、って定義に書いてある。",
+   "source": "https://laws.e-gov.go.jp/law/325AC0000000131",
+   "app": "一陸技 試験対策",
+   "reply": "https://apps.apple.com/jp/app/id6798504295",
+   "bridge": "定義の「ただし」は、読み飛ばしがち。一陸技の法規を4択で確かめられるアプリがあります。"
+  },
+  {
+   "text": "他人あての無線がたまたま聞こえても、中身を人に話すのはだめらしい。電波法の「秘密の保護」。聞こえちゃった側にも決まりがある。",
+   "source": "https://laws.e-gov.go.jp/law/325AC0000000131",
+   "app": "一陸技 試験対策",
+   "reply": "https://apps.apple.com/jp/app/id6798504295",
+   "bridge": "身近な場面に置きかえると、条文は残りやすい。一陸技の対策問題を科目ごとに解けるアプリがあります。"
+  },
+  {
+   "text": "無線局は、免許の記録にある周波数しか使えない。でも遭難した時の通信だけは例外。命がかかったら、決まりのほうが道をあける。",
+   "source": "https://laws.e-gov.go.jp/law/325AC0000000131",
+   "app": "一陸技 試験対策",
+   "reply": "https://apps.apple.com/jp/app/id6798504295",
+   "bridge": "例外が出てくる条文は、問題になりやすい。一陸技の法規も科目ごとに解けるアプリがあります。"
+  },
+  {
+   "text": "通信の仕事で知った他人の秘密は、辞めたあとも守る決まり。電気通信事業法の、かなり最初のほうに書いてある。",
+   "source": "https://laws.e-gov.go.jp/law/359AC0000000086",
+   "app": "工事担任者 DD第1種 試験対策",
+   "reply": "https://apps.apple.com/jp/app/id6824047217",
+   "bridge": "条文は、前のほうから大事なことが並ぶ。工事担任者の問題を科目ごとに練習できるアプリがあります。"
+  },
+  {
+   "text": "無線機を試しに動かす時は、本物のアンテナじゃなく、代わりの回路をなるべく使う決まり。練習の電波で迷惑をかけないため、なのかな。",
+   "source": "https://laws.e-gov.go.jp/law/325AC0000000131",
+   "app": "一陸技 試験対策",
+   "reply": "https://apps.apple.com/jp/app/id6798504295",
+   "bridge": "理由を想像すると、条文は頭に残りやすい。一陸技の法規も科目ごとに解けるアプリがあります。"
+  },
+  {
+   "text": "家の回線に機器をつないだら、原則は通信会社の検査がいる。でも、基準に合うマーク付きの機器なら省ける。あの小さいマーク、働き者。",
+   "source": "https://laws.e-gov.go.jp/law/359AC0000000086",
+   "app": "工事担任者 DD第1種 試験対策",
+   "reply": "https://apps.apple.com/jp/app/id6824047217",
+   "bridge": "マークの意味も、つなぐ仕事の基本。科目と分野を選んで解ける工事担任者のアプリがあります。"
+  }
+ ],
+ "it.json": [
+  {
+   "text": "工事担任者の11月の試験、申し込んだ4,702人のうち実際に受けたのは3,751人。951人は受けてない。だいたい5人に1人。申し込んだだけで終わる人、意外と多い。",
+   "source": "https://www.dekyo.or.jp/shiken/assets/files/articles/370/files3706b10eae639737.pdf",
+   "app": "工事担任者 DD第1種 試験対策",
+   "reply": "https://apps.apple.com/jp/app/id6824047217",
+   "bridge": "まずは当日、席に座れるところまで続けたい。工事担任者の対策問題をスマホで解けるアプリがあります。"
+  },
+  {
+   "text": "工事担任者の1級、11月はアナログが合格率32.8%でデジタルが12.9%。同じ1級なのに2倍以上の差がついた。受けた人数はデジタルのほうが4倍以上多い。",
+   "source": "https://www.dekyo.or.jp/shiken/assets/files/articles/370/files3706b10eae639737.pdf",
+   "app": "工事担任者 DD第1種 試験対策",
+   "reply": "https://apps.apple.com/jp/app/id6824047217",
+   "bridge": "デジタルの1級を狙うなら、問題に慣れる時間がほしい。DD第1種の対策問題を解けるアプリがあります。"
+  },
+  {
+   "text": "工事担任者って、試験に受かっただけだと資格者証は届かないんよね。原則3カ月以内に自分で申請する決まり。受かって満足しちゃうと危ない。",
+   "source": "https://laws.e-gov.go.jp/law/360M50001000028",
+   "app": "工事担任者 DD第1種 試験対策",
+   "reply": "https://apps.apple.com/jp/app/id6824047217",
+   "bridge": "申請の心配は、受かってからでいい。工事担任者の対策問題をスマホで解けるアプリがあります。"
+  },
+  {
+   "text": "一陸技の試験地、転勤とかやむを得ない事情なら変更を相談できるらしい。連絡は試験日の10日前まで。1月に受ける人はもうすぐ。",
+   "source": "https://www.nichimu.or.jp/vc-files/kshiken/pdf/R81001_riku.pdf",
+   "app": "一陸技 試験対策",
+   "reply": "https://apps.apple.com/jp/app/id6798504295",
+   "bridge": "場所が決まったら、残りは中身。一陸技の4科目を4択で練習できるアプリがあります。"
+  },
+  {
+   "text": "工事担任者には、試験のほかに養成課程って道もある。総合通信だと授業が465時間以上。1日3時間でも155日。なかなかの長さ。",
+   "source": "https://laws.e-gov.go.jp/law/360M50001000028",
+   "app": "工事担任者 DD第1種 試験対策",
+   "reply": "https://apps.apple.com/jp/app/id6824047217",
+   "bridge": "独学なら、すきま時間の使い方しだい。科目と分野を選んで10問ずつ解ける工事担任者のアプリがあります。"
+  },
+  {
+   "text": "法律でいう「電波」、300万メガヘルツ以下って決まってるんよね。上は決まってるのに、下の線は書いてない。",
+   "source": "https://laws.e-gov.go.jp/law/325AC0000000131",
+   "app": "一陸技 試験対策",
+   "reply": "https://apps.apple.com/jp/app/id6798504295",
+   "bridge": "条文は、細かい数字ほど問われやすい。法規も含めて4科目を練習できる一陸技のアプリがあります。"
+  },
+  {
+   "text": "海で遭難の無線を受けた海岸局や船は、ほかの通信を全部後回しにして、すぐ応答する決まり。電波法にそう書いてある。",
+   "source": "https://laws.e-gov.go.jp/law/325AC0000000131",
+   "app": "一陸技 試験対策",
+   "reply": "https://apps.apple.com/jp/app/id6798504295",
+   "bridge": "こういう順番の決まりも、法規の範囲。残りの科目だけ集中して解ける一陸技のアプリがあります。"
+  },
+  {
+   "text": "工事担任者の仕事、法律に「誠実に行わなければならない」って書いてあるんよね。技術の話の中に、急に心がけが出てくる。",
+   "source": "https://laws.e-gov.go.jp/law/359AC0000000086",
+   "app": "工事担任者 DD第1種 試験対策",
+   "reply": "https://apps.apple.com/jp/app/id6824047217",
+   "bridge": "条文は、一度読むと問題が解きやすい。科目と分野を選んで解ける工事担任者のアプリがあります。"
+  },
+  {
+   "text": "無線局の免許は、長くても5年ごとに取り直し。でも、船や飛行機に積むことが義務の無線は、期限なし。命綱は別あつかい。",
+   "source": "https://laws.e-gov.go.jp/law/325AC0000000131",
+   "app": "一陸技 試験対策",
+   "reply": "https://apps.apple.com/jp/app/id6798504295",
+   "bridge": "期限の数字は、法規でよく混ざるところ。一陸技の4科目を4択で練習できるアプリがあります。"
+  },
+  {
+   "text": "大きな災害のとき、通信会社は救援や復旧の連絡を優先して通す決まり。天災や事変の時の話として、法律に書いてある。",
+   "source": "https://laws.e-gov.go.jp/law/359AC0000000086",
+   "app": "工事担任者 DD第1種 試験対策",
+   "reply": "https://apps.apple.com/jp/app/id6824047217",
+   "bridge": "つながって当たり前を支える仕事。科目と分野を選んで10問ずつ解ける工事担任者のアプリがあります。"
+  },
+  {
+   "text": "船が遭難してないのに、無線でうその遭難信号を出すと、3か月以上10年以下の拘禁刑。いたずらじゃ済まない重さ。",
+   "source": "https://laws.e-gov.go.jp/law/325AC0000000131",
+   "app": "一陸技 試験対策",
+   "reply": "https://apps.apple.com/jp/app/id6798504295",
+   "bridge": "罰則の数字も、法規の範囲。残りの科目だけ集中して解ける一陸技のアプリがあります。"
+  },
+  {
+   "text": "海の無線を受ける陸の「海岸局」は、原則いつでも動かしておく決まり。真夜中でも、誰かが海の声を聞いてるんだな。",
+   "source": "https://laws.e-gov.go.jp/law/325AC0000000131",
+   "app": "一陸技 試験対策",
+   "reply": "https://apps.apple.com/jp/app/id6798504295",
+   "bridge": "こういう運用の決まりも、法規で問われる範囲。一陸技の4科目を4択で練習できるアプリがあります。"
+  },
+  {
+   "text": "通信会社が扱う通信は、検閲してはならない。電気通信事業法の3条に、たった1文で書いてある。短いほど強く見える。",
+   "source": "https://laws.e-gov.go.jp/law/359AC0000000086",
+   "app": "工事担任者 DD第1種 試験対策",
+   "reply": "https://apps.apple.com/jp/app/id6824047217",
+   "bridge": "短い条文から読むと、法規もとっつきやすい。工事担任者の問題を科目ごとに練習できるアプリがあります。"
+  }
+ ],
+ "info_lang.json": [
+  {
+   "text": "英検2級になると、一次試験の読む・書くだけで85分ある。準2級は80分。5分しか違わないのに、中身は高校卒業レベル。",
+   "reply": "https://apps.apple.com/jp/app/id6845566082",
+   "app": "レベル10 丸暗記トレーナー",
+   "source": "https://www.eiken.or.jp/eiken/exam/grade_2/",
+   "bridge": "英作文は、型になる文を丸ごと持っていると書きやすい。貼り付けた文章を10段階で隠して覚えられるアプリがあります。"
+  },
+  {
+   "text": "アメリカ憲法の書き出しの「We the People」、ピリオドが来るまで52語ある。まるごと1文。読み上げる人、どこで息継ぎするんだろう。",
+   "source": "https://www.archives.gov/founding-docs/constitution-transcript",
+   "app": "レベル10 丸暗記トレーナー",
+   "reply": "https://apps.apple.com/jp/app/id6845566082",
+   "bridge": "52語の1文でも、少しずつ隠していけば頭に残る。好きな英文を貼り付けて10段階で覚えるアプリがあります。"
+  },
+  {
+   "text": "世界人権宣言の第3条、英語だとたったの11語。命と自由と安全の権利を、1行で言い切ってる。大事なことほど短い。",
+   "source": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+   "app": "レベル10 丸暗記トレーナー",
+   "reply": "https://apps.apple.com/jp/app/id6845566082",
+   "bridge": "11語なら今日中に覚えられそう。英文を貼り付けて、レベル1から10まで少しずつ隠していけるアプリがあります。"
+  },
+  {
+   "text": "アメリカの独立宣言、「He has」が17回も出てくる。イギリス国王がやったことを、ひたすら並べて訴えてる。怒りの箇条書き。",
+   "source": "https://www.archives.gov/founding-docs/declaration-transcript",
+   "app": "レベル10 丸暗記トレーナー",
+   "reply": "https://apps.apple.com/jp/app/id6845566082",
+   "bridge": "同じ形のくり返しは、覚える側にはありがたい。英文を少しずつ隠しながら覚えるアプリがあります。"
+  },
+  {
+   "text": "世界人権宣言には「休む権利」がある。第24条。定期的な有給の休みまで、ちゃんと英文に書いてある。1948年の文章だよ、これ。",
+   "source": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+   "app": "レベル10 丸暗記トレーナー",
+   "reply": "https://apps.apple.com/jp/app/id6845566082",
+   "bridge": "好きな条文なら、英語でも覚える気になる。英文をレベル1から10まで少しずつ隠していけるアプリがあります。"
+  },
+  {
+   "text": "無線で使う「アルファ」と「ジュリエット」、つづりはAlfaとJuliett。辞書で見るのとちょっと違う。最初は打ち間違いかと思った。",
+   "source": "https://www.nato.int/cps/en/natohq/declassified_136216.htm",
+   "app": "ミリタリー英語トレーナー",
+   "reply": "https://apps.apple.com/jp/app/id6793729335",
+   "bridge": "つづりより先に、声で覚えたい言葉。無線や号令の英語を声に出して練習できるアプリがあります。"
+  },
+  {
+   "text": "アメリカ憲法を話し合った会議、最年長はフランクリンの81歳で、最年少は26歳だったらしい。55歳差で文章を練るの、大変そう。",
+   "source": "https://www.archives.gov/founding-docs/constitution-q-and-a",
+   "app": "レベル10 丸暗記トレーナー",
+   "reply": "https://apps.apple.com/jp/app/id6845566082",
+   "bridge": "みんなで練った文章は、一文だけでも覚えがいがある。英文をレベル1から10まで少しずつ隠していけるアプリがあります。"
+  }
+ ],
+ "lang.json": [
+  {
+   "text": "アメリカ大統領の就任の宣誓、英語でたった35語なんだって。しかも文面が憲法にそのまま載ってる。もっと長いと思ってた。",
+   "source": "https://www.archives.gov/founding-docs/constitution-transcript",
+   "app": "レベル10 丸暗記トレーナー",
+   "reply": "https://apps.apple.com/jp/app/id6845566082",
+   "bridge": "35語でも、丸ごと言うのは意外とむずかしい。英文を10段階で少しずつ隠して覚えるアプリがあります。"
+  },
+  {
+   "text": "リンカーンのゲティスバーグ演説、数えてみたら英語で270語くらいしかなかった。歴史に残るスピーチって、案外短い。",
+   "source": "https://www.abrahamlincolnonline.org/lincoln/speeches/gettysburg.htm",
+   "app": "レベル10 丸暗記トレーナー",
+   "reply": "https://apps.apple.com/jp/app/id6845566082",
+   "bridge": "この長さなら、丸暗記に挑戦したくなる。スピーチや条文を少しずつ隠して覚えるアプリがあります。"
+  },
+  {
+   "text": "アメリカ大統領の就任演説、ワシントンの2期目は英語でたったの135語。1分ちょっとで終わる。朝礼より短い。",
+   "source": "https://avalon.law.yale.edu/18th_century/wash2.asp",
+   "app": "レベル10 丸暗記トレーナー",
+   "reply": "https://apps.apple.com/jp/app/id6845566082",
+   "bridge": "135語なら、覚えて言えたらちょっとかっこいい。英文を貼り付けて、少しずつ隠しながら覚えるアプリがあります。"
+  },
+  {
+   "text": "アメリカの独立宣言、本文を数えたら英語で1,320語だった。国をひとつ始める文章にしては、思ったより短い。",
+   "source": "https://www.archives.gov/founding-docs/declaration-transcript",
+   "app": "レベル10 丸暗記トレーナー",
+   "reply": "https://apps.apple.com/jp/app/id6845566082",
+   "bridge": "全部は無理でも、書き出しの一文なら覚えられそう。英文を貼り付けて少しずつ隠していくアプリがあります。"
+  },
+  {
+   "text": "アメリカ憲法の修正第1条、英語で45語しかない。信教、言論、報道、集会、請願。大事な自由が1文に全部入ってる。",
+   "source": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
+   "app": "レベル10 丸暗記トレーナー",
+   "reply": "https://apps.apple.com/jp/app/id6845566082",
+   "bridge": "45語なら、数日で言えるようになりそう。英文を貼り付けて少しずつ隠しながら覚えるアプリがあります。"
+  },
+  {
+   "text": "無線で使う「チャーリー」、民間の飛行機では1951年の時点で「コカ」だったらしい。Mはマイクじゃなくて「メトロ」。ちょっとかわいい。",
+   "source": "https://www.nato.int/cps/en/natohq/declassified_136216.htm",
+   "app": "ミリタリー英語トレーナー",
+   "reply": "https://apps.apple.com/jp/app/id6793729335",
+   "bridge": "いまの形は、AlfaからZuluまでの26個。無線や号令の英語を声に出して覚えるアプリがあります。"
+  },
+  {
+   "text": "アメリカ憲法って、署名まで入れて英語で4,543語。全部読んでも30分くらいらしい。国の決まりが、通勤の片道で読めちゃう。",
+   "source": "https://www.archives.gov/founding-docs/constitution-q-and-a",
+   "app": "レベル10 丸暗記トレーナー",
+   "reply": "https://apps.apple.com/jp/app/id6845566082",
+   "bridge": "気に入った一文だけ覚えるのも楽しい。英文を貼り付けて10段階で少しずつ隠していくアプリがあります。"
+  }
+ ]
+}

@@ -22,7 +22,7 @@
   {
    "key": "sakutto",
    "handle": "sakuttotyokobi",
-   "genre": "人生・ワンライフ",
+   "genre": "ゲーム(ワンライフ・3億分の1)",
    "secret": "SAKUTTO",
    "reauth_since": "2026-12-28",
    "slots": [
@@ -34,7 +34,11 @@
     {
      "hour_jst": 18,
      "kind": "promo",
-     "queue": "threads_q/onelife.json"
+     "queue": "threads_q/onelife.json",
+     "alt": {
+      "queue": "threads_q/sanoku.json",
+      "app_id": "6846391579"
+     }
     }
    ]
   },
@@ -59,7 +63,7 @@
   {
    "key": "quan",
    "handle": "quan171718",
-   "genre": "英語・語学",
+   "genre": "語学(ひた単・韓国語)",
    "secret": "QUAN",
    "slots": [
     {
@@ -95,7 +99,7 @@
   {
    "key": "it",
    "handle": "kazuya89318",
-   "genre": "IT・通信資格",
+   "genre": "CCNA・電工ライフ",
    "secret": "IT",
    "slots": [
     {

@@ -122,6 +122,18 @@ def pick_bridge(item, lookup=live_version):
     return (item.get("bridge") or "").strip()
 
 
+def pick_queue(slot, st, now, lookup=live_version):
+    """枠に alt = {queue, app_id} があり、そのアプリが App Store で配信中なら、1日おきに alt の原稿を出す。
+    未公開のアプリを宣伝しないための決まり(2026-12-29 3億分の1)。未公開・引けない時・alt の原稿切れは、ふだんの原稿。"""
+    alt = slot.get("alt") or {}
+    f = os.path.join(HERE, alt.get("queue", ""))
+    if not alt.get("app_id") or not os.path.isfile(f) or now.toordinal() % 2:
+        return slot
+    if st["q"].get(alt["queue"], 0) >= len(json.load(open(f, encoding="utf-8"))) or not lookup(alt["app_id"]):
+        return slot
+    return {**slot, "queue": alt["queue"]}
+
+
 def main():
     conf = json.load(open(os.path.join(HERE, "threads_accounts.json"), encoding="utf-8"))
     state = json.load(open(STATE_F, encoding="utf-8")) if os.path.exists(STATE_F) else {}
@@ -187,6 +199,7 @@ def main():
             idx = due[-1]; s = slots[idx]; hk = str(s["hour_jst"]); w0, w1 = win(idx)
             if st["done"].get(hk) == today:
                 continue                               # この枠は今日もう出した
+            s = pick_queue(s, st, now)
             f = os.path.join(HERE, s["queue"])
             if not os.path.exists(f):
                 continue                               # 原稿ファイルが無い枠は休み(エラーにしない)
