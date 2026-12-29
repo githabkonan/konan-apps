@@ -302,13 +302,13 @@
  },
  "sakutto": {
   "q": {
-   "threads_q/onelife.json": 19,
+   "threads_q/onelife.json": 20,
    "threads_q/info_onelife.json": 19
   },
   "done": {
    "7": "2026-12-16",
    "19": "2026-12-15",
-   "18": "2026-12-27",
+   "18": "2026-12-29",
    "6": "2026-12-28"
   },
   "log": [
@@ -577,6 +577,13 @@
     "pid": "18124808929766935",
     "queue": "threads_q/info_onelife.json",
     "i": 18
+   },
+   {
+    "date": "2026-12-29",
+    "slot": "18",
+    "pid": "18465584347192589",
+    "queue": "threads_q/onelife.json",
+    "i": 19
    }
   ]
  },
