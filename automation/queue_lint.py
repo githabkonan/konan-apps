@@ -261,6 +261,9 @@ def lint(path, bad_keys=None):
         # 文言・絵・寄り方の割り当ては claude-tools/marketing/video-pipeline/native/intro_var.py。
         if is_queue and p.get("type") == "news_promo" and str(p.get("pin", ""))[:10] >= "2026-12-21":
             ia = p.get("intro_ad")
+            # PROFILE_CTA 2026-12-29 konan: 案内は「プロフィールのURL」。App Store の検索を案内する動画は隔離する
+            if str(p.get("pin", ""))[:10] > "2026-12-29" and re.search("検索", ia or ""):
+                errs.append(f"{tag}: 宣伝が「App Storeで検索」のまま — factory/swap_ad.py で差し替える")
             if not ia:
                 errs.append(f"{tag}: intro_ad が無い — 冒頭の宣伝が旧型(全動画同じ文言)のまま。作り直す")
             elif ia in seen_intro:
