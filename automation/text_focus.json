@@ -1,17 +1,19 @@
 {
- "updated": "2026-12-29T05:40",
- "since": "2026-12-22",
- "total_jpy": 2040,
+ "updated": "2026-12-30T05:40",
+ "since": "2026-12-23",
+ "total_jpy": 2720,
  "app": "ワンライフ：80億分の1の人生",
- "share": 1.0,
- "slots": 4,
+ "share": 0.75,
+ "slots": 2,
  "by_app": {
   "ワンライフ：80億分の1の人生": 2040,
-  "?keiei-the-beginning-001": 0,
+  "?jcgexam": 680,
   "?fiveminutes001": 0,
+  "?keiei-the-beginning-001": 0,
   "?JSDF-KANBU-01": 0,
   "?milchugo-001": 0,
   "CCNA試験対策 200-301": 0,
-  "?unkankamotsu_ios_20260728": 0
+  "?unkankamotsu_ios_20260728": 0,
+  "?jsdf-kusou-001": 0
  }
 }
