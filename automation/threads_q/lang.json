@@ -264,5 +264,40 @@
   "app": "ひたすら英単語 - ひた単",
   "reply": "https://apps.apple.com/jp/app/id6791685174",
   "bridge": "あいさつの次は、単語をひとつずつ。通勤中に英単語を聞き流せるアプリがあります。"
+ },
+ {
+  "text": "韓国語のローマ字、地名は音が変わったとおりに書くのに、人の下の名前は変わる前のまま書く決まりらしい。名前だけ特別扱い。",
+  "source": "https://www.korean.go.kr/front_eng/roman/roman_01.do",
+  "app": "韓国語脳トレーナー",
+  "reply": "https://apps.apple.com/jp/app/id6793410091",
+  "bridge": "書き方で迷ったら、音から入るのが早い。カナ読み付きで韓国語を声に出せるアプリがあります。"
+ },
+ {
+  "text": "リンカーンの有名な演説に「ここで何を言ったかなんて、世界は長くは覚えていない」って一節がある。いまだに覚えられてるの、すごい。",
+  "source": "https://www.loc.gov/exhibits/gettysburg-address/ext/trans-nicolay-copy.html",
+  "app": "ひたすら英単語 - ひた単",
+  "reply": "https://apps.apple.com/jp/app/id6791685174",
+  "bridge": "覚えていたい言葉は、何度も目に入れるのがいちばん。すきま時間に英単語をめくって覚えるアプリがあります。"
+ },
+ {
+  "text": "韓国の住所のローマ字、市は「si」、区は「gu」、洞は「dong」。漢字の音だと思って見ると、地図がちょっと読めてくる。",
+  "source": "https://www.korean.go.kr/front_eng/roman/roman_01.do",
+  "app": "韓国語脳トレーナー",
+  "reply": "https://apps.apple.com/jp/app/id6793410091",
+  "bridge": "地図が読めたら、次は道を聞く番。場面の絵を見てすぐ韓国語を声に出せるアプリがあります。"
+ },
+ {
+  "text": "場をなごませるって意味の「break the ice」、シェイクスピアが作った言い方らしい。氷を割る。400年たっても、そのまま通じる。",
+  "source": "https://www.un.org/en/observances/english-language-day",
+  "app": "ひたすら英単語 - ひた単",
+  "reply": "https://apps.apple.com/jp/app/id6791685174",
+  "bridge": "決まった言い方も、もとは知ってる単語の組み合わせ。画面を消したまま英単語を聞き流せるアプリがあります。"
+ },
+ {
+  "text": "ソウルの狎鴎亭、ローマ字だとApgujeong。でもこの書き方、強くつまる音は区別しない決まりなんだって。字だけ見ても分からないやつ。",
+  "source": "https://www.korean.go.kr/front_eng/roman/roman_01.do",
+  "app": "韓国語脳トレーナー",
+  "reply": "https://apps.apple.com/jp/app/id6793410091",
+  "bridge": "字で分からない音は、聞いて真似するのが近道。韓国語が反射で出るように鍛えるアプリがあります。"
  }
 ]
