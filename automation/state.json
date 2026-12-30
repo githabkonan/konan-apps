@@ -1,7 +1,7 @@
 {
  "yt_date": "2026-12-30",
- "yt_count": 0,
- "last_yt_seq": null,
+ "yt_count": 1,
+ "last_yt_seq": 8730,
  "yt_posted": [
   "koushu4_news.mp4",
   "news_jieitai.mp4",
@@ -752,7 +752,8 @@
   "newsad_20261228_kunren.mp4",
   "praise_20261228_haiti.mp4",
   "newsad_20261229_shokuhi.mp4",
-  "praise_20261229_cooler.mp4"
+  "praise_20261229_cooler.mp4",
+  "film_20261230_udetate.mp4"
  ],
  "hist": {
   "threads": {
@@ -2001,10 +2002,11 @@
    "newsad_20261228_kunren.mp4": "2026-12-28T06:31:02.672673",
    "praise_20261228_haiti.mp4": "2026-12-28T18:16:27.363360",
    "newsad_20261229_shokuhi.mp4": "2026-12-29T06:43:56.156069",
-   "praise_20261229_cooler.mp4": "2026-12-29T18:18:23.747370"
+   "praise_20261229_cooler.mp4": "2026-12-29T18:18:23.747370",
+   "film_20261230_udetate.mp4": "2026-12-30T18:08:44.142052"
   }
  },
- "last_yt_ts": "2026-12-29T18:18:23.747370",
+ "last_yt_ts": "2026-12-30T18:08:44.142052",
  "th_var": {
   "iritai_fuan_v3.mp4": 1,
   "kaiso_fune_v3.mp4": 0,
@@ -2219,7 +2221,9 @@
   "lifecontrol_seikatsu_reset_20260803_1600.mp4": 0,
   "ccna_20261007_0541.mp4": 0
  },
- "yt_apps_today": [],
+ "yt_apps_today": [
+  "6772919770"
+ ],
  "ig_var": {
   "game_kakikyuuka_20260816_0400.mp4": 0,
   "sololevel_ui_20260805_1315.mp4": 0,
@@ -3447,7 +3451,8 @@
   "newsad_20261228_kunren.mp4",
   "praise_20261228_haiti.mp4",
   "newsad_20261229_shokuhi.mp4",
-  "praise_20261229_cooler.mp4"
+  "praise_20261229_cooler.mp4",
+  "film_20261230_udetate.mp4"
  ],
  "th_rep": {
   "iritai_soukoho_20260730_1205.mp4": 0,
