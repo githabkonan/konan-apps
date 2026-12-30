@@ -111,7 +111,31 @@ def _exp_hours(k):
 _TODAY_JST = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).date().isoformat()
 
 
+# 【2026-12-30 konan「誰がそれで良いと許可した？完成したら俺がチェックすると言ったよな？」】
+# 動画は konan が見て「出して良い」と言った物だけ出す。承認は automation/konan_ok.json に
+# {"動画ファイル名": {"size": バイト数, "said": "konan の言葉そのまま", "at": "日時"}} で残す。
+# ファイルが無い・壊れている・サイズ違い(承認後に作り直した)は全部「未承認」= 出さない。
+try:
+    KONAN_OK = json.load(open(os.path.join(HERE, "konan_ok.json")))
+except Exception as _e:
+    print(f"WARN konan_ok.json を読めない({_e}) → 動画は1本も出さない")
+    KONAN_OK = {}
+
+
+def _konan_ok(p):
+    v = p.get("video") or ""
+    r = KONAN_OK.get(v)
+    if not isinstance(r, dict) or not str(r.get("said") or "").strip():
+        return False
+    f = os.path.join(HERE, "..", "videos", v)
+    return os.path.exists(f) and os.path.getsize(f) == r.get("size")
+
+
 def _video_ok(p):
+    if not _konan_ok(p):
+        if str(p.get("pin") or "")[:10] == _TODAY_JST:
+            print(f"  ⛔ konan 未承認のため出さない: {p.get('video')}")
+        return False
     # 【2026-12-09 konan「防衛の時事ネタを1日1本18時。アプリの紹介もしなくていい」】type=news は日付つきの時事動画。
     # pin の日より前にローテで前倒しに出さない(「あす配備」の動画が先に出ると中身が嘘になる)。
     # 2026-12-16: 過去日の時事動画も出さない(枠を2本に増やした日に、古い時事の再投稿で穴埋めされるのを防ぐ)。
@@ -1149,7 +1173,7 @@ for _h in _slots:
 # Instagram: バズりやすい時間帯の枠(IG_ACTIVE_HOURS)だけに投稿(rotation: seq)
 _ig_pin = _pinned("instagram")
 if _ig_pin and not _video_ok(_ig_pin):
-    print(f"  instagram: pin {_ig_pin.get('app')} は検索で競合あり=動画に出さない"); _ig_pin = None
+    print(f"  instagram: pin {_ig_pin.get('app')} は動画に出さない(未承認か対象外)"); _ig_pin = None
 for i in range(max(IG_PER_RUN, 1 if _ig_pin else 0)):
     ip = _ig_pin if (i == 0 and _ig_pin) else pick("instagram", seq * 5 + i)
     if ip is None:
@@ -1289,7 +1313,7 @@ if os.environ.get("YT_REFRESH_TOKEN") and YT_WIN_START <= now.hour <= YT_WIN_END
     _behind = _target - STATE.get("yt_count", 0)
     _yt_pin = _pinned("youtube")
     if _yt_pin and not _video_ok(_yt_pin):
-        print(f"  youtube: pin {_yt_pin.get('app')} は検索で競合あり=動画に出さない"); _yt_pin = None
+        print(f"  youtube: pin {_yt_pin.get('app')} は動画に出さない(未承認か対象外)"); _yt_pin = None
     if _behind <= 0 and not _yt_pin:
         print(f"  youtube: ペース内({STATE.get('yt_count',0)}/{_target}本"
               f" 本日上限{YT_TODAY_MAX}本)=今は見送り")
