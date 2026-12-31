@@ -118,7 +118,6 @@
    "handle": "denkoulife",
    "genre": "電気工事士(電工ライフ)",
    "secret": "DEN",
-   "enabled": false,
    "slots": [
     {
      "hour_jst": 6,
