@@ -98,7 +98,7 @@
   {
    "key": "it",
    "handle": "kazuya89318",
-   "genre": "CCNA・電工ライフ",
+   "genre": "CCNA",
    "secret": "IT",
    "slots": [
     {
@@ -110,6 +110,25 @@
      "hour_jst": 18,
      "kind": "promo",
      "queue": "threads_q/it.json"
+    }
+   ]
+  },
+  {
+   "key": "den",
+   "handle": "denkoulife",
+   "genre": "電気工事士(電工ライフ)",
+   "secret": "DEN",
+   "enabled": false,
+   "slots": [
+    {
+     "hour_jst": 6,
+     "kind": "info",
+     "queue": "threads_q/info_denko.json"
+    },
+    {
+     "hour_jst": 18,
+     "kind": "promo",
+     "queue": "threads_q/denko.json"
     }
    ]
   },

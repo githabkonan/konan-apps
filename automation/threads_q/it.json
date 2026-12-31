@@ -187,13 +187,6 @@
   }
  },
  {
-  "text": "電線の外側の皮が縦に20mm以上割れてたら、電気工事士の技能試験では欠陥。線がちゃんとつながっていても、見た目の傷で落ちる。",
-  "reply": "https://apps.apple.com/jp/app/id6846133897",
-  "app": "電工ライフ 電気工事士の道筋と学科・技能",
-  "source": "https://www.shiken.or.jp/construction/upload/handankizyun2017.pdf",
-  "bridge": "どこを見られるか知っておくと、最後の見直しが変わる。欠陥さがしを練習できる電気工事士のアプリがあります。"
- },
- {
   "text": "新しいCCNA、ファイル転送はSFTPとSCPが名指しになってる。今の版にあったTFTPとFTPの名前は範囲表から消えた。暗号化が前提の時代らしい変更。",
   "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
   "app": "CCNA試験対策 200-301",
@@ -206,25 +199,11 @@
   }
  },
  {
-  "text": "第二種電気工事士の技能試験、令和8年度の上期は5万8,393人が受けて4万2,875人が合格。7割ちょい。逆に言うと4人に1人は落ちてる。",
-  "reply": "https://apps.apple.com/jp/app/id6846133897",
-  "app": "電工ライフ 電気工事士の道筋と学科・技能",
-  "source": "https://www.shiken.or.jp/construction/second/result/",
-  "bridge": "技能の練習は、まず複線図から。単線図を見て自分で線をつなぐ練習ができる電気工事士のアプリがあります。"
- },
- {
   "text": "CCNAの新しい範囲、パケットキャプチャの結果を見て原因を探す項目があるんよね。pingが通るかどうかの、もう一歩先。",
   "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
   "bridge": "用語でつまずいたら、そこだけ探して読む。本文をまるごと検索できるCCNAの教材アプリがあります。"
- },
- {
-  "text": "第一種の電気工事士は、免状をもらったあとも定期的に講習がある。取って終わりじゃないんよね。",
-  "reply": "https://apps.apple.com/jp/app/id6846133897",
-  "app": "電工ライフ 電気工事士の道筋と学科・技能",
-  "source": "https://laws.e-gov.go.jp/law/335AC0000000139",
-  "bridge": "最初の一歩は第二種から。そこから第一種までの道筋をまとめた電気工事士のアプリがあります。"
  },
  {
   "text": "新しいCCNA、ネットワークの構成図が実物と合ってるかをCDPとLLDPで確かめる項目がある。図が古いまま、ありそうな話。",
@@ -234,13 +213,6 @@
   "bridge": "範囲が広いときは、章ごとに区切ると進めやすい。CCNAの日本語教材と問題が入ったアプリがあります。"
  },
  {
-  "text": "電気工事士の学科試験、令和9年度からパソコンで受けるCBT方式に移るんだって。マークシートに慣れてた人は最初ちょっと戸惑いそう。",
-  "reply": "https://apps.apple.com/jp/app/id6846133897",
-  "app": "電工ライフ 電気工事士の道筋と学科・技能",
-  "source": "https://www.shiken.or.jp/construction/upload/R09denkounittei.pdf",
-  "bridge": "受け方が変わっても、科目は同じ7つ。第二種電気工事士の学科の問題を解けるアプリがあります。"
- },
- {
   "text": "伝書鳩でインターネットの通信を運ぶ規格が、本当に公開されてる。1990年4月1日付。紙に印刷して鳩の足に巻くらしい。",
   "source": "https://www.rfc-editor.org/rfc/rfc1149.txt",
   "app": "CCNA試験対策 200-301",
@@ -248,25 +220,11 @@
   "bridge": "冗談が分かるのも、基礎を知ってるから。ネットワークの基本から順に読めるCCNAの教材アプリがあります。"
  },
  {
-  "text": "第二種電気工事士の学科は7科目。計算だけじゃなくて、法律も、工具の名前も、図の読み方も出る。範囲の広さが地味にきつい。",
-  "reply": "https://apps.apple.com/jp/app/id6846133897",
-  "app": "電工ライフ 電気工事士の道筋と学科・技能",
-  "source": "https://www.shiken.or.jp/construction/second/overview/",
-  "bridge": "広い範囲は、苦手な科目から。第二種電気工事士の7科目を科目ごとに解けるアプリがあります。"
- },
- {
   "text": "家のルーターでよく見る192.168から始まる番号、家や会社の中だけで使う用に取ってある番号なんよね。だから隣の家と同じでも困らない。",
   "source": "https://www.rfc-editor.org/rfc/rfc1918.txt",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
   "bridge": "身近な番号から入ると、アドレスの話は分かりやすい。計算ドリルつきのCCNAアプリがあります。"
- },
- {
-  "text": "第二種電気工事士の技能試験は、学科に受かった人か、学科を免除された人だけが受けられる。いきなり実技からは始められない。",
-  "reply": "https://apps.apple.com/jp/app/id6846133897",
-  "app": "電工ライフ 電気工事士の道筋と学科・技能",
-  "source": "https://www.shiken.or.jp/construction/second/overview/",
-  "bridge": "まずは学科から。計算も図記号も練習できる、電気工事士のアプリがあります。"
  },
  {
   "text": "パソコンに自分の名前をつけるのはやめたほうがいい、って1990年の文書に書いてある。人の話か機械の話か、分からなくなるから。",
@@ -304,13 +262,6 @@
   "bridge": "数字ひとつにも理由があると、覚えやすい。計算ドリルもついたCCNAアプリがあります。"
  },
  {
-  "text": "電気工事士の免状に書く項目、種類と番号と交付日、あとは名前と生年月日。住所は入ってない。引っ越しのたびに直さなくていいやつ。",
-  "source": "https://laws.e-gov.go.jp/law/335CO0000000260",
-  "app": "電工ライフ 電気工事士の道筋と学科・技能",
-  "reply": "https://apps.apple.com/jp/app/id6846133897",
-  "bridge": "免状を手にするまでの順番も、先に見ておくと迷わない。次の一手が分かる、電気工事士のアプリがあります。"
- },
- {
   "text": "ネットの通信の決まりでは、迷子になったデータが網の中に残れる時間を2分と見てる。計算じゃなくて「そう決めた」と書いてあるのが正直。",
   "source": "https://www.rfc-editor.org/rfc/rfc9293.txt",
   "app": "CCNA試験対策 200-301",
@@ -318,24 +269,10 @@
   "bridge": "数字の理由まで書いてあると、読むのが楽しくなる。用語をまるごと検索できるCCNAの教材アプリがあります。"
  },
  {
-  "text": "インターホンや豆電球みたいに、36ボルト以下に落とした先の配線は、法律だと「軽微な工事」。電気工事士の出番は、その手前から。",
-  "source": "https://laws.e-gov.go.jp/law/335CO0000000260",
-  "app": "電工ライフ 電気工事士の道筋と学科・技能",
-  "reply": "https://apps.apple.com/jp/app/id6846133897",
-  "bridge": "線引きは、試験の前に一度整理しておきたい。計算も図記号も練習できる、電気工事士のアプリがあります。"
- },
- {
   "text": "ファイルを送る仕組みの古い不具合に、「魔法使いの弟子」って名前がついてた。直ったのは1992年。名前のセンスがいい。",
   "source": "https://www.rfc-editor.org/rfc/rfc1350.txt",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
   "bridge": "古い仕組みの話から入ると、新しいほうも頭に入る。CCNAの範囲を日本語で読める教材アプリがあります。"
- },
- {
-  "text": "大きなビルのネオンの工事は、第一種の電気工事士でも、それだけではできない。ネオン専用の認定がもうひとつ要る。奥が深い。",
-  "source": "https://laws.e-gov.go.jp/law/335M50000400097",
-  "app": "電工ライフ 電気工事士の道筋と学科・技能",
-  "reply": "https://apps.apple.com/jp/app/id6846133897",
-  "bridge": "まずは入口の第二種から。学科の7科目を順に練習できる、電気工事士のアプリがあります。"
  }
 ]

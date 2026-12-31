@@ -151,6 +151,8 @@ jobs:
           HEALTH_THREADS_ACCESS_TOKEN: ${{ secrets.HEALTH_THREADS_ACCESS_TOKEN }}
           IT_THREADS_USER_ID: ${{ secrets.IT_THREADS_USER_ID }}
           IT_THREADS_ACCESS_TOKEN: ${{ secrets.IT_THREADS_ACCESS_TOKEN }}
+          DEN_THREADS_ACCESS_TOKEN: ${{ secrets.DEN_THREADS_ACCESS_TOKEN }}
+          DEN_THREADS_USER_ID: ${{ secrets.DEN_THREADS_USER_ID }}
           FIELD_THREADS_USER_ID: ${{ secrets.FIELD_THREADS_USER_ID }}
           FIELD_THREADS_ACCESS_TOKEN: ${{ secrets.FIELD_THREADS_ACCESS_TOKEN }}
           DRY: ${{ inputs.threads_dry }}
