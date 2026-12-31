@@ -117,9 +117,11 @@ _TODAY_JST = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9)
 # ファイルが無い・壊れている・サイズ違い(承認後に作り直した)は全部「未承認」= 出さない。
 try:
     KONAN_OK = json.load(open(os.path.join(HERE, "konan_ok.json")))
+    _KONAN_OK_READ = True
 except Exception as _e:
     print(f"WARN konan_ok.json を読めない({_e}) → 動画は1本も出さない")
     KONAN_OK = {}
+    _KONAN_OK_READ = False
 
 
 def _konan_ok(p):
@@ -1377,5 +1379,11 @@ if not results:
     _first_slot = min(list(IG_ACTIVE_HOURS) + list(TH_ACTIVE_HOURS) or [9])
     _alarm_hour = max(12, min(23, _first_slot + 3))
     if now.hour >= _alarm_hour and all(_today_count(p) == 0 for p in ("instagram", "threads")):
+        # 【2026-12-31】承認済みで未投稿の動画が1本も無い日は、0本が正しい(承認待ち)。故障と区別して警告だけにする。
+        # 承認済みの在庫があるのに0本・承認台帳が読めない時は、これまでどおり赤にする。
+        _ready = [p for p in POSTS if p.get("video") and _konan_ok(p) and not STATE.get("hist", {}).get("instagram", {}).get(p["video"])]
+        if os.path.isfile(os.path.join(HERE, "konan_ok.json")) and isinstance(KONAN_OK, dict) and _KONAN_OK_READ and not _ready:
+            print("::warning::本日の動画は0本 — 承認済みの動画が無い(konan の確認待ち)")
+            sys.exit(0)
         print(f"ALERT: {_alarm_hour}時(最初の枠{_first_slot}時+3h)を過ぎて本日の投稿が0本 — 見送りではなく配信ラインの故障")
         sys.exit(1)
