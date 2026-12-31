@@ -187,7 +187,7 @@
   }
  },
  {
-  "text": "新しいCCNA、ファイル転送はSFTPとSCPが名指しになってる。今の版にあったTFTPとFTPの名前は範囲表から消えた。暗号化が前提の時代らしい変更。",
+  "text": "新しいCCNA、ファイル転送はSFTPとSCPが名指しになってる。これまであったTFTPとFTPの名前は範囲表から消えた。暗号化が前提の時代らしい変更。",
   "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
@@ -203,76 +203,76 @@
   "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
-  "bridge": "用語でつまずいたら、そこだけ探して読む。本文をまるごと検索できるCCNAの教材アプリがあります。"
+  "bridge": "用語でつまずいたら、そこだけ探して読む。本文をまるごと検索できる新しいCCNA（v2.0）対応の教材アプリがあります。"
  },
  {
   "text": "新しいCCNA、ネットワークの構成図が実物と合ってるかをCDPとLLDPで確かめる項目がある。図が古いまま、ありそうな話。",
   "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
-  "bridge": "範囲が広いときは、章ごとに区切ると進めやすい。CCNAの日本語教材と問題が入ったアプリがあります。"
+  "bridge": "範囲が広いときは、章ごとに区切ると進めやすい。新しいCCNA（v2.0）の日本語教材と問題が入ったアプリがあります。"
  },
  {
   "text": "伝書鳩でインターネットの通信を運ぶ規格が、本当に公開されてる。1990年4月1日付。紙に印刷して鳩の足に巻くらしい。",
   "source": "https://www.rfc-editor.org/rfc/rfc1149.txt",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
-  "bridge": "冗談が分かるのも、基礎を知ってるから。ネットワークの基本から順に読めるCCNAの教材アプリがあります。"
+  "bridge": "冗談が分かるのも、基礎を知ってるから。ネットワークの基本から順に読める新しいCCNA（v2.0）対応の教材アプリがあります。"
  },
  {
   "text": "家のルーターでよく見る192.168から始まる番号、家や会社の中だけで使う用に取ってある番号なんよね。だから隣の家と同じでも困らない。",
   "source": "https://www.rfc-editor.org/rfc/rfc1918.txt",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
-  "bridge": "身近な番号から入ると、アドレスの話は分かりやすい。計算ドリルつきのCCNAアプリがあります。"
+  "bridge": "身近な番号から入ると、アドレスの話は分かりやすい。計算ドリルつきの新しいCCNA（v2.0）対応アプリがあります。"
  },
  {
   "text": "パソコンに自分の名前をつけるのはやめたほうがいい、って1990年の文書に書いてある。人の話か機械の話か、分からなくなるから。",
   "source": "https://www.rfc-editor.org/rfc/rfc1178.txt",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
-  "bridge": "名前のつけ方ひとつにも理由がある。ネットワークの基本を順に読めるCCNAの教材アプリがあります。"
+  "bridge": "名前のつけ方ひとつにも理由がある。ネットワークの基本を順に読める新しいCCNA（v2.0）対応の教材アプリがあります。"
  },
  {
   "text": "「どんなに頑張っても、光の速さは上げられない」。ネットワークの真理をまとめた、1996年のエイプリルフールの文書より。ほんとそう。",
   "source": "https://www.rfc-editor.org/rfc/rfc1925.txt",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
-  "bridge": "遅さの理由が分かると、直し方も見えてくる。CCNAの範囲を日本語で読める教材アプリがあります。"
+  "bridge": "遅さの理由が分かると、直し方も見えてくる。新しいCCNA（v2.0）の範囲を日本語で読める教材アプリがあります。"
  },
  {
   "text": "ネットワークの故障を直す道具として、黄色いニワトリの人形を紹介した文書がある。使い方は、調子の悪い機械に向かって振る。1998年4月1日の公開。",
   "source": "https://www.rfc-editor.org/rfc/rfc2321.txt",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
-  "bridge": "人形を振る前に、まず基本から。CCNAの範囲を日本語で読める教材アプリがあります。"
+  "bridge": "人形を振る前に、まず基本から。新しいCCNA（v2.0）の範囲を日本語で読める教材アプリがあります。"
  },
  {
   "text": "「23時59分60秒」って時刻、本当にある。うるう秒が入る時だけの、1秒のおまけ。1990年の大みそかにもあったらしい。",
   "source": "https://www.rfc-editor.org/rfc/rfc3339.txt",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
-  "bridge": "時刻を合わせる仕組みも、ネットワークの大事な部品。用語をまるごと検索できるCCNAの教材アプリがあります。"
+  "bridge": "時刻を合わせる仕組みも、ネットワークの大事な部品。用語をまるごと検索できる新しいCCNA（v2.0）対応の教材アプリがあります。"
  },
  {
   "text": "ルーターの交代を知らせる合図は、数字の255がついてないと捨てられる。機器をひとつ通ると減る数字だから、よそから届いた合図だと分かる。",
   "source": "https://www.rfc-editor.org/rfc/rfc5798.txt",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
-  "bridge": "数字ひとつにも理由があると、覚えやすい。計算ドリルもついたCCNAアプリがあります。"
+  "bridge": "数字ひとつにも理由があると、覚えやすい。計算ドリルもついた新しいCCNA（v2.0）対応アプリがあります。"
  },
  {
   "text": "ネットの通信の決まりでは、迷子になったデータが網の中に残れる時間を2分と見てる。計算じゃなくて「そう決めた」と書いてあるのが正直。",
   "source": "https://www.rfc-editor.org/rfc/rfc9293.txt",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
-  "bridge": "数字の理由まで書いてあると、読むのが楽しくなる。用語をまるごと検索できるCCNAの教材アプリがあります。"
+  "bridge": "数字の理由まで書いてあると、読むのが楽しくなる。用語をまるごと検索できる新しいCCNA（v2.0）対応の教材アプリがあります。"
  },
  {
   "text": "ファイルを送る仕組みの古い不具合に、「魔法使いの弟子」って名前がついてた。直ったのは1992年。名前のセンスがいい。",
   "source": "https://www.rfc-editor.org/rfc/rfc1350.txt",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
-  "bridge": "古い仕組みの話から入ると、新しいほうも頭に入る。CCNAの範囲を日本語で読める教材アプリがあります。"
+  "bridge": "古い仕組みの話から入ると、新しいほうも頭に入る。新しいCCNA（v2.0）の範囲を日本語で読める教材アプリがあります。"
  }
 ]
