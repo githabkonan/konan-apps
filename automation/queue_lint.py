@@ -135,6 +135,14 @@ def lint(path, bad_keys=None):
     is_queue = os.path.basename(path) == "post_queue.json"
     seen_video = {}
     seen_intro = {}
+    # 2027-01-01 08:22 konan 指定の固定の案内文。全動画で同じ文言にする指定なので「毎回違う文言」の検査から外す。
+    # この文言の動画はアプリ個別ではなくリンク先ページ(ミリタリーバンク)へ案内する。
+    FIXED_AD = "プロフィールのリンクから、防衛関連のアプリを入手。各種試験対策から、語学力向上まで、幅広く対応。"
+    STORE = "https://githabkonan.github.io/soubiko/"
+    try:
+        KOK = json.load(open(os.path.join(HERE, "konan_ok.json")))
+    except Exception:
+        KOK = {}
     def _key(post, idx):
         return post.get("video") or f"{os.path.basename(path)}#{idx}"
 
@@ -234,7 +242,7 @@ def lint(path, bad_keys=None):
             yd = p.get("yt_desc", "")
             if "#" not in yd:
                 errs.append(f"{tag}: yt_descにハッシュタグが無い")
-            if url and url not in yd:
+            if url and url not in yd and not (p.get("intro_ad") == FIXED_AD and STORE in yd):
                 errs.append(f"{tag}: yt_descにApp StoreのURLが無い")
         # 【2026-10-08 F-563・法的リスク】読み上げ話者のクレジット。各キャラ規約が「VOICEVOX:<キャラ名>」を
         # 動画内か説明欄に求める。青山龍星は企業・個人事業主の利用に事前申請が要るため新規公開しない
@@ -249,8 +257,12 @@ def lint(path, bad_keys=None):
             fields = [("ig_caption", p.get("ig_caption", ""))]
             if p.get("yt_desc"):
                 fields.append(("yt_desc", p.get("yt_desc", "")))
+            # 青山龍星は、konan が「青山で出して良い」と言った動画(konan_ok.json の aoyama_ok)だけ通す(2027-01-01)
+            _ao = bool((KOK.get(p["video"]) or {}).get("aoyama_ok"))
+            if _ao:
+                OKV += ("VOICEVOX:青山龍星",)
             for fk, fv in fields:
-                if "青山龍星" in (fv or ""):
+                if "青山龍星" in (fv or "") and not _ao:
                     errs.append(f"{tag}: {fk} が青山龍星(事前申請が要る話者)— 公開しない(F-563)")
                     break
                 if not any(x in (fv or "") for x in OKV):
@@ -266,6 +278,8 @@ def lint(path, bad_keys=None):
                 errs.append(f"{tag}: 宣伝が「App Storeで検索」のまま — factory/swap_ad.py で差し替える")
             if not ia:
                 errs.append(f"{tag}: intro_ad が無い — 冒頭の宣伝が旧型(全動画同じ文言)のまま。作り直す")
+            elif ia == FIXED_AD:
+                pass
             elif ia in seen_intro:
                 errs.append(f"{tag}: 冒頭の宣伝の文言が {seen_intro[ia]} と同じ — 同じ文言を二度使わない")
             else:

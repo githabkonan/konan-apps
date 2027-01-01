@@ -125,12 +125,15 @@ except Exception as _e:
 
 
 def _konan_ok(p):
-    v = p.get("video") or ""
-    r = KONAN_OK.get(v)
-    if not isinstance(r, dict) or not str(r.get("said") or "").strip():
-        return False
-    f = os.path.join(HERE, "..", "videos", v)
-    return os.path.exists(f) and os.path.getsize(f) == r.get("size")
+    # video_yt(YouTube 用に最後のプロフィール画面だけ違う版)がある投稿は、両方のファイルが承認済みの時だけ出す
+    for v in [p.get("video") or ""] + ([p["video_yt"]] if p.get("video_yt") else []):
+        r = KONAN_OK.get(v)
+        if not isinstance(r, dict) or not str(r.get("said") or "").strip():
+            return False
+        f = os.path.join(HERE, "..", "videos", v)
+        if not (os.path.exists(f) and os.path.getsize(f) == r.get("size")):
+            return False
+    return True
 
 
 def _video_ok(p):
@@ -737,7 +740,7 @@ def publish_youtube(post):
     cid_ = os.environ["YT_CLIENT_ID"]; sec = os.environ["YT_CLIENT_SECRET"]; ref = os.environ["YT_REFRESH_TOKEN"]
     tok = _post("https://oauth2.googleapis.com/token",
                 {"client_id": cid_, "client_secret": sec, "refresh_token": ref, "grant_type": "refresh_token"})["access_token"]
-    video_url = f"{BASE}/{post['video']}"
+    video_url = f"{BASE}/{post.get('video_yt') or post['video']}"
     data = urllib.request.urlopen(video_url, timeout=180).read()
     # 【2026-09-27 F-413】景表法対策。タイトル末尾に #PR を追加(既に含まれていなければ)。
     # 100文字制限内に収めるため、主文は 88字までに丸めて " #shorts #PR" を付ける
