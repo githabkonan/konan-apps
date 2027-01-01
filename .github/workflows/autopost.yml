@@ -197,7 +197,9 @@ jobs:
             git show origin/main:automation/state.json > /tmp/remote_state.json 2>/dev/null || echo '{}' > /tmp/remote_state.json
             cp /tmp/run_state.json automation/state.json
             cp /tmp/run_tm_state.json automation/threads_multi_state.json   # このジョブだけが書く(concurrency で直列)ので、ランの版を正とする
-            cp /tmp/run_igm_state.json automation/ig_multi_state.json
+            # 手元から出した記録を消さないよう、origin の版とこのランの版を合わせる(和集合)
+            git show origin/main:automation/ig_multi_state.json > /tmp/remote_igm.json 2>/dev/null || echo '{}' > /tmp/remote_igm.json
+            python3 -c "import json;a=json.load(open('/tmp/remote_igm.json'));b=json.load(open('/tmp/run_igm_state.json'));[a.setdefault(k,{}).update(v) for k,v in b.items()];json.dump(a,open('automation/ig_multi_state.json','w'),ensure_ascii=False,indent=1)"
             python3 automation/merge_state.py /tmp/remote_state.json
             git add automation/state.json automation/threads_multi_state.json automation/ig_multi_state.json
             git diff --cached --quiet && { echo "state 変化なし"; exit 0; }
