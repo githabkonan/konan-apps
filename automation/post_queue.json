@@ -7572,26 +7572,27 @@
    "no_voice": true
   },
   {
-   "app": "ミリタリー英語トレーナー",
+   "app": "予備自衛官補 採用試験対策",
    "type": "news_promo",
-   "appstore_url": "https://apps.apple.com/jp/app/id6793729335",
+   "intro_ad": "プロフィールのリンクから、防衛関連のアプリを入手。各種試験対策から、語学力向上まで、幅広く対応。",
+   "ad_pos": "end",
+   "appstore_url": "https://apps.apple.com/jp/app/id6778490302",
    "pin": "2027-01-08 18",
-   "video": "praise_20270108_nepal.mp4",
-   "cover": "covers/praise_20270108_nepal_cover.jpg",
-   "yt_thumb": "praise_20270108_nepal_thumb.jpg",
-   "ig_caption": "ヒマラヤの国で、大きな地震が起きた。\n2015年4月、ネパール。\n向かったのは、自衛隊の医療援助隊。\n医療援助隊は、およそ110人。\n診療した人は、のべおよそ2900人。\n山の国で、命を診る。\n\n教科書に載らない、現場の英語だけを集めたアプリがある。プロフィールのURLからゲットできます。\n\n出典: 防衛省「国際緊急援助活動等(2013年～2018年)」/「平成28年版防衛白書」\n※映像の画像はイメージです(AI生成)。\n#自衛隊 #国際緊急援助 #ネパール #PR\nBGM: 夕凪 - KK (DOVA-SYNDROME) / 音声: VOICEVOX:雀松朱司(CV:狐狗狸ラク) / 画像: AI生成(FLUX.2 klein)",
-   "yt_title": "大地震のネパールで、のべ約2900人を診療した自衛隊 #自衛隊 #shorts #PR",
-   "yt_desc": "ヒマラヤの国で、大きな地震が起きた。2015年4月、ネパール。向かったのは、自衛隊の医療援助隊。医療援助隊は、およそ110人。診療した人は、のべおよそ2900人。山の国で、命を診る。\n\n教科書に載らない、現場の英語だけを集めたアプリがある。プロフィールのURLからゲットできます。\nhttps://apps.apple.com/jp/app/id6793729335\nアプリ一覧 https://githabkonan.github.io/soubiko/\n\n出典: 防衛省「国際緊急援助活動等(2013年～2018年)」/「平成28年版防衛白書」\n※映像の画像はイメージです(AI生成)。\n#自衛隊 #国際緊急援助 #ネパール #医療 #日本の誇り\nBGM: 夕凪 - KK (DOVA-SYNDROME) / 音声: VOICEVOX:雀松朱司(CV:狐狗狸ラク) / 画像: AI生成(FLUX.2 klein)",
+   "video": "praise_20270108_sub.mp4",
+   "cover": "covers/praise_20270108_sub_cover.jpg",
+   "yt_thumb": "praise_20270108_sub_thumb.jpg",
+   "ig_caption": "潜水艦の台所が、やばすぎる。\n潜水艦は、音を出すと、居場所がバレる。\nだから時には、まな板の下にゴムを敷いて、ゆっくり切る。\n火は禁止。広さは、二人がすれ違うのも、ギリギリ。\nジャガイモの置き場は、食堂の、イスの中。\nそれでも、六時間ごとに、食事が出てくる。\nしかもカレーは、海上自衛隊の中でも、一番と評判だ。\nこの台所で作ってるの、凄すぎる。\n\nプロフィールのリンクから、防衛関連のアプリを入手。\n各種試験対策から語学力向上まで幅広く対応。\n→ @tyokobisakusaku\n\n出典: MAMOR 2024年10月号 https://mamor-web.jp/_ct/17716826\n※映像の画像はイメージです(AI生成)。\n#自衛隊 #海上自衛隊 #潜水艦 #PR\nBGM: 'Reverie' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au / 音声: VOICEVOX:青山龍星 / 画像: AI生成(FLUX.2 klein)",
+   "yt_title": "潜水艦の台所がやばすぎる #自衛隊 #shorts #PR",
+   "yt_desc": "潜水艦の台所が、やばすぎる。潜水艦は、音を出すと、居場所がバレる。だから時には、まな板の下にゴムを敷いて、ゆっくり切る。火は禁止。広さは、二人がすれ違うのも、ギリギリ。ジャガイモの置き場は、食堂の、イスの中。それでも、六時間ごとに、食事が出てくる。しかもカレーは、海上自衛隊の中でも、一番と評判だ。この台所で作ってるの、凄すぎる。\n\nプロフィールのリンクから、防衛関連のアプリを入手。\n各種試験対策から語学力向上まで幅広く対応。\n→ @tyokobisakusaku\nhttps://githabkonan.github.io/soubiko/\n\n出典: MAMOR 2024年10月号 https://mamor-web.jp/_ct/17716826\n※映像の画像はイメージです(AI生成)。\n#自衛隊 #海上自衛隊 #潜水艦 #自衛官 #すごい\nBGM: 'Reverie' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au / 音声: VOICEVOX:青山龍星 / 画像: AI生成(FLUX.2 klein)",
    "yt_tags": [
     "自衛隊",
-    "国際緊急援助",
-    "ネパール",
-    "医療",
-    "日本の誇り"
+    "海上自衛隊",
+    "潜水艦",
+    "自衛官",
+    "すごい"
    ],
-   "credits": "BGM: 夕凪 - KK (DOVA-SYNDROME) / 音声: VOICEVOX:雀松朱司(CV:狐狗狸ラク) / 画像: AI生成(FLUX.2 klein)",
-   "intro_ad": "教科書に載らない、現場の英語だけを集めたアプリがある。探さなくて大丈夫。プロフィールのURLをタップするだけ。",
-   "ad_pos": "end"
+   "credits": "BGM: 'Reverie' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au / 音声: VOICEVOX:青山龍星 / 画像: AI生成(FLUX.2 klein)",
+   "video_yt": "praise_20270108_sub_yt.mp4"
   },
   {
    "app": "予備自衛官補 採用試験対策",
