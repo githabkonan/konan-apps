@@ -63,7 +63,7 @@ def publish(a, p, state, base):
 
 
 def main():
-    conf = load("ig_multi.json"); state = load("ig_multi_state.json", {}); ok = load("konan_ok.json", {}); base = load("post_queue.json")["video_base"].rstrip("/")
+    conf = load("ig_multi.json"); state = load("ig_multi_state.json", {}); ok = load("konan_ok.json", {}); base = "https://raw.githubusercontent.com/githabkonan/konan-apps/main/videos"   # 動画と表紙の置き場。Pages と違い push 直後から開ける
     now = datetime.datetime.utcnow() + datetime.timedelta(hours=9); err = 0
     go, held = select(conf, state, ok, now)
     for p in held: print(f"::warning::承認の記録が無いため出さない {p['account']} {p['video']}")
