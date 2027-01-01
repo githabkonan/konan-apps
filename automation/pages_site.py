@@ -48,7 +48,7 @@ def main():
         pin = str(p.get("pin") or "").split(" ")[0]
         if p.get("video") and len(pin) == 10 and pin > horizon:
             later.add("videos/" + p["video"])
-            for k in ("cover", "yt_thumb"):
+            for k in ("cover", "yt_thumb", "video_yt"):
                 if p.get(k):
                     later.add("videos/" + p[k])
 
@@ -57,7 +57,7 @@ def main():
         v = p.get("video")
         if v and ("videos/" + v) not in later and (v not in yt or v not in ig):
             need.add("videos/" + v)
-            for k in ("cover", "yt_thumb"):
+            for k in ("cover", "yt_thumb", "video_yt"):
                 if p.get(k):
                     need.add("videos/" + p[k])
 

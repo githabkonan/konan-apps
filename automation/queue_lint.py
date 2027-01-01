@@ -139,10 +139,6 @@ def lint(path, bad_keys=None):
     # この文言の動画はアプリ個別ではなくリンク先ページ(ミリタリーバンク)へ案内する。
     FIXED_AD = "プロフィールのリンクから、防衛関連のアプリを入手。各種試験対策から、語学力向上まで、幅広く対応。"
     STORE = "https://githabkonan.github.io/soubiko/"
-    try:
-        KOK = json.load(open(os.path.join(HERE, "konan_ok.json")))
-    except Exception:
-        KOK = {}
     def _key(post, idx):
         return post.get("video") or f"{os.path.basename(path)}#{idx}"
 
@@ -245,26 +241,19 @@ def lint(path, bad_keys=None):
             if url and url not in yd and not (p.get("intro_ad") == FIXED_AD and STORE in yd):
                 errs.append(f"{tag}: yt_descにApp StoreのURLが無い")
         # 【2026-10-08 F-563・法的リスク】読み上げ話者のクレジット。各キャラ規約が「VOICEVOX:<キャラ名>」を
-        # 動画内か説明欄に求める。青山龍星は企業・個人事業主の利用に事前申請が要るため新規公開しない
+        # 動画内か説明欄に求める。青山龍星を止める検査は 2027-01-01 09:18 konan の指示で撤去した
         # (再投稿も公開に当たる)。許可した話者名が IG・Threads・YouTube の文面すべてに無い投稿は隔離する。
         if is_queue and p.get("video"):
             # 【2026-10-28 19:50 konan「VOICEVOX の声はどれもあかん」】新作は AivisSpeech まお・おちつき(ACML 1.0=商用可・
             # クレジット任意。audio-gen/zundamon_tts.py 参照)。義務ではないが出所を書く方針は変えず「音声: AivisSpeech: まお」を要求する。
             OKV = ("VOICEVOX:雀松朱司", "VOICEVOX:ずんだもん", "VOICEVOX:春日部つむぎ",
-                   "VOICEVOX:冥鳴ひまり", "VOICEVOX:雨晴はう", "VOICEVOX:麒ヶ島宗麟", "VOICEVOX:黒沢冴白",
+                   "VOICEVOX:冥鳴ひまり", "VOICEVOX:雨晴はう", "VOICEVOX:麒ヶ島宗麟", "VOICEVOX:黒沢冴白", "VOICEVOX:青山龍星",
                    "AivisSpeech: まお")
             # Threads は文字だけの投稿(音声なし)なのでクレジット不要(2026-10-16 konan)
             fields = [("ig_caption", p.get("ig_caption", ""))]
             if p.get("yt_desc"):
                 fields.append(("yt_desc", p.get("yt_desc", "")))
-            # 青山龍星は、konan が「青山で出して良い」と言った動画(konan_ok.json の aoyama_ok)だけ通す(2027-01-01)
-            _ao = bool((KOK.get(p["video"]) or {}).get("aoyama_ok"))
-            if _ao:
-                OKV += ("VOICEVOX:青山龍星",)
             for fk, fv in fields:
-                if "青山龍星" in (fv or "") and not _ao:
-                    errs.append(f"{tag}: {fk} が青山龍星(事前申請が要る話者)— 公開しない(F-563)")
-                    break
                 if not any(x in (fv or "") for x in OKV):
                     errs.append(f"{tag}: {fk} に読み上げ話者のクレジット(VOICEVOX:<キャラ名> / AivisSpeech: まお)が無い — 隔離(F-563)")
                     break
