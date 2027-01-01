@@ -199,11 +199,35 @@
   }
  },
  {
+  "text": "CCNAの新しい範囲、OSPFはIPv4用とIPv6用の両方を設定できるか問われる。IPv6はもう「そのうちやる」じゃ済まないんだな。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
+  "app": "CCNA試験対策 200-301",
+  "reply": "https://apps.apple.com/jp/app/id6808085723",
+  "bridge": "IPv6の省略形、手を動かすと早い。毎回ちがう問題が出る計算ドリルつきのCCNAアプリがあります。",
+  "bridge_after": {
+   "app_id": "6808085723",
+   "version": "1.3.0",
+   "bridge": "IPv6用のOSPFv3の節もあり。新範囲 v2.0 対応のCCNA教材アプリがあります。"
+  }
+ },
+ {
   "text": "CCNAの新しい範囲、パケットキャプチャの結果を見て原因を探す項目があるんよね。pingが通るかどうかの、もう一歩先。",
   "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
   "bridge": "用語でつまずいたら、そこだけ探して読む。本文をまるごと検索できる新しいCCNA（v2.0）対応の教材アプリがあります。"
+ },
+ {
+  "text": "新しいCCNA、HSRPだけじゃなくVRRPの動作状態も読めるかが範囲に入ってる。ゲートウェイの冗長化、標準規格のほうも見ておく時代。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
+  "app": "CCNA試験対策 200-301",
+  "reply": "https://apps.apple.com/jp/app/id6808085723",
+  "bridge": "出力例を見ながら読むと早い。CCNAの範囲を順に読める教材アプリがあります。",
+  "bridge_after": {
+   "app_id": "6808085723",
+   "version": "1.3.0",
+   "bridge": "VRRPの状態の読み方も入っています。2027年2月3日からの新範囲 v2.0 に対応したCCNAの教材アプリがあります。"
+  }
  },
  {
   "text": "新しいCCNA、ネットワークの構成図が実物と合ってるかをCDPとLLDPで確かめる項目がある。図が古いまま、ありそうな話。",
@@ -213,11 +237,25 @@
   "bridge": "範囲が広いときは、章ごとに区切ると進めやすい。新しいCCNA（v2.0）の日本語教材と問題が入ったアプリがあります。"
  },
  {
+  "text": "ネットにつながらない時、最初に見るのは難しい設定じゃなくて、ケーブルとランプ。CCNAの範囲表も、いちばん最初の項目がケーブルと差し込み口の不具合なんよね。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
+  "app": "CCNA試験対策 200-301",
+  "reply": "https://apps.apple.com/jp/app/id6808085723",
+  "bridge": "近い所から順に確かめると、原因が見つかる。切り分け方から読める、新しいCCNA（v2.0）対応の教材アプリがあります。"
+ },
+ {
   "text": "同じ機械につないだパソコン同士なのに、通信できない。故障じゃなくて、わざと分けてあることがある。VLANっていう、会社でよく使う仕組み。",
   "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
   "bridge": "分け方とつなぎ方が分かると、会社のネットワークが見えてくる。VLANを基本から読める、新しいCCNA（v2.0）対応の教材アプリがあります。"
+ },
+ {
+  "text": "会社の壁の差し込み口、知らないパソコンをつないだら自動で閉じるように設定できる。ポートセキュリティっていう、CCNAの範囲。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
+  "app": "CCNA試験対策 200-301",
+  "reply": "https://apps.apple.com/jp/app/id6808085723",
+  "bridge": "入口を守る設定も、試験の範囲。問題を解きながら覚えられる、新しいCCNA（v2.0）対応の教材アプリがあります。"
  },
  {
   "text": "家のルーターでよく見る192.168から始まる番号、家や会社の中だけで使う用に取ってある番号なんよね。だから隣の家と同じでも困らない。",
@@ -227,11 +265,25 @@
   "bridge": "身近な番号から入ると、アドレスの話は分かりやすい。計算ドリルつきの新しいCCNA（v2.0）対応アプリがあります。"
  },
  {
+  "text": "IPv6の説明でよく見る「2001:db8」、説明書の例に使うためだけに取ってある番号なんだって。電話番号でいう、ドラマ用の番号みたいなもの。",
+  "source": "https://www.rfc-editor.org/rfc/rfc3849.txt",
+  "app": "CCNA試験対策 200-301",
+  "reply": "https://apps.apple.com/jp/app/id6808085723",
+  "bridge": "例の番号だと分かると、説明が急に読みやすい。IPv6の計算も練習できる新しいCCNA（v2.0）対応アプリがあります。"
+ },
+ {
   "text": "WindowsのIPアドレスが169.254から始まってたら、番号を配ってもらえてないサイン。パソコンより先に、配る側のDHCPまで届いてるかを見る。",
   "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
   "bridge": "番号を見るだけで、疑う場所がしぼれる。DHCPの切り分けも読める、新しいCCNA（v2.0）対応の教材アプリがあります。"
+ },
+ {
+  "text": "同じ行き先に当てはまる道が2つあったら、ルーターは範囲が細かいほうを選ぶ。経路の表の読み方、ここが分かると急に楽になる。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
+  "app": "CCNA試験対策 200-301",
+  "reply": "https://apps.apple.com/jp/app/id6808085723",
+  "bridge": "経路の表が読めると、データの行き先が分かる。表の見方から読める、新しいCCNA（v2.0）対応の教材アプリがあります。"
  },
  {
   "text": "メールの送り先のサーバーを調べるのがMXレコード、サイトの住所を調べるのがAレコード。新しいCCNA、DNSの記録から不具合の原因を探す項目がある。",
@@ -241,11 +293,25 @@
   "bridge": "名前が引けないだけで、ネットは止まって見える。DNSの切り分けも読める、新しいCCNA（v2.0）対応の教材アプリがあります。"
  },
  {
+  "text": "家のWi-Fi、2.4GHzは遠くまで届きやすくて、5GHzは速いけど壁に弱い。どっちが上、じゃなくて使い分けなんよね。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
+  "app": "CCNA試験対策 200-301",
+  "reply": "https://apps.apple.com/jp/app/id6808085723",
+  "bridge": "電波の性質が分かると、置き場所も決めやすい。無線の基礎から読める、新しいCCNA（v2.0）対応の教材アプリがあります。"
+ },
+ {
   "text": "スイッチ同士を2本の線でつないだら速くなる、とは限らない。輪になって、片方が止められてる事が多い。束ねる設定をして、やっと2本とも使える。",
   "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
   "bridge": "線を増やすだけじゃ速くならない。束ね方の考え方も読める、新しいCCNA（v2.0）対応の教材アプリがあります。"
+ },
+ {
+  "text": "家のスマホもパソコンも、外から見ると同じ1つの住所に見える事が多い。ルーターが出口で書き換えてる。あの箱、地味に働き者。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
+  "app": "CCNA試験対策 200-301",
+  "reply": "https://apps.apple.com/jp/app/id6808085723",
+  "bridge": "出口で何が起きてるかが分かると、楽しくなる。NATの仕組みも読める、新しいCCNA（v2.0）対応の教材アプリがあります。"
  },
  {
   "text": "パソコンは動くのに、隣の席のIP電話だけ動かない。そんな時は、スイッチが線から電気を送れているかも疑う。電話の電源も、LANの線から来てる事がある。",
@@ -255,11 +321,25 @@
   "bridge": "通信と電気の両方を疑う。PoEの切り分けも読める、新しいCCNA（v2.0）対応の教材アプリがあります。"
  },
  {
+  "text": "Wi-Fiはつながってるのに、ネットが見られない。電波の問題とは限らない。住所の番号か、名前を調べる所でつまずいてる事もある。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
+  "app": "CCNA試験対策 200-301",
+  "reply": "https://apps.apple.com/jp/app/id6808085723",
+  "bridge": "つながらない理由は、1つじゃない。順番に疑う練習ができる、新しいCCNA（v2.0）対応の教材アプリがあります。"
+ },
+ {
   "text": "つながらない時のping、行き先まで一気に打つより、近い所から順に打つほうが早い。どこまで届いたかで、壊れてる場所がしぼれる。",
   "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
   "bridge": "順番を決めておくと、慌てない。切り分けの考え方から読める、新しいCCNA（v2.0）対応の教材アプリがあります。"
+ },
+ {
+  "text": "ネットワークの機械100台に同じ設定を入れる時、1台ずつ打つ人もいれば、手順を1枚書いて全部に流す人もいる。後のほうがCCNAの範囲に入ってる。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
+  "app": "CCNA試験対策 200-301",
+  "reply": "https://apps.apple.com/jp/app/id6808085723",
+  "bridge": "自動化も、もう特別な話じゃない。新しい範囲を順番に読める、新しいCCNA（v2.0）対応の教材アプリがあります。"
  },
  {
   "text": "アクセスリストは上から順に見て、当てはまった所で終わり。下にどれだけ正しい許可を書いても、上で拒否されたら届かない。",
@@ -269,6 +349,13 @@
   "bridge": "並び順ひとつで結果が変わる。アクセスリストの読み方も入った、新しいCCNA（v2.0）対応の教材アプリがあります。"
  },
  {
+  "text": "新しいCCNAには、AIに送る指示文を選ぶ項目がある。ネットワークの資格で、AIへの頼み方まで聞かれる時代になった。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
+  "app": "CCNA試験対策 200-301",
+  "reply": "https://apps.apple.com/jp/app/id6808085723",
+  "bridge": "覚える範囲は、時代で変わる。AIの項目も入った、新しいCCNA（v2.0）対応の教材アプリがあります。"
+ },
+ {
   "text": "普段は使わない予備の道を、わざと優先度を下げて書いておく。本命の道が消えた時だけ、表に出てくる。控え選手みたいな設定。",
   "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
   "app": "CCNA試験対策 200-301",
@@ -276,11 +363,25 @@
   "bridge": "予備の道の書き方にも決まりがある。経路の表の読み方から練習できる、新しいCCNA（v2.0）対応の教材アプリがあります。"
  },
  {
+  "text": "スイッチに同じ名前の人が何人もログインしてたら、誰が設定を変えたか分からない。だから1人ずつ本人確認して、記録も残す。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
+  "app": "CCNA試験対策 200-301",
+  "reply": "https://apps.apple.com/jp/app/id6808085723",
+  "bridge": "守るだけじゃなく、後で追えるようにする。管理の基本から読める、新しいCCNA（v2.0）対応の教材アプリがあります。"
+ },
+ {
   "text": "VPNには2種類ある。会社と支店をつなぐものと、家から1人で会社に入るもの。同じ名前でも、つなぐ相手が違う。",
   "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
   "bridge": "違いを言葉にできると、覚えやすい。VPNの基礎から読める、新しいCCNA（v2.0）対応の教材アプリがあります。"
+ },
+ {
+  "text": "住所の番号の後ろにつく「/24」は、どこまでが同じご近所かの印。/24なら、機械に割り当てられる番号は254個。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
+  "app": "CCNA試験対策 200-301",
+  "reply": "https://apps.apple.com/jp/app/id6808085723",
+  "bridge": "数字の意味が分かると、計算もこわくない。アドレスの計算も練習できる、新しいCCNA（v2.0）対応の教材アプリがあります。"
  },
  {
   "text": "機械が残す記録の重さは、0から7の番号。数字が大きいほど深刻、と思いきや逆。0がいちばんまずい。",

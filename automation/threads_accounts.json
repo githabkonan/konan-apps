@@ -1,5 +1,5 @@
 {
- "note": "1アカウント=1ジャンル=別アプリ。1日2本(konan 2026-12-09 決定・時刻は 2026-12-16 に 6時と18時へ変更): 朝6時も夜18時も、本文は普通の情報発信だけ(アプリの話を書かない)+返信1=話題とアプリをつなぐ一文(bridge)→ 返信2=アプリのURL の3段階(12/16 12:26 指示)。時刻は JST。enabled:false は鍵が未接続。時刻・本数・割当は konan の了承なしに変えない。note・Kindle 発信は 12/9 中止。",
+ "note": "【2027-01-02 08:49 konan「全部18時固定にしろ」】全アカウント 18時の1枠だけ=1日1本。朝6時枠は廃止。足さない・戻さない(konan の明言がいる)。本文は普通の情報発信だけ → 返信1=話題とアプリをつなぐ一文(bridge)→ 返信2=アプリのURL の3段階。朝枠に残っていた原稿(info_*.json)は18時の原稿へ1本おきに移した。時刻は JST。enabled:false は鍵が未接続。note・Kindle 発信は 12/9 中止。",
  "accounts": [
   {
    "key": "saku",
@@ -7,11 +7,6 @@
    "genre": "自衛隊",
    "secret": "SAKU",
    "slots": [
-    {
-     "hour_jst": 6,
-     "kind": "info",
-     "queue": "threads_q/info_jsdf.json"
-    },
     {
      "hour_jst": 18,
      "kind": "promo",
@@ -25,11 +20,6 @@
    "genre": "ゲーム(ワンライフ・3億分の1)",
    "secret": "SAKUTTO",
    "slots": [
-    {
-     "hour_jst": 6,
-     "kind": "info",
-     "queue": "threads_q/info_onelife.json"
-    },
     {
      "hour_jst": 18,
      "kind": "promo",
@@ -48,11 +38,6 @@
    "secret": "UF",
    "slots": [
     {
-     "hour_jst": 6,
-     "kind": "info",
-     "queue": "threads_q/info_habit.json"
-    },
-    {
      "hour_jst": 18,
      "kind": "promo",
      "queue": "threads_q/habit.json"
@@ -65,11 +50,6 @@
    "genre": "語学(ひた単・韓国語)",
    "secret": "QUAN",
    "slots": [
-    {
-     "hour_jst": 6,
-     "kind": "info",
-     "queue": "threads_q/info_lang.json"
-    },
     {
      "hour_jst": 18,
      "kind": "promo",
@@ -84,11 +64,6 @@
    "secret": "HEALTH",
    "slots": [
     {
-     "hour_jst": 6,
-     "kind": "info",
-     "queue": "threads_q/info_health.json"
-    },
-    {
      "hour_jst": 18,
      "kind": "promo",
      "queue": "threads_q/health.json"
@@ -101,11 +76,6 @@
    "genre": "CCNA",
    "secret": "IT",
    "slots": [
-    {
-     "hour_jst": 6,
-     "kind": "info",
-     "queue": "threads_q/info_it.json"
-    },
     {
      "hour_jst": 18,
      "kind": "promo",
@@ -120,11 +90,6 @@
    "secret": "DEN",
    "slots": [
     {
-     "hour_jst": 6,
-     "kind": "info",
-     "queue": "threads_q/info_denko.json"
-    },
-    {
      "hour_jst": 18,
      "kind": "promo",
      "queue": "threads_q/denko.json"
@@ -138,11 +103,6 @@
    "secret": "FIELD",
    "enabled": false,
    "slots": [
-    {
-     "hour_jst": 6,
-     "kind": "info",
-     "queue": "threads_q/info_field.json"
-    },
     {
      "hour_jst": 18,
      "kind": "promo",
