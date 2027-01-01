@@ -122,6 +122,20 @@
    "video": "news_20270105_vlan.mp4",
    "cover": "covers/news_20270105_vlan_cover.jpg",
    "caption": "同じ機械につないだのに、隣のパソコンとつながらない。\n故障じゃない。わざと、分けてある。\n一台のスイッチを、見えない壁で、いくつにも分ける。\nこれが、ブイラン。会社のネットワークで、よく使う仕組みだ。\n例えば、経理と営業の通信を、混ぜないために使う。\n番号を一つ間違えると、その席だけ、つながらなくなる。\nそれを見つけて、直せる人が、ネットワークエンジニアだ。\n\nプロフィールのリンクから、CCNA対策アプリを入手。\n新しい範囲の、29項目すべてに対応。\n→ @kazuya89318\n\n出典: Cisco「200-301 CCNA v2.0 Exam Topics」 2.1・2.2(VLAN)\n※映像の画像はイメージです(AI生成)。\n#CCNA #ネットワークエンジニア #IT資格 #PR\nBGM: 'Volatile Reaction' by Kevin MacLeod (incompetech.com) CC BY 4.0 / 音声: VOICEVOX:青山龍星 / 画像: AI生成(FLUX.2 klein)"
+  },
+  {
+   "account": "kazuya89318",
+   "pin": "2027-01-06 18",
+   "video": "news_20270106_ping.mp4",
+   "cover": "covers/news_20270106_ping_cover.jpg",
+   "caption": "ネットがつながらない。プロは、どこから見るか。\nまず、線がささっているか、ランプがついているかを見る。\n次に、パソコンに、ネット上の住所が、ちゃんと付いているか。\nそれから、ルーターまで、返事が返ってくるか試す。ピン、という命令だ。\n最後に、サイトの名前から、行き先を調べられるか。\n近い所から、順に確かめる。だから、原因が分かる。\nこの順番こそ、シーシーエヌエーの勉強で、身につく力だ。\n\nプロフィールのリンクから、CCNA対策アプリを入手。\n新しい範囲の、29項目すべてに対応。\n→ @kazuya89318\n\n出典: Cisco「200-301 CCNA v2.0 Exam Topics」 1.1・1.3・2.4・4.4\n※映像の画像はイメージです(AI生成)。\n#CCNA #ネットワークエンジニア #IT資格 #PR\nBGM: 'Volatile Reaction' by Kevin MacLeod (incompetech.com) CC BY 4.0 / 音声: VOICEVOX:青山龍星 / 画像: AI生成(FLUX.2 klein)"
+  },
+  {
+   "account": "kazuya89318",
+   "pin": "2027-01-08 18",
+   "video": "news_20270108_port.mp4",
+   "cover": "covers/news_20270108_port_cover.jpg",
+   "caption": "会社の壁の差し込み口に、知らないパソコンをつないだら、どうなるか。\nきちんと設定してあれば、その口が、自動で閉じる。\nスイッチが、つながった機械の番号を、見ているからだ。\n登録していない番号なら、通さない。\nポートセキュリティ、という設定だ。\n何もしていなければ、そのまま、つながってしまうこともある。\n入口を守る設定も、シーシーエヌエーの、試験範囲だ。\n\nプロフィールのリンクから、CCNA対策アプリを入手。\n新しい範囲の、29項目すべてに対応。\n→ @kazuya89318\n\n出典: Cisco「200-301 CCNA v2.0 Exam Topics」 4.7.e(Port security)\n※映像の画像はイメージです(AI生成)。\n#CCNA #ネットワークエンジニア #IT資格 #PR\nBGM: 'Volatile Reaction' by Kevin MacLeod (incompetech.com) CC BY 4.0 / 音声: VOICEVOX:青山龍星 / 画像: AI生成(FLUX.2 klein)"
   }
  ]
 }
