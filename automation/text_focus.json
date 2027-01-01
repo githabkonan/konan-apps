@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T05:40",
- "since": "2026-12-25",
+ "updated": "2027-01-02T05:40",
+ "since": "2026-12-26",
  "total_jpy": 4590,
  "app": "ミリタリー英語トレーナー",
  "share": 0.556,
@@ -9,14 +9,13 @@
   "ミリタリー英語トレーナー": 2550,
   "ワンライフ：80億分の1の人生": 1360,
   "?jcgexam": 680,
-  "?milchugo-001": 0,
   "?keiei-the-beginning-001": 0,
-  "CCNA試験対策 200-301": 0,
-  "?fiveminutes001": 0,
   "?unkankamotsu_ios_20260728": 0,
+  "CCNA試験対策 200-301": 0,
   "?jsdf-kusou-001": 0,
   "一陸技 試験対策": 0,
   "?jsdf-rikuso-shiken-001": 0,
-  "?jsdf-rikusou-001": 0
+  "?jsdf-rikusou-001": 0,
+  "?jsdfyobi-ios-2026": 0
  }
 }
