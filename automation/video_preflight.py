@@ -12,6 +12,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 VIDEOS = os.path.join(HERE, "..", "videos")
 FF = os.environ.get("FFMPEG", "ffmpeg")
 MIN_VOICED_RATIO = 0.35
+NO_VOICE = {p["video"] for p in json.load(open(os.path.join(HERE, "post_queue.json"), encoding="utf-8"))["posts"] if p.get("no_voice") and p.get("video")}
 
 def voiced_ratio(path):
     """音声帯域の非無音率と全長を返す"""
@@ -48,7 +49,7 @@ def main():
         vr, dur = voiced_ratio(t)
         if vr is None:
             fails.append((os.path.basename(t), "解析不能")); continue
-        ok = vr >= MIN_VOICED_RATIO
+        ok = vr >= (0.10 if os.path.basename(t) in NO_VOICE else MIN_VOICED_RATIO)   # 効果音だけの「もしも系」は無音でない事だけ見る(konan 2027-01-01)
         print(f"{'OK  ' if ok else 'FAIL'} {os.path.basename(t)}  voiced={vr:.0%} dur={dur:.0f}s")
         if not ok:
             fails.append((os.path.basename(t), f"発話量{vr:.0%} < {MIN_VOICED_RATIO:.0%}=ナレ無し/無音疑い"))

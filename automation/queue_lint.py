@@ -254,7 +254,7 @@ def lint(path, bad_keys=None):
             if p.get("yt_desc"):
                 fields.append(("yt_desc", p.get("yt_desc", "")))
             for fk, fv in fields:
-                if not any(x in (fv or "") for x in OKV):
+                if not p.get("no_voice") and (not any(x in (fv or "") for x in OKV)):  # no_voice=声もBGMも使わない「もしも系」(konan 2027-01-01)
                     errs.append(f"{tag}: {fk} に読み上げ話者のクレジット(VOICEVOX:<キャラ名> / AivisSpeech: まお)が無い — 隔離(F-563)")
                     break
         # 【2026-12-20 konan「アプリの紹介のシーン毎回同じ文言にしてない?量産スパムとして凍結される」】

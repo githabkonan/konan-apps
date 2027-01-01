@@ -1,9 +1,57 @@
 {
  "note": "Instagram の追加3アカウント。posts に {account, pin:'YYYY-MM-DD HH', video, cover, caption} を足した物だけ出る。konan の「出して良い」が konan_ok.json に無い動画は出ない。",
  "accounts": [
-  {"handle": "quan171718", "secret": "QUAN", "genre": "語学"},
-  {"handle": "kazuya89318", "secret": "KAZUYA", "genre": "CCNA"},
-  {"handle": "denkoulife", "secret": "DENKO", "genre": "電工"}
+  {
+   "handle": "quan171718",
+   "secret": "QUAN",
+   "genre": "語学"
+  },
+  {
+   "handle": "kazuya89318",
+   "secret": "KAZUYA",
+   "genre": "CCNA"
+  },
+  {
+   "handle": "denkoulife",
+   "secret": "DENKO",
+   "genre": "電工"
+  }
  ],
- "posts": []
+ "posts": [
+  {
+   "account": "denkoulife",
+   "pin": "2027-01-02 18",
+   "video": "news_20270102_keikoto.mp4",
+   "cover": "covers/news_20270102_keikoto_cover.jpg",
+   "caption": "この1月から、作れなくなる蛍光灯が増えた。\n残りの、長い蛍光灯と、丸い蛍光灯も。\n今年の終わりで、製造が終わる。\n今使っている物は、そのまま使って大丈夫。\nでも、LEDに替える時は、工事が要ることもある。\n配線を変える工事は、電気工事士の仕事だ。\nまずは、家の照明を、見上げてみて。\n\nプロフィールのリンクから、電工ライフを入手。\n第二種の学科と技能を、スマホで練習。\n→ @denkoulife\n\n出典: 環境省「一般照明用の蛍光ランプの規制について」/ NITE 2025年3月27日\n※映像の画像はイメージです(AI生成)。\n#電気工事士 #蛍光灯 #LED #PR\nBGM: 'Deliberate Thought' by Kevin MacLeod (incompetech.com) CC BY 4.0 / 音声: VOICEVOX:青山龍星 / 画像: AI生成(FLUX.2 klein)"
+  },
+  {
+   "account": "kazuya89318",
+   "pin": "2027-01-02 18",
+   "video": "news_20270102_171.mp4",
+   "cover": "covers/news_20270102_171_cover.jpg",
+   "caption": "大きな地震のあと、電話が急につながらなくなる。\n被災地への電話が、一気に集まるからだ。\n東日本大震災では、普段の50倍以上も集中した会社があった。\nネットワークの仕事は、こういう混雑にも備える。\nそんな時、声を預けておけるのが、171の伝言板。\n正月の体験期間は、1月3日の夜まで。\n今日のうちに、家族と一度、試しておこう。\n\nプロフィールのリンクから、CCNA対策アプリを入手。\n新しい範囲の、29項目すべてに対応。\n→ @kazuya89318\n\n出典: 総務省「災害用伝言サービス」/ NTT東日本「体験利用のご案内」\n※映像の画像はイメージです(AI生成)。\n#CCNA #ネットワーク #防災 #PR\nBGM: 'Volatile Reaction' by Kevin MacLeod (incompetech.com) CC BY 4.0 / 音声: VOICEVOX:青山龍星 / 画像: AI生成(FLUX.2 klein)"
+  },
+  {
+   "account": "quan171718",
+   "pin": "2027-01-02 18",
+   "video": "film_20270102_kaze.mp4",
+   "cover": "covers/film_20270102_kaze_cover.jpg",
+   "caption": "もしも、単語カードを1枚めくるたびに風が2倍強くなったら?\n\nあなたなら何枚目までめくれる?\n\nプロフィールのリンクから、英単語アプリを入手。\n→ @quan171718\n\n※空想のシミュレーションです\n#もしも #英単語 #英語勉強 #シミュレーション #PR\n映像: 3DCG(自作)"
+  },
+  {
+   "account": "quan171718",
+   "pin": "2027-01-07 18",
+   "video": "film_20270107_ojigi.mp4",
+   "cover": "covers/film_20270107_ojigi_cover.jpg",
+   "caption": "もしも、「アンニョンハセヨ」と言うたびにおじぎが2倍深くなったら?\n\n안녕하세요(アンニョンハセヨ)=こんにちは\n\nプロフィールのリンクから、韓国語アプリを入手。\n→ @quan171718\n\n※空想のシミュレーションです\n#もしも #韓国語 #韓国語勉強 #シミュレーション #PR\n音声: VOICEVOX:雀松朱司(CV:狐狗狸ラク)・VOICEVOX:冥鳴ひまり / 映像: 3DCG(自作)"
+  },
+  {
+   "account": "denkoulife",
+   "pin": "2027-01-08 18",
+   "video": "film_20270108_neji.mp4",
+   "cover": "covers/film_20270108_neji_cover.jpg",
+   "caption": "もしも、ネジを1回しめるたびに力が2倍になったら?\n\nしめすぎ注意。\n\nプロフィールのリンクから、電工ライフを入手。\n第二種の学科と技能を、スマホで練習。\n→ @denkoulife\n\n※空想のシミュレーションです\n#もしも #電気工事士 #電工 #シミュレーション #PR\n映像: 3DCG(自作)"
+  }
+ ]
 }
