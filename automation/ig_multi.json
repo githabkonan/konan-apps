@@ -1,0 +1,9 @@
+{
+ "note": "Instagram の追加3アカウント。posts に {account, pin:'YYYY-MM-DD HH', video, cover, caption} を足した物だけ出る。konan の「出して良い」が konan_ok.json に無い動画は出ない。",
+ "accounts": [
+  {"handle": "quan171718", "secret": "QUAN", "genre": "語学"},
+  {"handle": "kazuya89318", "secret": "KAZUYA", "genre": "CCNA"},
+  {"handle": "denkoulife", "secret": "DENKO", "genre": "電工"}
+ ],
+ "posts": []
+}
