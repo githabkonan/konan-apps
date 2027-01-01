@@ -49,6 +49,21 @@ def publish(uid, tok, text, reply_to=None):
     return call(f"{uid}/threads_publish", {"creation_id": cid, "access_token": tok})["id"]
 
 
+def ok_key(item):
+    import hashlib
+    return hashlib.sha1("|".join((item.get(k) or "").strip() for k in ("text", "bridge", "reply")).encode()).hexdigest()[:16]
+
+
+def konan_ok(item):
+    """konan 2027-01-01 19:20「文章の投稿も俺が確認する」。threads_ok.json に承認の記録がある原稿だけ出す。
+    文章を1字でも直すと記録と合わなくなり、もう一度確認が要る。「all」に said があれば全部任された状態。"""
+    try:
+        ok = json.load(open(os.path.join(HERE, "threads_ok.json"), encoding="utf-8"))
+    except Exception:
+        return False
+    return any(isinstance(ok.get(k), dict) and bool(str(ok[k].get("said") or "").strip()) for k in ("all", ok_key(item)))
+
+
 def waiting_reauth(a, msg, now):
     """本人の再許可待ちと分かっている鍵切れか(threads_accounts.json の reauth_since から14日間だけ True)。
 
@@ -221,6 +236,8 @@ def main():
             item = q[n]; text = item["text"].strip()
             if "http" in text:
                 errors.append(f"{key}: {s['queue']} の原稿{n}の本文に URL がある。出さない"); continue
+            if not konan_ok(item):
+                print(f"::warning::{key}: {hk}時枠は konan の確認待ちのため出さない({s['queue']} の原稿{n})"); continue
             pid = publish(uid, tok, text[:500])
             st["q"][s["queue"]] = n + 1; st["done"][hk] = today
             st.setdefault("log", []).append({"date": today, "slot": hk, "pid": pid, "queue": s["queue"], "i": n})
