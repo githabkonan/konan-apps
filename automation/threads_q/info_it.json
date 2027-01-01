@@ -205,18 +205,18 @@
   }
  },
  {
-  "text": "ティーポットでコーヒーを淹れようとしたら返ってくるエラー番号がある。418。1998年のエイプリルフールに出た、本物の文書に載ってる。",
-  "source": "https://www.rfc-editor.org/rfc/rfc2324.txt",
+  "text": "ネットにつながらない時、最初に見るのは難しい設定じゃなくて、ケーブルとランプ。CCNAの範囲表も、いちばん最初の項目がケーブルと差し込み口の不具合なんよね。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
-  "bridge": "番号の意味が分かると、ログも読み物になる。新しいCCNA（v2.0）の範囲を日本語で読める教材アプリがあります。"
+  "bridge": "近い所から順に確かめると、原因が見つかる。切り分け方から読める、新しいCCNA（v2.0）対応の教材アプリがあります。"
  },
  {
-  "text": "インターネットの決まりごとをまとめた文書、第1号は1969年4月7日付。いまも誰でもそのまま読める。物持ちがよすぎる。",
-  "source": "https://www.rfc-editor.org/rfc/rfc1.txt",
+  "text": "会社の壁の差し込み口、知らないパソコンをつないだら自動で閉じるように設定できる。ポートセキュリティっていう、CCNAの範囲。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
-  "bridge": "古い決まりが、いまの試験にもつながってる。本文をまるごと検索できる新しいCCNA（v2.0）対応の教材アプリがあります。"
+  "bridge": "入口を守る設定も、試験の範囲。問題を解きながら覚えられる、新しいCCNA（v2.0）対応の教材アプリがあります。"
  },
  {
   "text": "IPv6の説明でよく見る「2001:db8」、説明書の例に使うためだけに取ってある番号なんだって。電話番号でいう、ドラマ用の番号みたいなもの。",
@@ -226,11 +226,11 @@
   "bridge": "例の番号だと分かると、説明が急に読みやすい。IPv6の計算も練習できる新しいCCNA（v2.0）対応アプリがあります。"
  },
  {
-  "text": "無限の数のサルにタイプライターを打たせて、シェイクスピアが書けたか調べる。そのための通信の決まりが、本当に公開されてる。",
-  "source": "https://www.rfc-editor.org/rfc/rfc2795.txt",
+  "text": "同じ行き先に当てはまる道が2つあったら、ルーターは範囲が細かいほうを選ぶ。経路の表の読み方、ここが分かると急に楽になる。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
-  "bridge": "笑える文書も、作りは本物そっくり。通信の決まりごとを基礎から読める新しいCCNA（v2.0）対応の教材アプリがあります。"
+  "bridge": "経路の表が読めると、データの行き先が分かる。表の見方から読める、新しいCCNA（v2.0）対応の教材アプリがあります。"
  },
  {
   "text": "説明書でよく見る「example.com」、例に使うために取ってあるアドレスなんだって。1999年からずっと、例のためだけにある。",

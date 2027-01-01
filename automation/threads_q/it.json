@@ -213,11 +213,11 @@
   "bridge": "範囲が広いときは、章ごとに区切ると進めやすい。新しいCCNA（v2.0）の日本語教材と問題が入ったアプリがあります。"
  },
  {
-  "text": "伝書鳩でインターネットの通信を運ぶ規格が、本当に公開されてる。1990年4月1日付。紙に印刷して鳩の足に巻くらしい。",
-  "source": "https://www.rfc-editor.org/rfc/rfc1149.txt",
+  "text": "同じ機械につないだパソコン同士なのに、通信できない。故障じゃなくて、わざと分けてあることがある。VLANっていう、会社でよく使う仕組み。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
-  "bridge": "冗談が分かるのも、基礎を知ってるから。ネットワークの基本から順に読める新しいCCNA（v2.0）対応の教材アプリがあります。"
+  "bridge": "分け方とつなぎ方が分かると、会社のネットワークが見えてくる。VLANを基本から読める、新しいCCNA（v2.0）対応の教材アプリがあります。"
  },
  {
   "text": "家のルーターでよく見る192.168から始まる番号、家や会社の中だけで使う用に取ってある番号なんよね。だから隣の家と同じでも困らない。",
@@ -227,18 +227,18 @@
   "bridge": "身近な番号から入ると、アドレスの話は分かりやすい。計算ドリルつきの新しいCCNA（v2.0）対応アプリがあります。"
  },
  {
-  "text": "パソコンに自分の名前をつけるのはやめたほうがいい、って1990年の文書に書いてある。人の話か機械の話か、分からなくなるから。",
-  "source": "https://www.rfc-editor.org/rfc/rfc1178.txt",
+  "text": "WindowsのIPアドレスが169.254から始まってたら、番号を配ってもらえてないサイン。パソコンより先に、配る側のDHCPまで届いてるかを見る。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
-  "bridge": "名前のつけ方ひとつにも理由がある。ネットワークの基本を順に読める新しいCCNA（v2.0）対応の教材アプリがあります。"
+  "bridge": "番号を見るだけで、疑う場所がしぼれる。DHCPの切り分けも読める、新しいCCNA（v2.0）対応の教材アプリがあります。"
  },
  {
-  "text": "「どんなに頑張っても、光の速さは上げられない」。ネットワークの真理をまとめた、1996年のエイプリルフールの文書より。ほんとそう。",
-  "source": "https://www.rfc-editor.org/rfc/rfc1925.txt",
+  "text": "メールの送り先のサーバーを調べるのがMXレコード、サイトの住所を調べるのがAレコード。新しいCCNA、DNSの記録から不具合の原因を探す項目がある。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
-  "bridge": "遅さの理由が分かると、直し方も見えてくる。新しいCCNA（v2.0）の範囲を日本語で読める教材アプリがあります。"
+  "bridge": "名前が引けないだけで、ネットは止まって見える。DNSの切り分けも読める、新しいCCNA（v2.0）対応の教材アプリがあります。"
  },
  {
   "text": "ネットワークの故障を直す道具として、黄色いニワトリの人形を紹介した文書がある。使い方は、調子の悪い機械に向かって振る。1998年4月1日の公開。",
