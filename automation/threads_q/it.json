@@ -241,38 +241,52 @@
   "bridge": "名前が引けないだけで、ネットは止まって見える。DNSの切り分けも読める、新しいCCNA（v2.0）対応の教材アプリがあります。"
  },
  {
-  "text": "ネットワークの故障を直す道具として、黄色いニワトリの人形を紹介した文書がある。使い方は、調子の悪い機械に向かって振る。1998年4月1日の公開。",
-  "source": "https://www.rfc-editor.org/rfc/rfc2321.txt",
+  "text": "スイッチ同士を2本の線でつないだら速くなる、とは限らない。輪になって、片方が止められてる事が多い。束ねる設定をして、やっと2本とも使える。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
-  "bridge": "人形を振る前に、まず基本から。新しいCCNA（v2.0）の範囲を日本語で読める教材アプリがあります。"
+  "bridge": "線を増やすだけじゃ速くならない。束ね方の考え方も読める、新しいCCNA（v2.0）対応の教材アプリがあります。"
  },
  {
-  "text": "「23時59分60秒」って時刻、本当にある。うるう秒が入る時だけの、1秒のおまけ。1990年の大みそかにもあったらしい。",
-  "source": "https://www.rfc-editor.org/rfc/rfc3339.txt",
+  "text": "パソコンは動くのに、隣の席のIP電話だけ動かない。そんな時は、スイッチが線から電気を送れているかも疑う。電話の電源も、LANの線から来てる事がある。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
-  "bridge": "時刻を合わせる仕組みも、ネットワークの大事な部品。用語をまるごと検索できる新しいCCNA（v2.0）対応の教材アプリがあります。"
+  "bridge": "通信と電気の両方を疑う。PoEの切り分けも読める、新しいCCNA（v2.0）対応の教材アプリがあります。"
  },
  {
-  "text": "ルーターの交代を知らせる合図は、数字の255がついてないと捨てられる。機器をひとつ通ると減る数字だから、よそから届いた合図だと分かる。",
-  "source": "https://www.rfc-editor.org/rfc/rfc5798.txt",
+  "text": "つながらない時のping、行き先まで一気に打つより、近い所から順に打つほうが早い。どこまで届いたかで、壊れてる場所がしぼれる。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
-  "bridge": "数字ひとつにも理由があると、覚えやすい。計算ドリルもついた新しいCCNA（v2.0）対応アプリがあります。"
+  "bridge": "順番を決めておくと、慌てない。切り分けの考え方から読める、新しいCCNA（v2.0）対応の教材アプリがあります。"
  },
  {
-  "text": "ネットの通信の決まりでは、迷子になったデータが網の中に残れる時間を2分と見てる。計算じゃなくて「そう決めた」と書いてあるのが正直。",
-  "source": "https://www.rfc-editor.org/rfc/rfc9293.txt",
+  "text": "アクセスリストは上から順に見て、当てはまった所で終わり。下にどれだけ正しい許可を書いても、上で拒否されたら届かない。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
-  "bridge": "数字の理由まで書いてあると、読むのが楽しくなる。用語をまるごと検索できる新しいCCNA（v2.0）対応の教材アプリがあります。"
+  "bridge": "並び順ひとつで結果が変わる。アクセスリストの読み方も入った、新しいCCNA（v2.0）対応の教材アプリがあります。"
  },
  {
-  "text": "ファイルを送る仕組みの古い不具合に、「魔法使いの弟子」って名前がついてた。直ったのは1992年。名前のセンスがいい。",
-  "source": "https://www.rfc-editor.org/rfc/rfc1350.txt",
+  "text": "普段は使わない予備の道を、わざと優先度を下げて書いておく。本命の道が消えた時だけ、表に出てくる。控え選手みたいな設定。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
-  "bridge": "古い仕組みの話から入ると、新しいほうも頭に入る。新しいCCNA（v2.0）の範囲を日本語で読める教材アプリがあります。"
+  "bridge": "予備の道の書き方にも決まりがある。経路の表の読み方から練習できる、新しいCCNA（v2.0）対応の教材アプリがあります。"
+ },
+ {
+  "text": "VPNには2種類ある。会社と支店をつなぐものと、家から1人で会社に入るもの。同じ名前でも、つなぐ相手が違う。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
+  "app": "CCNA試験対策 200-301",
+  "reply": "https://apps.apple.com/jp/app/id6808085723",
+  "bridge": "違いを言葉にできると、覚えやすい。VPNの基礎から読める、新しいCCNA（v2.0）対応の教材アプリがあります。"
+ },
+ {
+  "text": "機械が残す記録の重さは、0から7の番号。数字が大きいほど深刻、と思いきや逆。0がいちばんまずい。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
+  "app": "CCNA試験対策 200-301",
+  "reply": "https://apps.apple.com/jp/app/id6808085723",
+  "bridge": "逆だと知ってるだけで、読み違えない。記録の読み方も入った、新しいCCNA（v2.0）対応の教材アプリがあります。"
  }
 ]

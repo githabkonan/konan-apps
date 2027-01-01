@@ -233,52 +233,52 @@
   "bridge": "経路の表が読めると、データの行き先が分かる。表の見方から読める、新しいCCNA（v2.0）対応の教材アプリがあります。"
  },
  {
-  "text": "説明書でよく見る「example.com」、例に使うために取ってあるアドレスなんだって。1999年からずっと、例のためだけにある。",
-  "source": "https://www.rfc-editor.org/rfc/rfc2606.txt",
+  "text": "家のWi-Fi、2.4GHzは遠くまで届きやすくて、5GHzは速いけど壁に弱い。どっちが上、じゃなくて使い分けなんよね。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
-  "bridge": "見慣れた文字の意味が分かると、少し楽しい。用語をまるごと検索できる新しいCCNA（v2.0）対応の教材アプリがあります。"
+  "bridge": "電波の性質が分かると、置き場所も決めやすい。無線の基礎から読める、新しいCCNA（v2.0）対応の教材アプリがあります。"
  },
  {
-  "text": "動画や通話でよく使われるUDPって仕組み、1980年に出た説明書はたったの3ページ。短いのに、今も現役。",
-  "source": "https://www.rfc-editor.org/rfc/rfc768.txt",
+  "text": "家のスマホもパソコンも、外から見ると同じ1つの住所に見える事が多い。ルーターが出口で書き換えてる。あの箱、地味に働き者。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
-  "bridge": "短い仕組みから順に押さえると、全体が見えてくる。計算ドリルもついた新しいCCNA（v2.0）対応アプリがあります。"
+  "bridge": "出口で何が起きてるかが分かると、楽しくなる。NATの仕組みも読める、新しいCCNA（v2.0）対応の教材アプリがあります。"
  },
  {
-  "text": "メールの決まりには、1行は78文字までがおすすめ、と書いてある。画面からはみ出して読みにくくなるのを防ぐため。昔の人の気づかい。",
-  "source": "https://www.rfc-editor.org/rfc/rfc5322.txt",
+  "text": "Wi-Fiはつながってるのに、ネットが見られない。電波の問題とは限らない。住所の番号か、名前を調べる所でつまずいてる事もある。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
-  "bridge": "決まりの裏には、だいたい誰かの困りごとがある。通信の基礎から順に読める新しいCCNA（v2.0）対応の教材アプリがあります。"
+  "bridge": "つながらない理由は、1つじゃない。順番に疑う練習ができる、新しいCCNA（v2.0）対応の教材アプリがあります。"
  },
  {
-  "text": "「送る時は慎重に、受け取る時は寛容に」。1981年に出た、インターネットの土台の文書に書いてある心得。人づきあいの話みたい。",
-  "source": "https://www.rfc-editor.org/rfc/rfc791.txt",
+  "text": "ネットワークの機械100台に同じ設定を入れる時、1台ずつ打つ人もいれば、手順を1枚書いて全部に流す人もいる。後のほうがCCNAの範囲に入ってる。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
-  "bridge": "土台になる考え方から入ると、後が楽になる。用語をまるごと検索できる新しいCCNA（v2.0）対応の教材アプリがあります。"
+  "bridge": "自動化も、もう特別な話じゃない。新しい範囲を順番に読める、新しいCCNA（v2.0）対応の教材アプリがあります。"
  },
  {
-  "text": "サイトの住所の、点と点の間の文字は63文字まで。全部つなげても255まで。そんなに長い名前、つける人いるのかな。",
-  "source": "https://www.rfc-editor.org/rfc/rfc1035.txt",
+  "text": "新しいCCNAには、AIに送る指示文を選ぶ項目がある。ネットワークの資格で、AIへの頼み方まで聞かれる時代になった。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
-  "bridge": "名前の仕組みが分かると、つながらない理由も探しやすい。計算も練習できる新しいCCNA（v2.0）対応アプリがあります。"
+  "bridge": "覚える範囲は、時代で変わる。AIの項目も入った、新しいCCNA（v2.0）対応の教材アプリがあります。"
  },
  {
-  "text": "洗濯ばさみに番号を書いて、パソコンをつなぐ人に1個ずつ配る。1997年のイベントで本当に使われた、IPアドレスの配り方。",
-  "source": "https://www.rfc-editor.org/rfc/rfc2322.txt",
+  "text": "スイッチに同じ名前の人が何人もログインしてたら、誰が設定を変えたか分からない。だから1人ずつ本人確認して、記録も残す。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
-  "bridge": "番号が重なると困るのは、今も同じ。アドレスの計算も練習できる新しいCCNA（v2.0）対応アプリがあります。"
+  "bridge": "守るだけじゃなく、後で追えるようにする。管理の基本から読める、新しいCCNA（v2.0）対応の教材アプリがあります。"
  },
  {
-  "text": "悪意のある通信には、自分で「悪意あり」の印をつけること。そういう決まりが、2003年4月1日に公開されてる。守る悪者、いるかな。",
-  "source": "https://www.rfc-editor.org/rfc/rfc3514.txt",
+  "text": "住所の番号の後ろにつく「/24」は、どこまでが同じご近所かの印。/24なら、機械に割り当てられる番号は254個。",
+  "source": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
   "app": "CCNA試験対策 200-301",
   "reply": "https://apps.apple.com/jp/app/id6808085723",
-  "bridge": "冗談の文書も、本物の仕組みを知ってると倍おもしろい。通信の基礎から順に読める新しいCCNA（v2.0）対応の教材アプリがあります。"
+  "bridge": "数字の意味が分かると、計算もこわくない。アドレスの計算も練習できる、新しいCCNA（v2.0）対応の教材アプリがあります。"
  }
 ]
