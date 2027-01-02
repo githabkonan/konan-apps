@@ -25,16 +25,6 @@ def approved(p, ok):
     return isinstance(r, dict) and bool(str(r.get("said") or "").strip()) and os.path.exists(f) and os.path.getsize(f) == r.get("size")
 
 
-def app_ready(p):
-    """need_app {"id","min"} がある動画は、その版が App Store に出てから出す(動画が案内する中身が、まだアプリに無い間は出さない)。読めない時も出さない。"""
-    n = p.get("need_app")
-    if not n: return True
-    try:
-        v = json.load(urllib.request.urlopen(f"https://itunes.apple.com/lookup?id={n['id']}&country=jp&t={int(time.time())}", timeout=30))["results"][0]["version"]
-        return [int(x) for x in v.split(".")] >= [int(x) for x in n["min"].split(".")]
-    except Exception: return False
-
-
 def due(p, now):
     t = datetime.datetime.strptime(p["pin"], "%Y-%m-%d %H")
     return t <= now < t + datetime.timedelta(hours=WINDOW_H) and t.date() == now.date()
@@ -83,7 +73,6 @@ def main():
             except Exception as e: err = 1; print("::error::接続NG", a["handle"], str(e)[:160])
         print("今出す物(DRY)", [(a["handle"], p["video"]) for a, p in go]); sys.exit(err)
     for a, p in go:
-        if not app_ready(p): err = 1; print(f"::error::アプリの {p['need_app']['min']} 版が未公開なので出さない {p['account']} {p['video']}"); continue
         try: print("投稿OK", a["handle"], p["video"], publish(a, p, state, base))
         except Exception as e: err = 1; print(f"::error::Instagram {a['handle']} {p['video']} {str(e)[:250]}")
     if not go: print("今出す物は無い")

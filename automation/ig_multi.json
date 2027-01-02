@@ -366,154 +366,98 @@
    "pin": "2027-01-09 18",
    "video": "news_20270109__google.mp4",
    "cover": "covers/news_20270109__google_cover.jpg",
-   "caption": "あのグーグルが、電気工事士を育て始めた。\n理由は、エーアイだ。どれだけ賢くても、電気が来なければ動かない。\n支援するのは、アメリカの電気工事の働き手、十万人の訓練。\nさらに、新しい見習いを、三万人育てる。\nアメリカの電気工事士は、十年で九パーセント増える見通しだ。\nエーアイを作る会社が、電気工事士を必要としている。\nエーアイの時代は、電気工事士の時代でもある。\n\nプロフィールのリンクから、電工ライフを入手。\n第二種、第一種、施工管理まで対応。\n→ @denkoulife\n\n出典: Google公式ブログ https://blog.google/company-news/outreach-and-initiatives/google-org/electrical-workers-ai-training/ / 米労働統計局「Electricians」 https://www.bls.gov/ooh/construction-and-extraction/electricians.htm\n※映像の画像はイメージです(AI生成)。\n#電気工事士 #AI #データセンター #PR\nBGM: 'Deliberate Thought' by Kevin MacLeod (incompetech.com) CC BY 4.0 / 音声: VOICEVOX:青山龍星 / 画像: AI生成(FLUX.2 klein)",
-   "need_app": {
-    "id": "6846133897",
-    "min": "1.1"
-   }
+   "caption": "あのグーグルが、電気工事士を育て始めた。\n理由は、エーアイだ。どれだけ賢くても、電気が来なければ動かない。\n支援するのは、アメリカの電気工事の働き手、十万人の訓練。\nさらに、新しい見習いを、三万人育てる。\nアメリカの電気工事士は、十年で九パーセント増える見通しだ。\nエーアイを作る会社が、電気工事士を必要としている。\nエーアイの時代は、電気工事士の時代でもある。\n\nプロフィールのリンクから、電工ライフを入手。\n第二種、第一種、施工管理まで対応。\n→ @denkoulife\n\n出典: Google公式ブログ https://blog.google/company-news/outreach-and-initiatives/google-org/electrical-workers-ai-training/ / 米労働統計局「Electricians」 https://www.bls.gov/ooh/construction-and-extraction/electricians.htm\n※映像の画像はイメージです(AI生成)。\n#電気工事士 #AI #データセンター #PR\nBGM: 'Deliberate Thought' by Kevin MacLeod (incompetech.com) CC BY 4.0 / 音声: VOICEVOX:青山龍星 / 画像: AI生成(FLUX.2 klein)"
   },
   {
    "account": "denkoulife",
    "pin": "2027-01-10 18",
    "video": "news_20270110__sabaki.mp4",
    "cover": "covers/news_20270110__sabaki_cover.jpg",
-   "caption": "電気工事の仕事が、どんどん、たまっている。\n大手二十社が抱える仕事は、三か月で進む量の、四点五倍。\n二〇二〇年には、三点一倍だった。\n増えているのは、半導体の工場。\nデータセンターと、電気を送る設備だ。\n国の資料にも、電気工事の供給がひっ迫していると書かれている。\n仕事のほうが、人を待っている。それが、今の電気工事士だ。\n\nプロフィールのリンクから、電工ライフを入手。\n第二種、第一種、施工管理まで対応。\n→ @denkoulife\n\n出典: 経済産業省「電気工事業の供給力に関する課題について」(2026年11月) https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/002049718.pdf\n※映像の画像はイメージです(AI生成)。\n#電気工事士 #人手不足 #建設業 #PR\nBGM: 'Deliberate Thought' by Kevin MacLeod (incompetech.com) CC BY 4.0 / 音声: VOICEVOX:青山龍星 / 画像: AI生成(FLUX.2 klein)",
-   "need_app": {
-    "id": "6846133897",
-    "min": "1.1"
-   }
+   "caption": "電気工事の仕事が、どんどん、たまっている。\n大手二十社が抱える仕事は、三か月で進む量の、四点五倍。\n二〇二〇年には、三点一倍だった。\n増えているのは、半導体の工場。\nデータセンターと、電気を送る設備だ。\n国の資料にも、電気工事の供給がひっ迫していると書かれている。\n仕事のほうが、人を待っている。それが、今の電気工事士だ。\n\nプロフィールのリンクから、電工ライフを入手。\n第二種、第一種、施工管理まで対応。\n→ @denkoulife\n\n出典: 経済産業省「電気工事業の供給力に関する課題について」(2026年11月) https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/002049718.pdf\n※映像の画像はイメージです(AI生成)。\n#電気工事士 #人手不足 #建設業 #PR\nBGM: 'Deliberate Thought' by Kevin MacLeod (incompetech.com) CC BY 4.0 / 音声: VOICEVOX:青山龍星 / 画像: AI生成(FLUX.2 klein)"
   },
   {
    "account": "denkoulife",
    "pin": "2027-01-11 18",
    "video": "news_20270111__isshu.mp4",
    "cover": "covers/news_20270111__isshu_cover.jpg",
-   "caption": "第一種を取ると、ビルや工場が、職場になる。\n第二種で扱うのは、家や、小さなお店の電気。\n第一種は、その先。中小のビルや、工場の設備まで扱える。\nビルに届く電気は、およそ六千六百ボルト。\n家のコンセントの、六十六倍の電圧だ。\n免状をもらうには、試験の合格と、実務経験が必要になる。\n資格が上がると、任される建物が変わる。\n\nプロフィールのリンクから、電工ライフを入手。\n第二種、第一種、施工管理まで対応。\n→ @denkoulife\n\n出典: 経済産業省「電気工事士等の従事範囲」 https://www.meti.go.jp/policy/safety_security/industrial_safety/sangyo/electric/files/1-1kouzisi-hani.pdf\n※映像の画像はイメージです(AI生成)。\n#第一種電気工事士 #電気工事士 #資格 #PR\nBGM: 'Deliberate Thought' by Kevin MacLeod (incompetech.com) CC BY 4.0 / 音声: VOICEVOX:青山龍星 / 画像: AI生成(FLUX.2 klein)",
-   "need_app": {
-    "id": "6846133897",
-    "min": "1.1"
-   }
+   "caption": "第一種を取ると、ビルや工場が、職場になる。\n第二種で扱うのは、家や、小さなお店の電気。\n第一種は、その先。中小のビルや、工場の設備まで扱える。\nビルに届く電気は、およそ六千六百ボルト。\n家のコンセントの、六十六倍の電圧だ。\n免状をもらうには、試験の合格と、実務経験が必要になる。\n資格が上がると、任される建物が変わる。\n\nプロフィールのリンクから、電工ライフを入手。\n第二種、第一種、施工管理まで対応。\n→ @denkoulife\n\n出典: 経済産業省「電気工事士等の従事範囲」 https://www.meti.go.jp/policy/safety_security/industrial_safety/sangyo/electric/files/1-1kouzisi-hani.pdf\n※映像の画像はイメージです(AI生成)。\n#第一種電気工事士 #電気工事士 #資格 #PR\nBGM: 'Deliberate Thought' by Kevin MacLeod (incompetech.com) CC BY 4.0 / 音声: VOICEVOX:青山龍星 / 画像: AI生成(FLUX.2 klein)"
   },
   {
    "account": "denkoulife",
    "pin": "2027-01-12 18",
    "video": "news_20270112__sekou.mp4",
    "cover": "covers/news_20270112__sekou_cover.jpg",
-   "caption": "電気工事の現場を、仕切れる人が足りない。\nこの四年で、工事の売上は、約三割増えた。\nでも、一級の施工管理技士は、三点八パーセントしか増えていない。\n技術者が足りないと答えた会社は、九割。\nこれからもっと足りなくなる。そう見る会社が、七割を超えた。\n施工管理は、工事の計画と安全を預かる、現場の司令塔だ。\n今から取る人には、追い風が吹いている。\n\nプロフィールのリンクから、電工ライフを入手。\n第二種、第一種、施工管理まで対応。\n→ @denkoulife\n\n出典: 日本電設工業協会 説明資料(2026年11月27日) https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/002049720.pdf\n※映像の画像はイメージです(AI生成)。\n#電気工事施工管理技士 #施工管理 #人手不足 #PR\nBGM: 'Deliberate Thought' by Kevin MacLeod (incompetech.com) CC BY 4.0 / 音声: VOICEVOX:青山龍星 / 画像: AI生成(FLUX.2 klein)",
-   "need_app": {
-    "id": "6846133897",
-    "min": "1.1"
-   }
+   "caption": "電気工事の現場を、仕切れる人が足りない。\nこの四年で、工事の売上は、約三割増えた。\nでも、一級の施工管理技士は、三点八パーセントしか増えていない。\n技術者が足りないと答えた会社は、九割。\nこれからもっと足りなくなる。そう見る会社が、七割を超えた。\n施工管理は、工事の計画と安全を預かる、現場の司令塔だ。\n今から取る人には、追い風が吹いている。\n\nプロフィールのリンクから、電工ライフを入手。\n第二種、第一種、施工管理まで対応。\n→ @denkoulife\n\n出典: 日本電設工業協会 説明資料(2026年11月27日) https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/002049720.pdf\n※映像の画像はイメージです(AI生成)。\n#電気工事施工管理技士 #施工管理 #人手不足 #PR\nBGM: 'Deliberate Thought' by Kevin MacLeod (incompetech.com) CC BY 4.0 / 音声: VOICEVOX:青山龍星 / 画像: AI生成(FLUX.2 klein)"
   },
   {
    "account": "denkoulife",
    "pin": "2027-01-13 18",
    "video": "news_20270113__saikou.mp4",
    "cover": "covers/news_20270113__saikou_cover.jpg",
-   "caption": "大手の電気工事会社が、創業以来の最高を更新した。\n二〇二六年の、四月から九月の業績だ。\n工事の売上は、前の年より十一パーセント増えた。\n本業の利益は、三十二パーセント増えた。\n新しく受けた工事も、十七パーセント増えている。\nビルも、工場も、電気がなければ動かない。\n電気工事は今、伸びている業界だ。\n\nプロフィールのリンクから、電工ライフを入手。\n第二種、第一種、施工管理まで対応。\n→ @denkoulife\n\n出典: きんでん「2027年3月期 第2四半期決算説明会資料」(2026年11月18日) https://www.kinden.co.jp/pdf/2026-11-18_1.pdf\n※映像の画像はイメージです(AI生成)。\n#電気工事 #決算 #建設業 #PR\nBGM: 'Deliberate Thought' by Kevin MacLeod (incompetech.com) CC BY 4.0 / 音声: VOICEVOX:青山龍星 / 画像: AI生成(FLUX.2 klein)",
-   "need_app": {
-    "id": "6846133897",
-    "min": "1.1"
-   }
+   "caption": "大手の電気工事会社が、創業以来の最高を更新した。\n二〇二六年の、四月から九月の業績だ。\n工事の売上は、前の年より十一パーセント増えた。\n本業の利益は、三十二パーセント増えた。\n新しく受けた工事も、十七パーセント増えている。\nビルも、工場も、電気がなければ動かない。\n電気工事は今、伸びている業界だ。\n\nプロフィールのリンクから、電工ライフを入手。\n第二種、第一種、施工管理まで対応。\n→ @denkoulife\n\n出典: きんでん「2027年3月期 第2四半期決算説明会資料」(2026年11月18日) https://www.kinden.co.jp/pdf/2026-11-18_1.pdf\n※映像の画像はイメージです(AI生成)。\n#電気工事 #決算 #建設業 #PR\nBGM: 'Deliberate Thought' by Kevin MacLeod (incompetech.com) CC BY 4.0 / 音声: VOICEVOX:青山龍星 / 画像: AI生成(FLUX.2 klein)"
   },
   {
    "account": "denkoulife",
    "pin": "2027-01-14 18",
    "video": "news_20270114__19sai.mp4",
    "cover": "covers/news_20270114__19sai_cover.jpg",
-   "caption": "一級の施工管理は、十九歳から挑戦できる。\n最初の試験は、実務経験がなくても受けられる。\n受かると、一級技士補を名乗れる。\n受けた人は、一年で約十パーセント増えた。\n二〇二六年度は、二万七千三百八十七人。\nその後、経験を積んで、次の試験に受かれば、一級の技士だ。\n早く始めた人ほど、早く上に行ける。\n\nプロフィールのリンクから、電工ライフを入手。\n第二種、第一種、施工管理まで対応。\n→ @denkoulife\n\n出典: 建設業振興基金「電気工事施工管理技術検定」 https://www.fcip-shiken.jp/den1/ / 令和8年度1級第一次検定 https://www.fcip-shiken.jp/pdf/r08_1d_1_goukaku.pdf\n※映像の画像はイメージです(AI生成)。\n#電気工事施工管理技士 #施工管理 #資格 #PR\nBGM: 'Deliberate Thought' by Kevin MacLeod (incompetech.com) CC BY 4.0 / 音声: VOICEVOX:青山龍星 / 画像: AI生成(FLUX.2 klein)",
-   "need_app": {
-    "id": "6846133897",
-    "min": "1.1"
-   }
+   "caption": "一級の施工管理は、十九歳から挑戦できる。\n最初の試験は、実務経験がなくても受けられる。\n受かると、一級技士補を名乗れる。\n受けた人は、一年で約十パーセント増えた。\n二〇二六年度は、二万七千三百八十七人。\nその後、経験を積んで、次の試験に受かれば、一級の技士だ。\n早く始めた人ほど、早く上に行ける。\n\nプロフィールのリンクから、電工ライフを入手。\n第二種、第一種、施工管理まで対応。\n→ @denkoulife\n\n出典: 建設業振興基金「電気工事施工管理技術検定」 https://www.fcip-shiken.jp/den1/ / 令和8年度1級第一次検定 https://www.fcip-shiken.jp/pdf/r08_1d_1_goukaku.pdf\n※映像の画像はイメージです(AI生成)。\n#電気工事施工管理技士 #施工管理 #資格 #PR\nBGM: 'Deliberate Thought' by Kevin MacLeod (incompetech.com) CC BY 4.0 / 音声: VOICEVOX:青山龍星 / 画像: AI生成(FLUX.2 klein)"
   },
   {
    "account": "denkoulife",
    "pin": "2027-01-15 18",
    "video": "news_20270115__nanawari.mp4",
    "cover": "covers/news_20270115__nanawari_cover.jpg",
-   "caption": "七割の会社が、電気工事士を欲しがっている。\n国が、三千八百四十九社に、電気工事士の人手を聞いた。\n大いに足りないが、二十六パーセント。やや足りないが、四十四パーセント。\n合わせると、七割を超える。\n逆に、人が余っている会社は、一パーセントもない。\nつまり、資格を持つ人を、会社のほうが探している。\n電気工事士は、選ばれる側から、選ぶ側へ変わりつつある。\n\nプロフィールのリンクから、電工ライフを入手。\n第二種、第一種、施工管理まで対応。\n→ @denkoulife\n\n出典: 日本電設工業協会 説明資料(2026年11月27日)に掲載の経済産業省調査(3,849社) https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/002049720.pdf\n※映像の画像はイメージです(AI生成)。\n#電気工事士 #人手不足 #転職 #PR\nBGM: 'Deliberate Thought' by Kevin MacLeod (incompetech.com) CC BY 4.0 / 音声: VOICEVOX:青山龍星 / 画像: AI生成(FLUX.2 klein)",
-   "need_app": {
-    "id": "6846133897",
-    "min": "1.1"
-   }
+   "caption": "七割の会社が、電気工事士を欲しがっている。\n国が、三千八百四十九社に、電気工事士の人手を聞いた。\n大いに足りないが、二十六パーセント。やや足りないが、四十四パーセント。\n合わせると、七割を超える。\n逆に、人が余っている会社は、一パーセントもない。\nつまり、資格を持つ人を、会社のほうが探している。\n電気工事士は、選ばれる側から、選ぶ側へ変わりつつある。\n\nプロフィールのリンクから、電工ライフを入手。\n第二種、第一種、施工管理まで対応。\n→ @denkoulife\n\n出典: 日本電設工業協会 説明資料(2026年11月27日)に掲載の経済産業省調査(3,849社) https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/002049720.pdf\n※映像の画像はイメージです(AI生成)。\n#電気工事士 #人手不足 #転職 #PR\nBGM: 'Deliberate Thought' by Kevin MacLeod (incompetech.com) CC BY 4.0 / 音声: VOICEVOX:青山龍星 / 画像: AI生成(FLUX.2 klein)"
   },
   {
    "account": "denkoulife",
    "pin": "2027-01-16 18",
    "video": "news_20270116__handotai.mp4",
    "cover": "covers/news_20270116__handotai_cover.jpg",
-   "caption": "最先端の半導体工場は、電気工事士がいないと動かない。\n北海道の千歳では、二〇二七年度の後半に、量産を始める計画だ。\n作るのは、二ナノという、最先端の半導体。\nこういう工場では、電気の安定が、とても大事になる。\nしかも電気工事は、建物ができる終盤に、一気に集中する。\nだから、専門の技術を持つ人の確保が、難しくなっている。\n日本の最先端を動かすのは、電気工事士の腕だ。\n\nプロフィールのリンクから、電工ライフを入手。\n第二種、第一種、施工管理まで対応。\n→ @denkoulife\n\n出典: 経済産業省「Rapidus株式会社の実施計画の概要」 https://www.meti.go.jp/policy/mono_info_service/joho/laws/josokuho/josokuho_jisshikeikaku.pdf / 日本電設工業協会 説明資料(2026年11月27日) https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/002049720.pdf\n※映像の画像はイメージです(AI生成)。\n#電気工事士 #半導体 #北海道 #PR\nBGM: 'Deliberate Thought' by Kevin MacLeod (incompetech.com) CC BY 4.0 / 音声: VOICEVOX:青山龍星 / 画像: AI生成(FLUX.2 klein)",
-   "need_app": {
-    "id": "6846133897",
-    "min": "1.1"
-   }
+   "caption": "最先端の半導体工場は、電気工事士がいないと動かない。\n北海道の千歳では、二〇二七年度の後半に、量産を始める計画だ。\n作るのは、二ナノという、最先端の半導体。\nこういう工場では、電気の安定が、とても大事になる。\nしかも電気工事は、建物ができる終盤に、一気に集中する。\nだから、専門の技術を持つ人の確保が、難しくなっている。\n日本の最先端を動かすのは、電気工事士の腕だ。\n\nプロフィールのリンクから、電工ライフを入手。\n第二種、第一種、施工管理まで対応。\n→ @denkoulife\n\n出典: 経済産業省「Rapidus株式会社の実施計画の概要」 https://www.meti.go.jp/policy/mono_info_service/joho/laws/josokuho/josokuho_jisshikeikaku.pdf / 日本電設工業協会 説明資料(2026年11月27日) https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/002049720.pdf\n※映像の画像はイメージです(AI生成)。\n#電気工事士 #半導体 #北海道 #PR\nBGM: 'Deliberate Thought' by Kevin MacLeod (incompetech.com) CC BY 4.0 / 音声: VOICEVOX:青山龍星 / 画像: AI生成(FLUX.2 klein)"
   },
   {
    "account": "denkoulife",
    "pin": "2027-01-17 18",
    "video": "news_20270117__juken.mp4",
    "cover": "covers/news_20270117__juken_cover.jpg",
-   "caption": "電気工事士を目指す人が、急に増えている。\n第二種の、学科の申込みは、一年で十七万五千七百六十一人。\n前の年より、約十二パーセント増えた。\n二〇一一年度からの、十六年間で、一番多い。\n受けるのに、年齢も、学歴も、関係ない。\n学生も、会社員も、同じ試験を受けられる。\n気づいた人から、もう動いている。\n\nプロフィールのリンクから、電工ライフを入手。\n第二種、第一種、施工管理まで対応。\n→ @denkoulife\n\n出典: 電気技術者試験センター「第二種電気工事士試験の試験結果と推移」 https://www.shiken.or.jp/construction/second/result/\n※映像の画像はイメージです(AI生成)。\n#第二種電気工事士 #電気工事士 #資格 #PR\nBGM: 'Deliberate Thought' by Kevin MacLeod (incompetech.com) CC BY 4.0 / 音声: VOICEVOX:青山龍星 / 画像: AI生成(FLUX.2 klein)",
-   "need_app": {
-    "id": "6846133897",
-    "min": "1.1"
-   }
+   "caption": "電気工事士を目指す人が、急に増えている。\n第二種の、学科の申込みは、一年で十七万五千七百六十一人。\n前の年より、約十二パーセント増えた。\n二〇一一年度からの、十六年間で、一番多い。\n受けるのに、年齢も、学歴も、関係ない。\n学生も、会社員も、同じ試験を受けられる。\n気づいた人から、もう動いている。\n\nプロフィールのリンクから、電工ライフを入手。\n第二種、第一種、施工管理まで対応。\n→ @denkoulife\n\n出典: 電気技術者試験センター「第二種電気工事士試験の試験結果と推移」 https://www.shiken.or.jp/construction/second/result/\n※映像の画像はイメージです(AI生成)。\n#第二種電気工事士 #電気工事士 #資格 #PR\nBGM: 'Deliberate Thought' by Kevin MacLeod (incompetech.com) CC BY 4.0 / 音声: VOICEVOX:青山龍星 / 画像: AI生成(FLUX.2 klein)"
   },
   {
    "account": "denkoulife",
    "pin": "2027-01-18 18",
    "video": "news_20270118__wakate.mp4",
    "cover": "covers/news_20270118__wakate_cover.jpg",
-   "caption": "電気が分かる若者は、これから、もっと貴重になる。\n工業高校の生徒は、三十五年で、半分以下に減った。\n一九九〇年は、約四十八万人。二〇二五年は、約二十二万人だ。\n大学で電気や通信を学ぶ人も、二十五年で、約三割減った。\nでも、車も、工場も、電気で動く物は増えている。\n業界の団体も、電気の人材の価値が、上がっていると説明している。\n人が減って、仕事が増える。だから、今が狙い目だ。\n\nプロフィールのリンクから、電工ライフを入手。\n第二種、第一種、施工管理まで対応。\n→ @denkoulife\n\n出典: 日本電設工業協会 説明資料(2026年11月27日) https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/002049720.pdf\n※映像の画像はイメージです(AI生成)。\n#電気工事士 #工業高校 #若手 #PR\nBGM: 'Deliberate Thought' by Kevin MacLeod (incompetech.com) CC BY 4.0 / 音声: VOICEVOX:青山龍星 / 画像: AI生成(FLUX.2 klein)",
-   "need_app": {
-    "id": "6846133897",
-    "min": "1.1"
-   }
+   "caption": "電気が分かる若者は、これから、もっと貴重になる。\n工業高校の生徒は、三十五年で、半分以下に減った。\n一九九〇年は、約四十八万人。二〇二五年は、約二十二万人だ。\n大学で電気や通信を学ぶ人も、二十五年で、約三割減った。\nでも、車も、工場も、電気で動く物は増えている。\n業界の団体も、電気の人材の価値が、上がっていると説明している。\n人が減って、仕事が増える。だから、今が狙い目だ。\n\nプロフィールのリンクから、電工ライフを入手。\n第二種、第一種、施工管理まで対応。\n→ @denkoulife\n\n出典: 日本電設工業協会 説明資料(2026年11月27日) https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/002049720.pdf\n※映像の画像はイメージです(AI生成)。\n#電気工事士 #工業高校 #若手 #PR\nBGM: 'Deliberate Thought' by Kevin MacLeod (incompetech.com) CC BY 4.0 / 音声: VOICEVOX:青山龍星 / 画像: AI生成(FLUX.2 klein)"
   },
   {
    "account": "denkoulife",
    "pin": "2027-01-19 18",
    "video": "news_20270119__ten.mp4",
    "cover": "covers/news_20270119__ten_cover.jpg",
-   "caption": "電気工事の資格は、会社の点数になる。\n国や市の工事を受ける会社は、点数で評価される。\nその点数に、社員の資格が入っている。\n第二種は、実務三年で一点。第一種は、二点。\n一級の施工管理技士は、一人で五点だ。\nだから会社は、資格を持つ人がほしい。\n資格は、自分だけじゃない。会社の武器にもなる。\n\nプロフィールのリンクから、電工ライフを入手。\n第二種、第一種、施工管理まで対応。\n→ @denkoulife\n\n出典: 国土交通省 中部地方整備局「経営規模等評価申請・総合評定値請求の手引き」(令和8年7月) https://www.cbr.mlit.go.jp/kensei/info/kensetsu/pdf/R080701tebiki.pdf\n※映像の画像はイメージです(AI生成)。\n#電気工事施工管理技士 #電気工事士 #資格 #PR\nBGM: 'Deliberate Thought' by Kevin MacLeod (incompetech.com) CC BY 4.0 / 音声: VOICEVOX:青山龍星 / 画像: AI生成(FLUX.2 klein)",
-   "need_app": {
-    "id": "6846133897",
-    "min": "1.1"
-   }
+   "caption": "電気工事の資格は、会社の点数になる。\n国や市の工事を受ける会社は、点数で評価される。\nその点数に、社員の資格が入っている。\n第二種は、実務三年で一点。第一種は、二点。\n一級の施工管理技士は、一人で五点だ。\nだから会社は、資格を持つ人がほしい。\n資格は、自分だけじゃない。会社の武器にもなる。\n\nプロフィールのリンクから、電工ライフを入手。\n第二種、第一種、施工管理まで対応。\n→ @denkoulife\n\n出典: 国土交通省 中部地方整備局「経営規模等評価申請・総合評定値請求の手引き」(令和8年7月) https://www.cbr.mlit.go.jp/kensei/info/kensetsu/pdf/R080701tebiki.pdf\n※映像の画像はイメージです(AI生成)。\n#電気工事施工管理技士 #電気工事士 #資格 #PR\nBGM: 'Deliberate Thought' by Kevin MacLeod (incompetech.com) CC BY 4.0 / 音声: VOICEVOX:青山龍星 / 画像: AI生成(FLUX.2 klein)"
   },
   {
    "account": "denkoulife",
    "pin": "2027-01-20 18",
    "video": "news_20270120__soudenmou.mp4",
    "cover": "covers/news_20270120__soudenmou_cover.jpg",
-   "caption": "日本はこれから、電気の通り道を、大きく作り直す。\n地域と地域をつなぐ、太い送電線の話だ。\n国の方針は、これから十年ほどで、過去十年の、八倍以上。\n理由の一つは、風力や太陽光が増えること。\n北海道や東北の電気を、東京まで運ぶ計画もある。\nそして届いた電気を使うには、建物の中の工事もいる。\n電気の仕事は、ここから大きくなる。\n\nプロフィールのリンクから、電工ライフを入手。\n第二種、第一種、施工管理まで対応。\n→ @denkoulife\n\n出典: 資源エネルギー庁「電力ネットワークの次世代化について」(2024年2月27日) https://www.meti.go.jp/shingikai/enecho/denryoku_gas/denryoku_gas/pdf/070_11_00.pdf\n※映像の画像はイメージです(AI生成)。\n#電気工事 #送電線 #再生可能エネルギー #PR\nBGM: 'Deliberate Thought' by Kevin MacLeod (incompetech.com) CC BY 4.0 / 音声: VOICEVOX:青山龍星 / 画像: AI生成(FLUX.2 klein)",
-   "need_app": {
-    "id": "6846133897",
-    "min": "1.1"
-   }
+   "caption": "日本はこれから、電気の通り道を、大きく作り直す。\n地域と地域をつなぐ、太い送電線の話だ。\n国の方針は、これから十年ほどで、過去十年の、八倍以上。\n理由の一つは、風力や太陽光が増えること。\n北海道や東北の電気を、東京まで運ぶ計画もある。\nそして届いた電気を使うには、建物の中の工事もいる。\n電気の仕事は、ここから大きくなる。\n\nプロフィールのリンクから、電工ライフを入手。\n第二種、第一種、施工管理まで対応。\n→ @denkoulife\n\n出典: 資源エネルギー庁「電力ネットワークの次世代化について」(2024年2月27日) https://www.meti.go.jp/shingikai/enecho/denryoku_gas/denryoku_gas/pdf/070_11_00.pdf\n※映像の画像はイメージです(AI生成)。\n#電気工事 #送電線 #再生可能エネルギー #PR\nBGM: 'Deliberate Thought' by Kevin MacLeod (incompetech.com) CC BY 4.0 / 音声: VOICEVOX:青山龍星 / 画像: AI生成(FLUX.2 klein)"
   },
   {
    "account": "denkoulife",
    "pin": "2027-01-21 18",
    "video": "news_20270121__isshu_saita.mp4",
    "cover": "covers/news_20270121__isshu_saita_cover.jpg",
-   "caption": "第一種に受かる人が、この十六年で、一番多くなった。\n二〇二六年度の合格者は、一万七千五百九十五人。\n第二種を取った人が、次に狙う、上の資格だ。\n免状を取ると、家だけでなく、中小のビルや工場も担当できる。\n免状には、実務経験もいる。だから、早く始めた人が有利だ。\n増えたのは、上を目指す、電気工事士の数だ。\n第二種は、ゴールじゃない。スタートだ。\n\nプロフィールのリンクから、電工ライフを入手。\n第二種、第一種、施工管理まで対応。\n→ @denkoulife\n\n出典: 電気技術者試験センター「第一種電気工事士試験の試験結果と推移」 https://www.shiken.or.jp/construction/first/result/\n※映像の画像はイメージです(AI生成)。\n#第一種電気工事士 #電気工事士 #資格 #PR\nBGM: 'Deliberate Thought' by Kevin MacLeod (incompetech.com) CC BY 4.0 / 音声: VOICEVOX:青山龍星 / 画像: AI生成(FLUX.2 klein)",
-   "need_app": {
-    "id": "6846133897",
-    "min": "1.1"
-   }
+   "caption": "第一種に受かる人が、この十六年で、一番多くなった。\n二〇二六年度の合格者は、一万七千五百九十五人。\n第二種を取った人が、次に狙う、上の資格だ。\n免状を取ると、家だけでなく、中小のビルや工場も担当できる。\n免状には、実務経験もいる。だから、早く始めた人が有利だ。\n増えたのは、上を目指す、電気工事士の数だ。\n第二種は、ゴールじゃない。スタートだ。\n\nプロフィールのリンクから、電工ライフを入手。\n第二種、第一種、施工管理まで対応。\n→ @denkoulife\n\n出典: 電気技術者試験センター「第一種電気工事士試験の試験結果と推移」 https://www.shiken.or.jp/construction/first/result/\n※映像の画像はイメージです(AI生成)。\n#第一種電気工事士 #電気工事士 #資格 #PR\nBGM: 'Deliberate Thought' by Kevin MacLeod (incompetech.com) CC BY 4.0 / 音声: VOICEVOX:青山龍星 / 画像: AI生成(FLUX.2 klein)"
   },
   {
    "account": "denkoulife",
    "pin": "2027-01-22 18",
    "video": "news_20270122__michi.mp4",
    "cover": "covers/news_20270122__michi_cover.jpg",
-   "caption": "電気工事の資格は、全部、つながっている。\n最初は、第二種。家や、お店の電気を任される。\n次は、第一種。ビルや工場に、仕事が広がる。\nその先が、施工管理。今度は、現場をまとめる側になる。\n電気工事士の試験に受かっていると、施工管理の受験でも役に立つ。\n必要な経験の年数が、短くなる道がある。\n一枚目の免状が、全部の入口になる。\n\nプロフィールのリンクから、電工ライフを入手。\n第二種、第一種、施工管理まで対応。\n→ @denkoulife\n\n出典: 建設業振興基金「電気工事施工管理技術検定」 https://www.fcip-shiken.jp/den1/ / 経済産業省「電気工事士等の従事範囲」 https://www.meti.go.jp/policy/safety_security/industrial_safety/sangyo/electric/files/1-1kouzisi-hani.pdf\n※映像の画像はイメージです(AI生成)。\n#電気工事士 #施工管理 #資格 #PR\nBGM: 'Deliberate Thought' by Kevin MacLeod (incompetech.com) CC BY 4.0 / 音声: VOICEVOX:青山龍星 / 画像: AI生成(FLUX.2 klein)",
-   "need_app": {
-    "id": "6846133897",
-    "min": "1.1"
-   }
+   "caption": "電気工事の資格は、全部、つながっている。\n最初は、第二種。家や、お店の電気を任される。\n次は、第一種。ビルや工場に、仕事が広がる。\nその先が、施工管理。今度は、現場をまとめる側になる。\n電気工事士の試験に受かっていると、施工管理の受験でも役に立つ。\n必要な経験の年数が、短くなる道がある。\n一枚目の免状が、全部の入口になる。\n\nプロフィールのリンクから、電工ライフを入手。\n第二種、第一種、施工管理まで対応。\n→ @denkoulife\n\n出典: 建設業振興基金「電気工事施工管理技術検定」 https://www.fcip-shiken.jp/den1/ / 経済産業省「電気工事士等の従事範囲」 https://www.meti.go.jp/policy/safety_security/industrial_safety/sangyo/electric/files/1-1kouzisi-hani.pdf\n※映像の画像はイメージです(AI生成)。\n#電気工事士 #施工管理 #資格 #PR\nBGM: 'Deliberate Thought' by Kevin MacLeod (incompetech.com) CC BY 4.0 / 音声: VOICEVOX:青山龍星 / 画像: AI生成(FLUX.2 klein)"
   }
  ]
 }
